@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:59:42.140Z",
+  "generatedAt": "2026-11-30T13:24:42.724Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -346,76 +346,6 @@
       "stageDays": {
         "working": 3,
         "calendar": 5
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 106584,
-      "jobNumber": "117895",
-      "projectName": "1 Wyndham Yard",
-      "companyName": "Westgreen Construction Ltd",
-      "value": 16626.55,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "11 Doors, 9 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-10T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-15T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-11-17T00:00:00.000Z",
-      "quotedCompanies": [
-        "Westgreen Construction Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-15T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-10T00:00:00.000Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 193545,
-            "action": "Awaiting Harvey Fire Doors ",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-23T11:30:50Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": "Priced Schedule"
-          }
-        ],
-        "level": "amber"
-      },
-      "stageDays": {
-        "working": 14,
-        "calendar": 20
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5097,6 +5027,87 @@
       "stageDays": {
         "working": 4,
         "calendar": 6
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 106584,
+      "jobNumber": "117895",
+      "projectName": "1 Wyndham Yard",
+      "companyName": "Westgreen Construction Ltd",
+      "value": 16626.55,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": "2026-11-30T13:23:24Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "11 Doors, 9 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-10T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-15T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Westgreen Construction Ltd"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-10T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-30T13:23:24Z",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 193545,
+            "action": "Awaiting Harvey Fire Doors ",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-11-23T11:30:50Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": "Priced Schedule"
+          },
+          {
+            "id": 216777,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-30T13:23:42Z",
+            "completeBy": "2026-12-07",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
