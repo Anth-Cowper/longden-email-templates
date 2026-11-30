@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:04:42.531Z",
+  "generatedAt": "2026-11-30T11:14:41.910Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -34,10 +34,10 @@
       "estimatedSignOff": null,
       "jobSummaryText": null,
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "madi",
       "priceOrder": null,
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "Madi Glen",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -4777,107 +4777,6 @@
       "stageDays": {
         "working": 409,
         "calendar": 592
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1507,
-      "jobNumber": "117305",
-      "projectName": "63-81 Pelham Street",
-      "companyName": "McAleer & Rushe Contracts UK Ltd",
-      "value": 333625.14,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": "2025-03-10T14:46:28.020Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "493 Doors, 265 Frames, 6 Screens, 40 Miscellaneous",
-      "materialSummaryText": null,
-      "estimatorName": "Beef",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Beth Oliver-Williams",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2025-03-07T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "McAleer & Rushe Contracts UK Ltd"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2025-03-07T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2025-03-10T14:46:28.020Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 120782,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 120792,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 169074,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2025-12-09",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-144005",
-            "action": "CRM event - McAleer & Rushe Contracts UK Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-10T11:59:08.381Z",
-            "completeBy": "2026-12-09",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 437,
-        "calendar": 630
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12721,6 +12620,85 @@
       "stageDays": {
         "working": 403,
         "calendar": 580
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1507,
+      "jobNumber": "117305",
+      "projectName": "63-81 Pelham Street",
+      "companyName": "McAleer & Rushe Contracts UK Ltd",
+      "value": 333625.14,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": "2025-03-10T14:46:28.020Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "493 Doors, 265 Frames, 6 Screens, 40 Miscellaneous",
+      "materialSummaryText": null,
+      "estimatorName": "Beef",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "Beth Oliver-Williams",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2025-03-07T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "McAleer & Rushe Contracts UK Ltd"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2025-03-07T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2025-03-10T14:46:28.020Z",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169074,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-09",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-144005",
+            "action": "CRM event - McAleer & Rushe Contracts UK Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-10T11:59:08.381Z",
+            "completeBy": "2026-12-09",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 437,
+        "calendar": 630
       },
       "invoiceMarker": null,
       "paymentMarker": null
