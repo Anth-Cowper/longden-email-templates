@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:39:42.471Z",
+  "generatedAt": "2026-11-30T10:49:42.273Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -344,7 +344,7 @@
       "jobNumber": "117900",
       "projectName": "Bell House",
       "companyName": "PIB Contractors Ltd",
-      "value": null,
+      "value": 60226.9,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -360,12 +360,12 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "34 Doors, 32 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "priceOrder": null,
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -13741,6 +13741,193 @@
       "paymentMarker": null
     },
     {
+      "projectId": 2035,
+      "jobNumber": "117833",
+      "projectName": "Dumfries House",
+      "companyName": "Dumfries Farming and Land Ltd",
+      "value": 13152.18,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": "E",
+      "remake": false,
+      "orderDate": "2026-09-16T00:00:00.000Z",
+      "orderTriggeredAt": "2026-09-16T07:07:48.953Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-09-18T00:00:00.000Z",
+      "estimatedSignOff": "2026-11-27T00:00:00.000Z",
+      "jobSummaryText": "5 Leaves, 5 Frames, 50 Miscellaneous",
+      "materialSummaryText": "Sapele",
+      "estimatorName": "Alfie Price",
+      "priceOrder": null,
+      "schedulerName": "Beef",
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": "Beth Oliver-Williams",
+      "schedulingStatusName": "Production Ticket Check",
+      "schedulingPosition": "U",
+      "percentComplete": 98,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 1013,
+      "phaseNumber": "2",
+      "sortDate": "2026-09-18T00:00:00.000Z",
+      "stageEnteredAt": "2026-09-22",
+      "flagged": {
+        "statusFlag": "Production Ticket Check",
+        "statusSince": "2026-11-30T10:48:46Z",
+        "openNotes": [],
+        "level": "red"
+      },
+      "phaseTimes": {
+        "projectId": 2035,
+        "job": "117833",
+        "project": "Dumfries House",
+        "phase": "2",
+        "value": 13152.18,
+        "start": "2026-09-22",
+        "startedBy": "added",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 49,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 49,
+          "totalCalDays": 69,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 69,
+          "waitingOnUsDays": 8,
+          "waitingOnClientDays": 29,
+          "holdsKnown": true
+        },
+        "currentStatus": {
+          "name": "Production Ticket Check",
+          "since": "2026-11-30",
+          "days": 0,
+          "calDays": 0
+        },
+        "stays": [
+          {
+            "status": "First Off Drawing Check",
+            "position": "U",
+            "from": "2026-10-08",
+            "to": "2026-10-08",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "First off drawings check complete",
+            "position": "U",
+            "from": "2026-10-08",
+            "to": "2026-10-08",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Rev A Drawing sent",
+            "position": "T",
+            "from": "2026-10-08",
+            "to": "2026-10-29",
+            "days": 15,
+            "calDays": 21
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-10-29",
+            "to": "2026-11-03",
+            "days": 3,
+            "calDays": 5
+          },
+          {
+            "status": "Revised drawings sent [1]",
+            "position": "T",
+            "from": "2026-11-03",
+            "to": "2026-11-09",
+            "days": 4,
+            "calDays": 6
+          },
+          {
+            "status": "Revised drawings sent [2]",
+            "position": "T",
+            "from": "2026-11-09",
+            "to": "2026-11-12",
+            "days": 3,
+            "calDays": 3
+          },
+          {
+            "status": "Redrawing With Mouldings [3]",
+            "position": "U",
+            "from": "2026-11-12",
+            "to": "2026-11-13",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Revised drawings sent [3]",
+            "position": "T",
+            "from": "2026-11-13",
+            "to": "2026-11-18",
+            "days": 3,
+            "calDays": 5
+          },
+          {
+            "status": "Revised drawings sent [4]",
+            "position": "T",
+            "from": "2026-11-18",
+            "to": "2026-11-24",
+            "days": 4,
+            "calDays": 6
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-11-24",
+            "to": "2026-11-30",
+            "days": 4,
+            "calDays": 6
+          },
+          {
+            "status": "Production Ticket Check",
+            "position": "U",
+            "from": "2026-11-30",
+            "to": null,
+            "days": 0,
+            "calDays": 0
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 49,
+          "calDays": 69
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2026-09-18",
+        "until": null,
+        "days": 51,
+        "calDays": 73
+      },
+      "stageDays": {
+        "working": 49,
+        "calendar": 69
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 486,
       "jobNumber": "116273",
       "projectName": "26 Gilston Road",
@@ -15129,9 +15316,9 @@
       "schedulerName": "Beef",
       "estimatorFullName": "Beth Oliver-Williams",
       "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": "Waiting Client Response",
-      "schedulingPosition": "T",
-      "percentComplete": 30,
+      "schedulingStatusName": "Redrawing following Comments [1]",
+      "schedulingPosition": "U",
+      "percentComplete": 36,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -15173,10 +15360,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Waiting Client Response",
-          "since": "2026-09-11",
-          "days": 56,
-          "calDays": 80
+          "name": "Redrawing following Comments [1]",
+          "since": "2026-11-30",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -15199,9 +15386,17 @@
             "status": "Waiting Client Response",
             "position": "T",
             "from": "2026-09-11",
-            "to": null,
+            "to": "2026-11-30",
             "days": 56,
             "calDays": 80
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-11-30",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
@@ -16501,185 +16696,6 @@
       "stageDays": {
         "working": 15,
         "calendar": 21
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2035,
-      "jobNumber": "117833",
-      "projectName": "Dumfries House",
-      "companyName": "Dumfries Farming and Land Ltd",
-      "value": 13152.18,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "E",
-      "remake": false,
-      "orderDate": "2026-09-16T00:00:00.000Z",
-      "orderTriggeredAt": "2026-09-16T07:07:48.953Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-09-18T00:00:00.000Z",
-      "estimatedSignOff": "2026-11-27T00:00:00.000Z",
-      "jobSummaryText": "5 Leaves, 5 Frames, 50 Miscellaneous",
-      "materialSummaryText": "Sapele",
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": "Beef",
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": "Signed off into Production",
-      "schedulingPosition": "U",
-      "percentComplete": 93,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 1013,
-      "phaseNumber": "2",
-      "sortDate": "2026-09-18T00:00:00.000Z",
-      "stageEnteredAt": "2026-09-22",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "phaseTimes": {
-        "projectId": 2035,
-        "job": "117833",
-        "project": "Dumfries House",
-        "phase": "2",
-        "value": 13152.18,
-        "start": "2026-09-22",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 49,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 49,
-          "totalCalDays": 69,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 69,
-          "waitingOnUsDays": 8,
-          "waitingOnClientDays": 29,
-          "holdsKnown": true
-        },
-        "currentStatus": {
-          "name": "Signed off into Production",
-          "since": "2026-11-24",
-          "days": 4,
-          "calDays": 6
-        },
-        "stays": [
-          {
-            "status": "First Off Drawing Check",
-            "position": "U",
-            "from": "2026-10-08",
-            "to": "2026-10-08",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "First off drawings check complete",
-            "position": "U",
-            "from": "2026-10-08",
-            "to": "2026-10-08",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Rev A Drawing sent",
-            "position": "T",
-            "from": "2026-10-08",
-            "to": "2026-10-29",
-            "days": 15,
-            "calDays": 21
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-10-29",
-            "to": "2026-11-03",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Revised drawings sent [1]",
-            "position": "T",
-            "from": "2026-11-03",
-            "to": "2026-11-09",
-            "days": 4,
-            "calDays": 6
-          },
-          {
-            "status": "Revised drawings sent [2]",
-            "position": "T",
-            "from": "2026-11-09",
-            "to": "2026-11-12",
-            "days": 3,
-            "calDays": 3
-          },
-          {
-            "status": "Redrawing With Mouldings [3]",
-            "position": "U",
-            "from": "2026-11-12",
-            "to": "2026-11-13",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Revised drawings sent [3]",
-            "position": "T",
-            "from": "2026-11-13",
-            "to": "2026-11-18",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Revised drawings sent [4]",
-            "position": "T",
-            "from": "2026-11-18",
-            "to": "2026-11-24",
-            "days": 4,
-            "calDays": 6
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-11-24",
-            "to": null,
-            "days": 4,
-            "calDays": 6
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 49,
-          "calDays": 69
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-09-18",
-        "until": null,
-        "days": 51,
-        "calDays": 73
-      },
-      "stageDays": {
-        "working": 49,
-        "calendar": 69
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20510,11 +20526,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117900",
-      "projectName": "Bell House",
-      "companyName": null
-    },
-    {
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
       "companyName": null
@@ -20547,6 +20558,11 @@
     {
       "jobNumber": "117905",
       "projectName": "2 Fitzhardinge Street",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117900",
+      "projectName": "Bell House",
       "companyName": null
     },
     {
