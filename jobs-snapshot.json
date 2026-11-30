@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:04:43.043Z",
+  "generatedAt": "2026-11-30T15:24:43.033Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -11,85 +11,6 @@
     "Disputed"
   ],
   "boardRows": [
-    {
-      "projectId": 98060,
-      "jobNumber": "117886",
-      "projectName": "31 and 32 Charles II Place",
-      "companyName": "Celine Interior Design Ltd",
-      "value": 24958.43,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "18 Doors, 16 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-15T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-03T00:00:00.000Z",
-      "quotedCompanies": [
-        "Celine Interior Design Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-15T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-26T00:00:00.000Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169086,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-16",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-134971",
-            "action": "CRM Telephone Call - Celine Interior Design Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-09",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 2,
-        "calendar": 4
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
     {
       "projectId": 1152,
       "jobNumber": "116948",
@@ -1363,6 +1284,96 @@
       "stageDays": {
         "working": 5,
         "calendar": 7
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 98060,
+      "jobNumber": "117886",
+      "projectName": "31 and 32 Charles II Place",
+      "companyName": "Celine Interior Design Ltd",
+      "value": 24958.43,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": "2026-11-30T15:22:04Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "18 Doors, 16 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-15T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Celine Interior Design Ltd"
+      ],
+      "quoteRevision": 2,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-06T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-30T15:22:04Z",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169086,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-11-16",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 216782,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-30T15:22:43Z",
+            "completeBy": "2026-12-07",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-134971",
+            "action": "CRM Telephone Call - Celine Interior Design Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-09",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
