@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:04:42.353Z",
+  "generatedAt": "2026-11-30T10:24:42.503Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -15869,7 +15869,7 @@
       "jobNumber": "117763",
       "projectName": "41 Manchester Street",
       "companyName": "FMG (Construction) Ltd (Fairmile Homes)",
-      "value": 18747.55,
+      "value": 16358.75,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": "G",
       "remake": false,
@@ -15928,7 +15928,7 @@
         "job": "117763",
         "project": "41 Manchester Street",
         "phase": "1",
-        "value": 18747.55,
+        "value": 16358.75,
         "start": "2026-08-05",
         "startedBy": "added",
         "cancelled": false,
