@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:24:42.724Z",
+  "generatedAt": "2026-11-30T13:29:42.741Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16,7 +16,7 @@
       "jobNumber": "117796",
       "projectName": "34 Berkeley Square",
       "companyName": "Urban Interior Solutions",
-      "value": null,
+      "value": 25291.46,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -32,7 +32,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "11 Doors, 4 Frames",
       "materialSummaryText": null,
       "estimatorName": "madi",
       "priceOrder": null,
