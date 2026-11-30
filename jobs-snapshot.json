@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:34:42.495Z",
+  "generatedAt": "2026-11-30T16:59:42.487Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2314,85 +2314,6 @@
       "stageDays": {
         "working": 2,
         "calendar": 4
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2030,
-      "jobNumber": "117828",
-      "projectName": "12 Holland Park",
-      "companyName": "Savile Brown Associates",
-      "value": 114103.78,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": "2026-09-11T08:29:36.490Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "63 Doors, 48 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-09-03T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-09-06T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Savile Brown Associates"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-09-03T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-09-11T08:29:36.490Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169083,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-04",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-44950",
-            "action": "CRM event - Savile Brown Associates",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-02T14:13:31.042Z",
-            "completeBy": "2026-12-01",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 56,
-        "calendar": 80
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6789,85 +6710,6 @@
       "stageDays": {
         "working": 40,
         "calendar": 56
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2043,
-      "jobNumber": "117841",
-      "projectName": "Project Telecaster",
-      "companyName": "Savile Brown Associates",
-      "value": 30331.51,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": "2026-09-22T11:36:07.343Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "42 Doors, 41 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-09-16T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-09-21T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Savile Brown Associates"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-09-16T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-09-22T11:36:07.343Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169124,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-02",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8902",
-            "action": "CRM event - Savile Brown Associates",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-09-16T10:09:04.199Z",
-            "completeBy": "2026-12-02",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 49,
-        "calendar": 69
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -30026,13 +29868,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117828",
-      "projectName": "12 Holland Park",
+      "jobNumber": "117831",
+      "projectName": "Blackburn College",
       "companyName": null
     },
     {
-      "jobNumber": "117831",
-      "projectName": "Blackburn College",
+      "jobNumber": "117828",
+      "projectName": "12 Holland Park",
       "companyName": null
     },
     {
@@ -30066,11 +29908,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117841",
-      "projectName": "Project Telecaster",
-      "companyName": null
-    },
-    {
       "jobNumber": "117842",
       "projectName": "Times House and Laundry Building",
       "companyName": null
@@ -30088,6 +29925,11 @@
     {
       "jobNumber": "117675",
       "projectName": "A&M Fife",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117841",
+      "projectName": "Project Telecaster",
       "companyName": null
     },
     {
