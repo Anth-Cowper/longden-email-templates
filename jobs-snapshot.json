@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:29:42.741Z",
+  "generatedAt": "2026-11-30T13:49:43.418Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -11,74 +11,6 @@
     "Disputed"
   ],
   "boardRows": [
-    {
-      "projectId": 1998,
-      "jobNumber": "117796",
-      "projectName": "34 Berkeley Square",
-      "companyName": "Urban Interior Solutions",
-      "value": 25291.46,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": "2026-10-16T10:02:52.003Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "11 Doors, 4 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "madi",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Madi Glen",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-03T00:00:00.000Z",
-      "quotedCompanies": [
-        "Urban Interior Solutions"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-11T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-26T00:00:00.000Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": "crm-8936",
-            "action": "CRM Telephone Call - Urban Interior Solutions",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-10-16T10:02:52.003Z",
-            "completeBy": "2026-10-23",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 2,
-        "calendar": 4
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
     {
       "projectId": 98060,
       "jobNumber": "117886",
@@ -3128,6 +3060,85 @@
       "stageDays": {
         "working": 66,
         "calendar": 95
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1998,
+      "jobNumber": "117796",
+      "projectName": "34 Berkeley Square",
+      "companyName": "Urban Interior Solutions",
+      "value": 25291.46,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": "2026-10-16T10:02:52.003Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": "2026-11-30T13:45:32Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "11 Doors, 4 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "madi",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "Madi Glen",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Urban Interior Solutions"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-07-29T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-30T13:45:32Z",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 216778,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-30T13:45:42Z",
+            "completeBy": "2026-12-07",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8936",
+            "action": "CRM Telephone Call - Urban Interior Solutions",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-10-16T10:02:52.003Z",
+            "completeBy": "2026-10-23",
+            "kind": "crm",
+            "level": "red"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
