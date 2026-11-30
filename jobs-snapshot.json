@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:34:41.893Z",
+  "generatedAt": "2026-11-30T08:59:42.289Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14054,8 +14054,8 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Matthew Thomas",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Rev A Drawing in Process",
-      "schedulingPosition": "U",
+      "schedulingStatusName": "Design Query Client",
+      "schedulingPosition": "T",
       "percentComplete": 16,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
@@ -14098,19 +14098,27 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Rev A Drawing in Process",
-          "since": "2026-11-24",
-          "days": 4,
-          "calDays": 6
+          "name": "Design Query Client",
+          "since": "2026-11-30",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
             "status": "Rev A Drawing in Process",
             "position": "U",
             "from": "2026-11-24",
-            "to": null,
+            "to": "2026-11-30",
             "days": 4,
             "calDays": 6
+          },
+          {
+            "status": "Design Query Client",
+            "position": "T",
+            "from": "2026-11-30",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
