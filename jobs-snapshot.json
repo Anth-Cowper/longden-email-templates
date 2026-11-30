@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:04:40.049Z",
+  "generatedAt": "2026-11-30T07:24:41.168Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18076,13 +18076,13 @@
         "waitingSince": "2026-11-17 08:42:14",
         "doneAt": null,
         "doneBy": null,
-        "updatedAt": "2026-11-17 08:42:14",
+        "updatedAt": "2026-11-30 07:22:04",
         "updatedBy": "Duane Beagle",
-        "samples": "all",
-        "samplesLabel": "All here",
-        "samplesNote": "",
-        "samplesAt": "2026-11-17 08:12:35",
-        "samplesBy": null,
+        "samples": "some",
+        "samplesLabel": "Some here",
+        "samplesNote": "flush bolt intumescent, confirmation of flush pull positions, 5 point multi lock & intumescents, projection hinge intumescent pads, double action pivot set.",
+        "samplesAt": "2026-11-30 07:22:04",
+        "samplesBy": "Duane Beagle",
         "early": false
       }
     },
