@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:14:41.910Z",
+  "generatedAt": "2026-11-30T11:19:42.134Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -321,6 +321,17 @@
         "statusSince": null,
         "openNotes": [
           {
+            "id": 216774,
+            "action": "Timber confirmation",
+            "target": null,
+            "assignedTo": "George",
+            "createdAt": "2026-11-30T11:14:57.257Z",
+            "completeBy": null,
+            "kind": "reminder",
+            "level": "amber",
+            "lineTag": null
+          },
+          {
             "id": "crm-406205",
             "action": "CRM event - Knox & Wells",
             "assignedTo": "Saqib Sindhu",
@@ -330,7 +341,7 @@
             "level": "green"
           }
         ],
-        "level": "green"
+        "level": "amber"
       },
       "stageDays": {
         "working": 3,
