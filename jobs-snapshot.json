@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:39:42.619Z",
+  "generatedAt": "2026-11-30T11:54:42.328Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -355,7 +355,7 @@
       "jobNumber": "117895",
       "projectName": "1 Wyndham Yard",
       "companyName": "Westgreen Construction Ltd",
-      "value": null,
+      "value": 16626.55,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -371,7 +371,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "11 Doors, 9 Frames",
       "materialSummaryText": null,
       "estimatorName": "George",
       "priceOrder": null,
