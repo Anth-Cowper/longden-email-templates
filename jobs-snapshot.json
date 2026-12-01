@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:28:47.726Z",
+  "generatedAt": "2026-12-01T08:33:47.672Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1089,17 +1089,6 @@
             "lineTag": null
           },
           {
-            "id": 148690,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Anth",
-            "createdAt": "2026-11-12T10:55:01Z",
-            "completeBy": "2026-11-19",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
             "id": "crm-252335",
             "action": "CRM Telephone Call - Gable Joinery",
             "assignedTo": "Saqib Sindhu",
@@ -1114,96 +1103,6 @@
       "stageDays": {
         "working": 13,
         "calendar": 19
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 106570,
-      "jobNumber": "117893",
-      "projectName": "Ebury Street Mews",
-      "companyName": "GPF Lewis PLC (London Office)",
-      "value": 25783.54,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": "2026-11-23T15:36:27Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "18 Doors, 15 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-10T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-17T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "GPF Lewis PLC (London Office)"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-10T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-23T15:36:27Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169202,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-02-23",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 193553,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-23T15:36:46Z",
-            "completeBy": "2026-11-30",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-144046",
-            "action": "CRM event - GPF Lewis PLC (London Office)",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-10T14:16:56.524Z",
-            "completeBy": "2027-02-23",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 6,
-        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5315,6 +5214,85 @@
       "stageDays": {
         "working": 1,
         "calendar": 1
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 106570,
+      "jobNumber": "117893",
+      "projectName": "Ebury Street Mews",
+      "companyName": "GPF Lewis PLC (London Office)",
+      "value": 25783.54,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": "2026-11-23T15:36:27Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "18 Doors, 15 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-10T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-17T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "GPF Lewis PLC (London Office)"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-10T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-23T15:36:27Z",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 193553,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-23T15:36:46Z",
+            "completeBy": "2027-02-23",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-144046",
+            "action": "CRM event - GPF Lewis PLC (London Office)",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-10T14:16:56.524Z",
+            "completeBy": "2027-02-23",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 6,
+        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
