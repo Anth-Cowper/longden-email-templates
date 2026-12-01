@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:53:48.159Z",
+  "generatedAt": "2026-12-01T13:58:47.952Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18651,8 +18651,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 219371,
+            "action": "Courtesy Call",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-01T13:53:40.392Z",
+            "completeBy": "2026-12-21T00:00:00.000Z",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 51,
@@ -20458,6 +20470,17 @@
         "statusFlag": null,
         "statusSince": null,
         "openNotes": [
+          {
+            "id": 219372,
+            "action": "Courtesy Call",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-01T13:56:18.614Z",
+            "completeBy": "2026-12-09T00:00:00.000Z",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
           {
             "id": 206461,
             "action": "Confirm delivery cost for Delivery Nr. 1 (Phs1) once invoiced.",
