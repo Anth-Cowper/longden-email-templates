@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:03:47.833Z",
+  "generatedAt": "2026-12-01T12:08:47.954Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1159,96 +1159,6 @@
       "stageDays": {
         "working": 21,
         "calendar": 29
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 64433,
-      "jobNumber": "117877",
-      "projectName": "George and Dragon Hall",
-      "companyName": "Leconfield Property Group",
-      "value": 56558.03,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": "2026-11-17T16:23:49Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "42 Doors, 38 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-12T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Leconfield Property Group"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-10-27T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-17T16:23:49Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169093,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-23",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 178090,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T16:24:09Z",
-            "completeBy": "2026-11-24",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-288440",
-            "action": "CRM Telephone Call - Leconfield Property Group",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-16T08:52:28.746Z",
-            "completeBy": "2026-11-23",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 10,
-        "calendar": 14
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5760,6 +5670,85 @@
       "stageDays": {
         "working": 21,
         "calendar": 29
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 64433,
+      "jobNumber": "117877",
+      "projectName": "George and Dragon Hall",
+      "companyName": "Leconfield Property Group",
+      "value": 56558.03,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": "2026-11-17T16:23:49Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "42 Doors, 38 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-12T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Leconfield Property Group"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-10-27T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-17T16:23:49Z",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 178090,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T16:24:09Z",
+            "completeBy": "2026-12-15",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-288440",
+            "action": "CRM Telephone Call - Leconfield Property Group",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-16T08:52:28.746Z",
+            "completeBy": "2026-12-15",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 10,
+        "calendar": 14
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -16200,6 +16189,113 @@
       "stageDays": {
         "working": 83,
         "calendar": 118
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1523,
+      "jobNumber": "117321",
+      "projectName": "Pollok Stables",
+      "companyName": "Morrison Construction - Central",
+      "value": 0,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-06-29T00:00:00.000Z",
+      "orderTriggeredAt": "2026-06-29T14:15:29.420Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-08-06T00:00:00.000Z",
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "Alfie Price",
+      "priceOrder": null,
+      "schedulerName": "Toe-knee",
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": "Tony Oliver",
+      "schedulingStatusName": "Design Query Client",
+      "schedulingPosition": "T",
+      "percentComplete": 15,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 90861,
+      "phaseNumber": "2",
+      "sortDate": "2026-08-06T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-01",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "phaseTimes": {
+        "projectId": 1523,
+        "job": "117321",
+        "project": "Pollok Stables",
+        "phase": "2",
+        "value": 0,
+        "start": "2026-12-01",
+        "startedBy": "added",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 0,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 0,
+          "totalCalDays": 0,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 0,
+          "waitingOnUsDays": 0,
+          "waitingOnClientDays": 0,
+          "holdsKnown": true
+        },
+        "currentStatus": {
+          "name": "Design Query Client",
+          "since": "2026-12-01",
+          "days": 0,
+          "calDays": 0
+        },
+        "stays": [
+          {
+            "status": "Design Query Client",
+            "position": "T",
+            "from": "2026-12-01",
+            "to": null,
+            "days": 0,
+            "calDays": 0
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 0,
+          "calDays": 0
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2026-08-06",
+        "until": null,
+        "days": 82,
+        "calDays": 117
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
