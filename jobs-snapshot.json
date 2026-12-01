@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:08:47.954Z",
+  "generatedAt": "2026-12-01T12:18:47.837Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16198,7 +16198,7 @@
       "jobNumber": "117321",
       "projectName": "Pollok Stables",
       "companyName": "Morrison Construction - Central",
-      "value": 0,
+      "value": 2599.45,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": null,
       "remake": false,
@@ -16245,7 +16245,7 @@
         "job": "117321",
         "project": "Pollok Stables",
         "phase": "2",
-        "value": 0,
+        "value": 2599.45,
         "start": "2026-12-01",
         "startedBy": "added",
         "cancelled": false,
