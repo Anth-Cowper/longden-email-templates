@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:18:48.125Z",
+  "generatedAt": "2026-12-01T15:23:47.977Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4877,7 +4877,7 @@
       "deliveryDateConfirmedAt": null,
       "expectedCompletionDate": null,
       "disputedOn": null,
-      "quoteDateSent": "2026-12-01T15:17:14Z",
+      "quoteDateSent": "2026-12-01T15:21:29Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
       "jobSummaryText": "20 Doors, 16 Frames",
@@ -4907,7 +4907,7 @@
       "phaseNumber": null,
       "sortDate": "2026-11-06T00:00:00.000Z",
       "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-01T15:17:14Z",
+      "stageEnteredAt": "2026-12-01T15:21:29Z",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4924,11 +4924,11 @@
             "lineTag": null
           },
           {
-            "id": 219378,
+            "id": 219379,
             "action": "Quote follow-up",
             "target": null,
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-01T15:17:46Z",
+            "createdAt": "2026-12-01T15:21:46Z",
             "completeBy": "2026-12-08",
             "kind": "task",
             "level": "green",
