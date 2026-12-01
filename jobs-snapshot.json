@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:18:47.875Z",
+  "generatedAt": "2026-12-01T08:28:47.726Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1104,9 +1104,9 @@
             "action": "CRM Telephone Call - Gable Joinery",
             "assignedTo": "Saqib Sindhu",
             "createdAt": null,
-            "completeBy": "2026-12-01",
+            "completeBy": "2026-12-09",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
