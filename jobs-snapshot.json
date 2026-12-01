@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:58:48.082Z",
+  "generatedAt": "2026-12-01T15:03:48.117Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4863,7 +4863,7 @@
       "projectId": 98105,
       "jobNumber": "117889",
       "projectName": "Walton Park",
-      "companyName": "Brian Carson Building Contractors Limited · RH Irving Construction Ltd",
+      "companyName": "Brian Carson Building Contractors Limited · Broatch Construction Ltd · RH Irving Construction Ltd",
       "value": 33986.77,
       "phaseStatus": null,
       "drawingRevision": null,
@@ -4895,6 +4895,7 @@
       "quoteCustomerReturn": null,
       "quotedCompanies": [
         "Brian Carson Building Contractors Limited",
+        "Broatch Construction Ltd",
         "RH Irving Construction Ltd"
       ],
       "quoteRevision": 1,
