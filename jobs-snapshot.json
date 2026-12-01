@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:58:47.952Z",
+  "generatedAt": "2026-12-01T14:08:48.470Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13377,6 +13377,217 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1448,
+      "jobNumber": "117245",
+      "projectName": "71 Gloucester Place",
+      "companyName": "GD Construction Ltd",
+      "value": 15658.94,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": "D",
+      "remake": false,
+      "orderDate": "2026-07-06T00:00:00.000Z",
+      "orderTriggeredAt": "2026-07-06T16:26:55.777Z",
+      "releasedAt": null,
+      "deliveryDate": "2027-01-25T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-07-07T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-14T00:00:00.000Z",
+      "jobSummaryText": "7 Leaves, 7 Frames, 6 Miscellaneous",
+      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": "Beef",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Beth Oliver-Williams",
+      "schedulingStatusName": "Production Ticket Check",
+      "schedulingPosition": "U",
+      "percentComplete": 98,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 1006,
+      "phaseNumber": "3",
+      "sortDate": "2026-07-07T00:00:00.000Z",
+      "stageEnteredAt": "2026-09-07",
+      "flagged": {
+        "statusFlag": "Production Ticket Check",
+        "statusSince": "2026-12-01T14:03:51Z",
+        "openNotes": [],
+        "level": "red"
+      },
+      "phaseTimes": {
+        "projectId": 1448,
+        "job": "117245",
+        "project": "71 Gloucester Place",
+        "phase": "3",
+        "value": 15658.94,
+        "start": "2026-09-07",
+        "startedBy": "added",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 61,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 61,
+          "totalCalDays": 85,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 85,
+          "waitingOnUsDays": 19,
+          "waitingOnClientDays": 42,
+          "holdsKnown": true
+        },
+        "currentStatus": {
+          "name": "Production Ticket Check",
+          "since": "2026-12-01",
+          "days": 0,
+          "calDays": 0
+        },
+        "stays": [
+          {
+            "status": "Waiting for Structural Openings",
+            "position": "T",
+            "from": "2026-09-07",
+            "to": "2026-10-29",
+            "days": 38,
+            "calDays": 52
+          },
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-10-29",
+            "to": "2026-11-03",
+            "days": 3,
+            "calDays": 5
+          },
+          {
+            "status": "Design Query Client",
+            "position": "T",
+            "from": "2026-11-03",
+            "to": "2026-11-04",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-11-04",
+            "to": "2026-11-09",
+            "days": 3,
+            "calDays": 5
+          },
+          {
+            "status": "Design Query Client",
+            "position": "T",
+            "from": "2026-11-09",
+            "to": "2026-11-12",
+            "days": 3,
+            "calDays": 3
+          },
+          {
+            "status": "First Off Drawing Check",
+            "position": "U",
+            "from": "2026-11-12",
+            "to": "2026-11-12",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Rev A Drawing sent",
+            "position": "T",
+            "from": "2026-11-12",
+            "to": "2026-11-12",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-11-12",
+            "to": "2026-11-17",
+            "days": 3,
+            "calDays": 5
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-11-17",
+            "to": "2026-11-17",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Manufacturing Paperwork Produced",
+            "position": "U",
+            "from": "2026-11-17",
+            "to": "2026-11-17",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-11-17",
+            "to": "2026-11-18",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Pre-release handover meeting",
+            "position": "U",
+            "from": "2026-11-18",
+            "to": "2026-11-18",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Manufacturing Paperwork Produced",
+            "position": "U",
+            "from": "2026-11-18",
+            "to": "2026-12-01",
+            "days": 9,
+            "calDays": 13
+          },
+          {
+            "status": "Production Ticket Check",
+            "position": "U",
+            "from": "2026-12-01",
+            "to": null,
+            "days": 0,
+            "calDays": 0
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 61,
+          "calDays": 85
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2026-07-07",
+        "until": null,
+        "days": 104,
+        "calDays": 147
+      },
+      "stageDays": {
+        "working": 61,
+        "calendar": 85
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1932,
       "jobNumber": "117730",
       "projectName": "12A St Vincent Street",
@@ -15656,221 +15867,6 @@
       "stageDays": {
         "working": 113,
         "calendar": 160
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1448,
-      "jobNumber": "117245",
-      "projectName": "71 Gloucester Place",
-      "companyName": "GD Construction Ltd",
-      "value": 15658.94,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "D",
-      "remake": false,
-      "orderDate": "2026-07-06T00:00:00.000Z",
-      "orderTriggeredAt": "2026-07-06T16:26:55.777Z",
-      "releasedAt": null,
-      "deliveryDate": "2027-01-25T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-07-07T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-14T00:00:00.000Z",
-      "jobSummaryText": "7 Leaves, 7 Frames, 6 Miscellaneous",
-      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": "Beef",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": "Manufacturing Paperwork Produced",
-      "schedulingPosition": "U",
-      "percentComplete": 95,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 1006,
-      "phaseNumber": "3",
-      "sortDate": "2026-07-07T00:00:00.000Z",
-      "stageEnteredAt": "2026-09-07",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 180668,
-            "action": "Producing paperwork ",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-18T13:04:27Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          }
-        ],
-        "level": "amber"
-      },
-      "phaseTimes": {
-        "projectId": 1448,
-        "job": "117245",
-        "project": "71 Gloucester Place",
-        "phase": "3",
-        "value": 15658.94,
-        "start": "2026-09-07",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 61,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 61,
-          "totalCalDays": 85,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 85,
-          "waitingOnUsDays": 19,
-          "waitingOnClientDays": 42,
-          "holdsKnown": true
-        },
-        "currentStatus": {
-          "name": "Manufacturing Paperwork Produced",
-          "since": "2026-11-18",
-          "days": 9,
-          "calDays": 13
-        },
-        "stays": [
-          {
-            "status": "Waiting for Structural Openings",
-            "position": "T",
-            "from": "2026-09-07",
-            "to": "2026-10-29",
-            "days": 38,
-            "calDays": 52
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-10-29",
-            "to": "2026-11-03",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-03",
-            "to": "2026-11-04",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-11-04",
-            "to": "2026-11-09",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-09",
-            "to": "2026-11-12",
-            "days": 3,
-            "calDays": 3
-          },
-          {
-            "status": "First Off Drawing Check",
-            "position": "U",
-            "from": "2026-11-12",
-            "to": "2026-11-12",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Rev A Drawing sent",
-            "position": "T",
-            "from": "2026-11-12",
-            "to": "2026-11-12",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-11-12",
-            "to": "2026-11-17",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-11-17",
-            "to": "2026-11-17",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-11-17",
-            "to": "2026-11-17",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-11-17",
-            "to": "2026-11-18",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Pre-release handover meeting",
-            "position": "U",
-            "from": "2026-11-18",
-            "to": "2026-11-18",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-11-18",
-            "to": null,
-            "days": 9,
-            "calDays": 13
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 61,
-          "calDays": 85
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-07-07",
-        "until": null,
-        "days": 104,
-        "calDays": 147
-      },
-      "stageDays": {
-        "working": 61,
-        "calendar": 85
       },
       "invoiceMarker": null,
       "paymentMarker": null
