@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:23:47.884Z",
+  "generatedAt": "2026-12-01T11:43:47.838Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16,7 +16,7 @@
       "jobNumber": "116948",
       "projectName": "The George Hotel",
       "companyName": "West End Joiners & Builders Ltd",
-      "value": null,
+      "value": 310255.2,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -32,7 +32,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "343 Doors, 333 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "priceOrder": null,
@@ -3118,85 +3118,6 @@
       "stageDays": {
         "working": 135,
         "calendar": 193
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1902,
-      "jobNumber": "117700",
-      "projectName": "Highlands College",
-      "companyName": "Government of Jersey",
-      "value": 17032.54,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": "2026-04-24T10:50:12.647Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "9 Doors, 6 Frames, 49 Miscellaneous",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-04-20T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-04-28T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Government of Jersey"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-04-20T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-04-24T10:50:12.647Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169091,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-18",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-198192",
-            "action": "CRM event - Government of Jersey",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-11T14:09:45.695Z",
-            "completeBy": "2026-12-01",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 154,
-        "calendar": 221
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9956,6 +9877,85 @@
       "stageDays": {
         "working": 80,
         "calendar": 113
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1902,
+      "jobNumber": "117700",
+      "projectName": "Highlands College",
+      "companyName": "Government of Jersey",
+      "value": 17032.54,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": "2026-04-24T10:50:12.647Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "9 Doors, 6 Frames, 49 Miscellaneous",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-04-20T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-04-28T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Government of Jersey"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-04-20T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-04-24T10:50:12.647Z",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169091,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-02",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-460611",
+            "action": "CRM event - Government of Jersey",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-01T11:43:22.186Z",
+            "completeBy": "2026-12-02",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 154,
+        "calendar": 221
       },
       "invoiceMarker": null,
       "paymentMarker": null
