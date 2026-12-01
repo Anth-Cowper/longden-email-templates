@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:43:47.689Z",
+  "generatedAt": "2026-12-01T08:48:47.742Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1024,85 +1024,6 @@
       "stageDays": {
         "working": 11,
         "calendar": 15
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 95956,
-      "jobNumber": "117885",
-      "projectName": "7 Bathgate Road",
-      "companyName": "Tom Cairns",
-      "value": 4361.94,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": "2026-11-12T08:35:23.027Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "1 Doors, 1 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-11T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-10T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Tom Cairns"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-05T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-12T08:35:23.027Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169101,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-24",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-424327",
-            "action": "CRM Telephone Call - Tom Cairns",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T10:51:20.573Z",
-            "completeBy": "2027-01-27",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 13,
-        "calendar": 19
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5599,6 +5520,85 @@
       "stageDays": {
         "working": 17,
         "calendar": 25
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 95956,
+      "jobNumber": "117885",
+      "projectName": "7 Bathgate Road",
+      "companyName": "Tom Cairns",
+      "value": 4361.94,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "quoteDateSent": "2026-11-12T08:35:23.027Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "1 Doors, 1 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-11T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-10T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Tom Cairns"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-05T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-12T08:35:23.027Z",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169101,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-01-27",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-424327",
+            "action": "CRM Telephone Call - Tom Cairns",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T10:51:20.573Z",
+            "completeBy": "2027-01-27",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 13,
+        "calendar": 19
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -15328,9 +15328,9 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Rev A Drawing sent",
-      "schedulingPosition": "T",
-      "percentComplete": 20,
+      "schedulingStatusName": "Signed off into Production",
+      "schedulingPosition": "U",
+      "percentComplete": 93,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -15372,19 +15372,27 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Rev A Drawing sent",
-          "since": "2026-11-23",
-          "days": 6,
-          "calDays": 8
+          "name": "Signed off into Production",
+          "since": "2026-12-01",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
             "status": "Rev A Drawing sent",
             "position": "T",
             "from": "2026-11-23",
-            "to": null,
+            "to": "2026-12-01",
             "days": 6,
             "calDays": 8
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-12-01",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
