@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:03:47.984Z",
+  "generatedAt": "2026-12-01T17:03:48.051Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -9498,85 +9498,6 @@
       "stageDays": {
         "working": 136,
         "calendar": 194
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1927,
-      "jobNumber": "117725",
-      "projectName": "13 Ashworth Road",
-      "companyName": "LSD Architects",
-      "value": 18801.51,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "quoteDateSent": "2026-06-11T08:11:55.720Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "22 Doors, 18 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-05-13T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-05-20T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "LSD Architects"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-05-13T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-06-11T08:11:55.720Z",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169184,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-02-03",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-6788",
-            "action": "CRM Telephone Call - LSD Architects",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-06-18T09:11:13.051Z",
-            "completeBy": "2027-02-03",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 122,
-        "calendar": 173
       },
       "invoiceMarker": null,
       "paymentMarker": null
