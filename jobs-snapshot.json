@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:23:48.112Z",
+  "generatedAt": "2026-12-01T14:28:48.005Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -190,10 +190,10 @@
       "estimatedSignOff": null,
       "jobSummaryText": null,
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "madi",
       "priceOrder": null,
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "Madi Glen",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -20588,6 +20588,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117902",
+      "projectName": "60 Marlborough Place",
+      "companyName": "Griggs Homes"
+    },
+    {
       "jobNumber": "117787",
       "projectName": "Derby Guildhall Theatre",
       "companyName": null
@@ -20616,11 +20621,6 @@
       "jobNumber": "117886",
       "projectName": "31 and 32 Charles II Place",
       "companyName": null
-    },
-    {
-      "jobNumber": "117902",
-      "projectName": "60 Marlborough Place",
-      "companyName": "Griggs Homes"
     },
     {
       "jobNumber": "117878",
