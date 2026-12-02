@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:07:33.598Z",
+  "generatedAt": "2026-12-02T16:27:33.190Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16233,7 +16233,7 @@
       "companyName": "Morrison Construction - Central",
       "value": 2599.45,
       "phaseStatus": "Scheduling WIP",
-      "drawingRevision": null,
+      "drawingRevision": "A",
       "remake": false,
       "orderDate": "2026-06-29T00:00:00.000Z",
       "orderTriggeredAt": "2026-06-29T14:15:29.420Z",
@@ -19670,8 +19670,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 221972,
+            "action": "Pallet 1 ready for delivery (Phs1) - 12 items, sent by Glenda Bousfield",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-02T16:22:53Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
       },
       "stageDays": {
         "working": 40,
