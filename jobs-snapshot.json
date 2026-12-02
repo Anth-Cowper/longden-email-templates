@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:52:33.351Z",
+  "generatedAt": "2026-12-02T11:57:33.042Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14820,7 +14820,7 @@
       "companyName": "Contrakt Limited",
       "value": 2109,
       "phaseStatus": "Scheduling WIP",
-      "drawingRevision": null,
+      "drawingRevision": "A",
       "remake": false,
       "orderDate": "2024-10-24T00:00:00.000Z",
       "orderTriggeredAt": "2024-10-24T15:23:21.124Z",
