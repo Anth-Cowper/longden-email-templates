@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:37:28.980Z",
+  "generatedAt": "2026-12-02T02:42:32.929Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16808,8 +16808,8 @@
       "quoteDateSent": null,
       "depositPaidAt": "2026-08-06T00:00:00.000Z",
       "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
+      "jobSummaryText": "2 Leaves, 2 Frames",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
       "estimatorName": "Alfie Price",
       "priceOrder": null,
       "schedulerName": "Toe-knee",
@@ -17460,7 +17460,7 @@
       "quoteDateSent": null,
       "depositPaidAt": "2026-09-25T00:00:00.000Z",
       "estimatedSignOff": "2026-12-04T00:00:00.000Z",
-      "jobSummaryText": "2 Leaves, 16 Frames, 8 Miscellaneous",
+      "jobSummaryText": "2 Leaves, 16 Frames, 15 Miscellaneous",
       "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
       "estimatorName": "Alfie Price",
       "priceOrder": null,
@@ -20555,7 +20555,7 @@
       "remake": false,
       "orderDate": "2026-04-28T00:00:00.000Z",
       "orderTriggeredAt": "2026-04-28T08:35:05.191Z",
-      "releasedAt": null,
+      "releasedAt": "2026-12-01T08:51:21.230Z",
       "deliveryDate": "2026-12-25T00:00:00.000Z",
       "deliveryDateConfirmed": false,
       "deliveryDateConfirmedBy": null,
@@ -20585,8 +20585,8 @@
       "stage": "Production",
       "phaseId": 75575,
       "phaseNumber": "7",
-      "sortDate": null,
-      "stageEnteredAt": null,
+      "sortDate": "2026-12-01T08:51:21.230Z",
+      "stageEnteredAt": "2026-12-01T08:51:21.230Z",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
@@ -20607,7 +20607,10 @@
         ],
         "level": "green"
       },
-      "stageDays": null,
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
+      },
       "invoiceMarker": null,
       "paymentMarker": null,
       "cnc": {
