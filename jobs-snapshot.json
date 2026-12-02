@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:02:33.178Z",
+  "generatedAt": "2026-12-02T16:07:33.598Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1128,19 +1128,19 @@
             "target": null,
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-27T12:35:37Z",
-            "completeBy": "2026-12-04",
+            "completeBy": "2026-12-16",
             "kind": "task",
             "level": "green",
             "lineTag": null
           },
           {
-            "id": "crm-134972",
+            "id": "crm-469713",
             "action": "CRM Telephone Call - Trinity Renovations",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-02",
+            "createdAt": "2026-12-02T16:02:35.919Z",
+            "completeBy": "2026-12-16",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
