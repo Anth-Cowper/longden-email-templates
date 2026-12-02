@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:12:32.977Z",
+  "generatedAt": "2026-12-02T11:37:33.359Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -78,7 +78,7 @@
       "jobNumber": "117905",
       "projectName": "2 Fitzhardinge Street",
       "companyName": "Thompson Cole",
-      "value": null,
+      "value": 66849.29,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -96,7 +96,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "37 Doors, 31 Frames, 1 Screens",
       "materialSummaryText": null,
       "estimatorName": "Beef",
       "priceOrder": null,
