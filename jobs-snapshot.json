@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:17:33.082Z",
+  "generatedAt": "2026-12-02T12:27:33.114Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13578,17 +13578,6 @@
         "statusFlag": null,
         "statusSince": null,
         "openNotes": [
-          {
-            "id": 196137,
-            "action": "checks sent to Anth ",
-            "target": null,
-            "assignedTo": "Anth",
-            "createdAt": "2026-11-24T13:12:31Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          },
           {
             "id": 196141,
             "action": "A3 rift cut sample to send to xander",
