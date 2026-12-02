@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:37:33.524Z",
+  "generatedAt": "2026-12-02T15:42:33.180Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14220,7 +14220,7 @@
         "working": 6,
         "calendar": 8
       },
-      "invoiceMarker": null,
+      "invoiceMarker": "Invoiced",
       "paymentMarker": null
     },
     {
