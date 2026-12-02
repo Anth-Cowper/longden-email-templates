@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:57:33.185Z",
+  "generatedAt": "2026-12-02T17:12:33.188Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -8331,11 +8331,11 @@
             "lineTag": null
           },
           {
-            "id": "crm-469708",
+            "id": "crm-469717",
             "action": "CRM Telephone Call - Egg Contracts Ltd",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T15:52:11.152Z",
-            "completeBy": "2027-01-27",
+            "createdAt": "2026-12-02T17:12:25.383Z",
+            "completeBy": "2026-12-08",
             "kind": "crm",
             "level": "green"
           }
