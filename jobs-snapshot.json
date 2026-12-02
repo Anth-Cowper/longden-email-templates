@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:52:34.194Z",
+  "generatedAt": "2026-12-02T15:57:33.187Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1153,78 +1153,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 81193,
-      "jobNumber": "117879",
-      "projectName": "136 Tonbridge Road",
-      "companyName": "Gary Johns Architects",
-      "value": 8360.28,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-02T14:55:45.887Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "4 Doors, 2 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-03T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Gary Johns Architects"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-02T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-02T14:55:45.887Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": "crm-324619",
-            "action": "CRM event - Gary Johns Architects",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-18T08:53:07.430Z",
-            "completeBy": "2026-12-02",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 22,
-        "calendar": 30
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 83302,
       "jobNumber": "117880",
       "projectName": "Paterson's Partitions LT",
@@ -2006,89 +1934,6 @@
       "stageDays": {
         "working": 11,
         "calendar": 15
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2040,
-      "jobNumber": "117838",
-      "projectName": "St Michael le Belfrey",
-      "companyName": "Egg Contracts Ltd",
-      "value": 38867.14,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-10-15T09:51:58.137Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "30 Doors, 17 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-09-15T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-10-09T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Egg Contracts Ltd"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-09-15T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-10-15T09:51:58.137Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169129,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-02",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-469708",
-            "action": "CRM Telephone Call - Egg Contracts Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T15:52:11.152Z",
-            "completeBy": "2027-01-27",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 34,
-        "calendar": 48
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6992,6 +6837,78 @@
       "paymentMarker": null
     },
     {
+      "projectId": 81193,
+      "jobNumber": "117879",
+      "projectName": "136 Tonbridge Road",
+      "companyName": "Gary Johns Architects",
+      "value": 8360.28,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-11-02T14:55:45.887Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "4 Doors, 2 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-02T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-03T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Gary Johns Architects"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-02T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-02T14:55:45.887Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": "crm-469710",
+            "action": "CRM event - Gary Johns Architects",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T15:57:24.418Z",
+            "completeBy": "2026-12-16",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 22,
+        "calendar": 30
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 81184,
       "jobNumber": "117878",
       "projectName": "Pembroke College (Staircase 1-4)",
@@ -8283,6 +8200,89 @@
       "stageDays": {
         "working": 42,
         "calendar": 58
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2040,
+      "jobNumber": "117838",
+      "projectName": "St Michael le Belfrey",
+      "companyName": "Egg Contracts Ltd",
+      "value": 38867.14,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-10-15T09:51:58.137Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "30 Doors, 17 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-09-15T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-10-09T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Egg Contracts Ltd"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-09-15T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-10-15T09:51:58.137Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169129,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-01-27",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-469708",
+            "action": "CRM Telephone Call - Egg Contracts Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T15:52:11.152Z",
+            "completeBy": "2027-01-27",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 34,
+        "calendar": 48
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -22454,11 +22454,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117879",
-      "projectName": "136 Tonbridge Road",
-      "companyName": null
-    },
-    {
       "jobNumber": "117883",
       "projectName": "Stoneleigh Abbey",
       "companyName": null
@@ -22466,6 +22461,11 @@
     {
       "jobNumber": "117907",
       "projectName": "The Grange Hospital",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117879",
+      "projectName": "136 Tonbridge Road",
       "companyName": null
     },
     {
