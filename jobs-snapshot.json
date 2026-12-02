@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:07:33.556Z",
+  "generatedAt": "2026-12-02T15:22:33.337Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -695,8 +695,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-469702",
+            "action": "CRM event - DC Roofing Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T15:19:31.877Z",
+            "completeBy": "2027-02-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 14,
