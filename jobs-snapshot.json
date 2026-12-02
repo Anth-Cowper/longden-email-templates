@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:22:33.328Z",
+  "generatedAt": "2026-12-02T13:27:33.308Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -21930,7 +21930,7 @@
       "remake": true,
       "orderDate": "2025-12-18T00:00:00.000Z",
       "orderTriggeredAt": "2025-12-18T16:00:08.043Z",
-      "releasedAt": null,
+      "releasedAt": "2026-12-02T12:29:51.200Z",
       "deliveryDate": "2027-01-15T00:00:00.000Z",
       "deliveryDateConfirmed": false,
       "deliveryDateConfirmedBy": null,
@@ -21960,8 +21960,8 @@
       "stage": "Remedial",
       "phaseId": 45241,
       "phaseNumber": "4",
-      "sortDate": null,
-      "stageEnteredAt": null,
+      "sortDate": "2026-12-02T12:29:51.200Z",
+      "stageEnteredAt": "2026-12-02T12:29:51.200Z",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
@@ -21982,7 +21982,10 @@
         ],
         "level": "amber"
       },
-      "stageDays": null,
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
       "invoiceMarker": null,
       "paymentMarker": null,
       "cnc": {
