@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:47:32.967Z",
+  "generatedAt": "2026-12-02T10:52:32.970Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13831,225 +13831,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1473,
-      "jobNumber": "117270",
-      "projectName": "22 Holland Park",
-      "companyName": "RW Armstrong & Sons Ltd",
-      "value": 59468.94,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "b",
-      "remake": false,
-      "orderDate": "2025-07-04T00:00:00.000Z",
-      "orderTriggeredAt": "2025-07-04T11:41:04.519Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2025-07-11T00:00:00.000Z",
-      "estimatedSignOff": "2027-01-08T00:00:00.000Z",
-      "jobSummaryText": "21 Leaves, 45 Frames, 2 Miscellaneous",
-      "materialSummaryText": "Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "Beef",
-      "priceOrder": null,
-      "schedulerName": "madi",
-      "estimatorFullName": "Beth Oliver-Williams",
-      "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "On Hold Client",
-      "schedulingPosition": "T",
-      "percentComplete": 58,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 844,
-      "phaseNumber": "1",
-      "sortDate": "2025-07-11T00:00:00.000Z",
-      "stageEnteredAt": "2025-07-23",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 221968,
-            "action": "RFI required",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-02T10:47:28Z",
-            "completeBy": "2026-12-02",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": {
-        "projectId": 1473,
-        "job": "117270",
-        "project": "22 Holland Park",
-        "phase": "1",
-        "value": 59468.94,
-        "start": "2025-07-23",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 346,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 346,
-          "totalCalDays": 497,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 497,
-          "waitingOnUsDays": 30,
-          "waitingOnClientDays": 161,
-          "holdsKnown": false
-        },
-        "currentStatus": {
-          "name": "On Hold Client",
-          "since": "2026-12-02",
-          "days": 0,
-          "calDays": 0
-        },
-        "stays": [
-          {
-            "status": "Repricing all Items",
-            "position": "U",
-            "from": "2026-03-03",
-            "to": "2026-03-05",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Pricing sent",
-            "position": "T",
-            "from": "2026-03-05",
-            "to": "2026-03-18",
-            "days": 9,
-            "calDays": 13
-          },
-          {
-            "status": "Waiting Client Response",
-            "position": "T",
-            "from": "2026-03-18",
-            "to": "2026-04-23",
-            "days": 24,
-            "calDays": 36
-          },
-          {
-            "status": "Revised drawings sent [2]",
-            "position": "T",
-            "from": "2026-04-23",
-            "to": "2026-05-29",
-            "days": 24,
-            "calDays": 36
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-05-29",
-            "to": "2026-06-03",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Moulding sample Longden",
-            "position": "U",
-            "from": "2026-06-03",
-            "to": "2026-06-03",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "moulding samples client",
-            "position": "T",
-            "from": "2026-06-03",
-            "to": "2026-06-05",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Longden Scheduled meeting",
-            "position": "U",
-            "from": "2026-06-05",
-            "to": "2026-06-26",
-            "days": 15,
-            "calDays": 21
-          },
-          {
-            "status": "Waiting For Wall Depths",
-            "position": "T",
-            "from": "2026-06-26",
-            "to": "2026-07-15",
-            "days": 13,
-            "calDays": 19
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-07-15",
-            "to": "2026-07-29",
-            "days": 10,
-            "calDays": 14
-          },
-          {
-            "status": "Revised drawings sent [3]",
-            "position": "T",
-            "from": "2026-07-29",
-            "to": "2026-09-18",
-            "days": 36,
-            "calDays": 51
-          },
-          {
-            "status": "Waiting Client Response",
-            "position": "T",
-            "from": "2026-09-18",
-            "to": "2026-12-02",
-            "days": 53,
-            "calDays": 75
-          },
-          {
-            "status": "On Hold Client",
-            "position": "T",
-            "from": "2026-12-02",
-            "to": null,
-            "days": 0,
-            "calDays": 0
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 346,
-          "calDays": 497
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2025-07-11",
-        "until": null,
-        "days": 354,
-        "calDays": 509
-      },
-      "stageDays": {
-        "working": 346,
-        "calendar": 497
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1448,
       "jobNumber": "117245",
       "projectName": "71 Gloucester Place",
@@ -15480,6 +15261,213 @@
       "stageDays": {
         "working": 44,
         "calendar": 62
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1473,
+      "jobNumber": "117270",
+      "projectName": "22 Holland Park",
+      "companyName": "RW Armstrong & Sons Ltd",
+      "value": 59468.94,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": "b",
+      "remake": false,
+      "orderDate": "2025-07-04T00:00:00.000Z",
+      "orderTriggeredAt": "2025-07-04T11:41:04.519Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2025-07-11T00:00:00.000Z",
+      "estimatedSignOff": "2027-01-08T00:00:00.000Z",
+      "jobSummaryText": "21 Leaves, 45 Frames, 2 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "Beef",
+      "priceOrder": null,
+      "schedulerName": "madi",
+      "estimatorFullName": "Beth Oliver-Williams",
+      "schedulerFullName": "Madi Glen",
+      "schedulingStatusName": "On Hold Client",
+      "schedulingPosition": "T",
+      "percentComplete": 58,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 844,
+      "phaseNumber": "1",
+      "sortDate": "2025-07-11T00:00:00.000Z",
+      "stageEnteredAt": "2025-07-23",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "phaseTimes": {
+        "projectId": 1473,
+        "job": "117270",
+        "project": "22 Holland Park",
+        "phase": "1",
+        "value": 59468.94,
+        "start": "2025-07-23",
+        "startedBy": "added",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 346,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 346,
+          "totalCalDays": 497,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 497,
+          "waitingOnUsDays": 30,
+          "waitingOnClientDays": 161,
+          "holdsKnown": false
+        },
+        "currentStatus": {
+          "name": "On Hold Client",
+          "since": "2026-12-02",
+          "days": 0,
+          "calDays": 0
+        },
+        "stays": [
+          {
+            "status": "Repricing all Items",
+            "position": "U",
+            "from": "2026-03-03",
+            "to": "2026-03-05",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Pricing sent",
+            "position": "T",
+            "from": "2026-03-05",
+            "to": "2026-03-18",
+            "days": 9,
+            "calDays": 13
+          },
+          {
+            "status": "Waiting Client Response",
+            "position": "T",
+            "from": "2026-03-18",
+            "to": "2026-04-23",
+            "days": 24,
+            "calDays": 36
+          },
+          {
+            "status": "Revised drawings sent [2]",
+            "position": "T",
+            "from": "2026-04-23",
+            "to": "2026-05-29",
+            "days": 24,
+            "calDays": 36
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-05-29",
+            "to": "2026-06-03",
+            "days": 3,
+            "calDays": 5
+          },
+          {
+            "status": "Moulding sample Longden",
+            "position": "U",
+            "from": "2026-06-03",
+            "to": "2026-06-03",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "moulding samples client",
+            "position": "T",
+            "from": "2026-06-03",
+            "to": "2026-06-05",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Longden Scheduled meeting",
+            "position": "U",
+            "from": "2026-06-05",
+            "to": "2026-06-26",
+            "days": 15,
+            "calDays": 21
+          },
+          {
+            "status": "Waiting For Wall Depths",
+            "position": "T",
+            "from": "2026-06-26",
+            "to": "2026-07-15",
+            "days": 13,
+            "calDays": 19
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-07-15",
+            "to": "2026-07-29",
+            "days": 10,
+            "calDays": 14
+          },
+          {
+            "status": "Revised drawings sent [3]",
+            "position": "T",
+            "from": "2026-07-29",
+            "to": "2026-09-18",
+            "days": 36,
+            "calDays": 51
+          },
+          {
+            "status": "Waiting Client Response",
+            "position": "T",
+            "from": "2026-09-18",
+            "to": "2026-12-02",
+            "days": 53,
+            "calDays": 75
+          },
+          {
+            "status": "On Hold Client",
+            "position": "T",
+            "from": "2026-12-02",
+            "to": null,
+            "days": 0,
+            "calDays": 0
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 346,
+          "calDays": 497
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2025-07-11",
+        "until": null,
+        "days": 354,
+        "calDays": 509
+      },
+      "stageDays": {
+        "working": 346,
+        "calendar": 497
       },
       "invoiceMarker": null,
       "paymentMarker": null
