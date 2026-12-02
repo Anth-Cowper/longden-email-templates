@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:52:33.701Z",
+  "generatedAt": "2026-12-02T15:07:33.556Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -69,68 +69,6 @@
       "stageDays": {
         "working": 0,
         "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 129698,
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
-      "companyName": "DC Roofing Limited",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": "Beef",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Beth Oliver-Williams",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-12T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-01T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-11-19T00:00:00.000Z",
-      "quotedCompanies": [
-        "DC Roofing Limited"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-01T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-12T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 14,
-        "calendar": 20
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -701,6 +639,68 @@
       "stageDays": {
         "working": 36,
         "calendar": 50
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 129698,
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
+      "companyName": "DC Roofing Limited",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "Beef",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "Beth Oliver-Williams",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-12T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-14T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-11-19T00:00:00.000Z",
+      "quotedCompanies": [
+        "DC Roofing Limited"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2027-01-14T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-12T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 14,
+        "calendar": 20
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -22489,6 +22489,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
+      "companyName": null
+    },
+    {
       "jobNumber": "117877",
       "projectName": "George and Dragon Hall",
       "companyName": null
@@ -22501,11 +22506,6 @@
     {
       "jobNumber": "117540",
       "projectName": "4 The Stables",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
       "companyName": null
     },
     {
