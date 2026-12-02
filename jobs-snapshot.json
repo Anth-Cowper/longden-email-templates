@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:22:33.337Z",
+  "generatedAt": "2026-12-02T15:32:33.148Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1040,13 +1040,13 @@
             "lineTag": null
           },
           {
-            "id": "crm-460614",
+            "id": "crm-469704",
             "action": "CRM event - Leconfield Property Group",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-01T12:00:12.629Z",
-            "completeBy": "2026-12-02",
+            "createdAt": "2026-12-02T15:31:18.076Z",
+            "completeBy": "2026-12-07",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
