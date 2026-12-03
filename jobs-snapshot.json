@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:07:38.062Z",
+  "generatedAt": "2026-12-03T10:12:02.568Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4841,7 +4841,7 @@
         "PAL Fire Protection"
       ],
       "quoteRevision": 2,
-      "clientRevision": false,
+      "clientRevision": true,
       "stage": "Estimating",
       "phaseId": null,
       "phaseNumber": null,
@@ -13848,6 +13848,265 @@
       "paymentMarker": null
     },
     {
+      "projectId": 2029,
+      "jobNumber": "117827",
+      "projectName": "5 Denmark Street",
+      "companyName": "Sterling Property Holdings Ltd",
+      "value": 22479.4,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": "D",
+      "remake": false,
+      "orderDate": "2026-09-25T00:00:00.000Z",
+      "orderTriggeredAt": "2026-09-23T14:36:12.535Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-09-25T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
+      "jobSummaryText": "2 Leaves, 16 Frames, 15 Miscellaneous",
+      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "Alfie Price",
+      "priceOrder": null,
+      "schedulerName": "Toe-knee",
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": "Tony Oliver",
+      "schedulingStatusName": "Production Ticket Check",
+      "schedulingPosition": "U",
+      "percentComplete": 98,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 1016,
+      "phaseNumber": "1",
+      "sortDate": "2026-09-25T00:00:00.000Z",
+      "stageEnteredAt": "2026-09-25",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": "Production Ticket Check",
+        "statusSince": "2026-12-03T10:10:42Z",
+        "openNotes": [
+          {
+            "id": 224561,
+            "action": "check",
+            "target": null,
+            "assignedTo": "Anth",
+            "createdAt": "2026-12-03T10:11:18Z",
+            "completeBy": "2026-12-07",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "phaseTimes": {
+        "projectId": 2029,
+        "job": "117827",
+        "project": "5 Denmark Street",
+        "phase": "1",
+        "value": 22479.4,
+        "start": "2026-09-25",
+        "startedBy": "deposit",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 49,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 49,
+          "totalCalDays": 69,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 69,
+          "waitingOnUsDays": 8,
+          "waitingOnClientDays": 41,
+          "holdsKnown": true
+        },
+        "currentStatus": {
+          "name": "Production Ticket Check",
+          "since": "2026-12-03",
+          "days": 0,
+          "calDays": 0
+        },
+        "stays": [
+          {
+            "status": "Initial RFI Sent",
+            "position": "T",
+            "from": "2026-09-25",
+            "to": "2026-10-06",
+            "days": 7,
+            "calDays": 11
+          },
+          {
+            "status": "Waiting for Structural Openings",
+            "position": "T",
+            "from": "2026-10-06",
+            "to": "2026-10-06",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-10-06",
+            "to": "2026-10-08",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Design Query Client",
+            "position": "T",
+            "from": "2026-10-08",
+            "to": "2026-10-26",
+            "days": 12,
+            "calDays": 18
+          },
+          {
+            "status": "Client Scheduled Meeting",
+            "position": "T",
+            "from": "2026-10-26",
+            "to": "2026-10-27",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-10-27",
+            "to": "2026-10-27",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Client Scheduled Meeting",
+            "position": "T",
+            "from": "2026-10-27",
+            "to": "2026-10-27",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-10-27",
+            "to": "2026-10-28",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-10-28",
+            "to": "2026-10-28",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-10-28",
+            "to": "2026-10-29",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Revised drawings sent [1]",
+            "position": "T",
+            "from": "2026-10-29",
+            "to": "2026-11-10",
+            "days": 8,
+            "calDays": 12
+          },
+          {
+            "status": "Waiting Client Response",
+            "position": "T",
+            "from": "2026-11-10",
+            "to": "2026-11-10",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Waiting Client Response",
+            "position": "T",
+            "from": "2026-11-10",
+            "to": "2026-11-18",
+            "days": 6,
+            "calDays": 8
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-11-18",
+            "to": "2026-11-20",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Revised drawings sent [2]",
+            "position": "T",
+            "from": "2026-11-20",
+            "to": "2026-11-24",
+            "days": 2,
+            "calDays": 4
+          },
+          {
+            "status": "Redrawing With Mouldings [3]",
+            "position": "U",
+            "from": "2026-11-24",
+            "to": "2026-11-26",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Waiting for Sign Off",
+            "position": "T",
+            "from": "2026-11-26",
+            "to": "2026-12-03",
+            "days": 5,
+            "calDays": 7
+          },
+          {
+            "status": "Production Ticket Check",
+            "position": "U",
+            "from": "2026-12-03",
+            "to": null,
+            "days": 0,
+            "calDays": 0
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 49,
+          "calDays": 69
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2026-09-25",
+        "until": null,
+        "days": 49,
+        "calDays": 69
+      },
+      "stageDays": {
+        "working": 49,
+        "calendar": 69
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 486,
       "jobNumber": "116273",
       "projectName": "26 Gilston Road",
@@ -17417,245 +17676,6 @@
       "stageDays": {
         "working": 51,
         "calendar": 71
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2029,
-      "jobNumber": "117827",
-      "projectName": "5 Denmark Street",
-      "companyName": "Sterling Property Holdings Ltd",
-      "value": 22479.4,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "D",
-      "remake": false,
-      "orderDate": "2026-09-25T00:00:00.000Z",
-      "orderTriggeredAt": "2026-09-23T14:36:12.535Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-09-25T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
-      "jobSummaryText": "2 Leaves, 16 Frames, 15 Miscellaneous",
-      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": "Toe-knee",
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Waiting for Sign Off",
-      "schedulingPosition": "T",
-      "percentComplete": 77,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 1016,
-      "phaseNumber": "1",
-      "sortDate": "2026-09-25T00:00:00.000Z",
-      "stageEnteredAt": "2026-09-25",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "phaseTimes": {
-        "projectId": 2029,
-        "job": "117827",
-        "project": "5 Denmark Street",
-        "phase": "1",
-        "value": 22479.4,
-        "start": "2026-09-25",
-        "startedBy": "deposit",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 49,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 49,
-          "totalCalDays": 69,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 69,
-          "waitingOnUsDays": 8,
-          "waitingOnClientDays": 41,
-          "holdsKnown": true
-        },
-        "currentStatus": {
-          "name": "Waiting for Sign Off",
-          "since": "2026-11-26",
-          "days": 5,
-          "calDays": 7
-        },
-        "stays": [
-          {
-            "status": "Initial RFI Sent",
-            "position": "T",
-            "from": "2026-09-25",
-            "to": "2026-10-06",
-            "days": 7,
-            "calDays": 11
-          },
-          {
-            "status": "Waiting for Structural Openings",
-            "position": "T",
-            "from": "2026-10-06",
-            "to": "2026-10-06",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-10-06",
-            "to": "2026-10-08",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-10-08",
-            "to": "2026-10-26",
-            "days": 12,
-            "calDays": 18
-          },
-          {
-            "status": "Client Scheduled Meeting",
-            "position": "T",
-            "from": "2026-10-26",
-            "to": "2026-10-27",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-10-27",
-            "to": "2026-10-27",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Client Scheduled Meeting",
-            "position": "T",
-            "from": "2026-10-27",
-            "to": "2026-10-27",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-10-27",
-            "to": "2026-10-28",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-10-28",
-            "to": "2026-10-28",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-10-28",
-            "to": "2026-10-29",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Revised drawings sent [1]",
-            "position": "T",
-            "from": "2026-10-29",
-            "to": "2026-11-10",
-            "days": 8,
-            "calDays": 12
-          },
-          {
-            "status": "Waiting Client Response",
-            "position": "T",
-            "from": "2026-11-10",
-            "to": "2026-11-10",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Waiting Client Response",
-            "position": "T",
-            "from": "2026-11-10",
-            "to": "2026-11-18",
-            "days": 6,
-            "calDays": 8
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-11-18",
-            "to": "2026-11-20",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Revised drawings sent [2]",
-            "position": "T",
-            "from": "2026-11-20",
-            "to": "2026-11-24",
-            "days": 2,
-            "calDays": 4
-          },
-          {
-            "status": "Redrawing With Mouldings [3]",
-            "position": "U",
-            "from": "2026-11-24",
-            "to": "2026-11-26",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Waiting for Sign Off",
-            "position": "T",
-            "from": "2026-11-26",
-            "to": null,
-            "days": 5,
-            "calDays": 7
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 49,
-          "calDays": 69
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-09-25",
-        "until": null,
-        "days": 49,
-        "calDays": 69
-      },
-      "stageDays": {
-        "working": 49,
-        "calendar": 69
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -24542,6 +24562,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117593",
+      "projectName": "56 Queen Anne Street",
+      "companyName": null
+    },
+    {
       "jobNumber": "117529",
       "projectName": "116 Regent Park Road",
       "companyName": "Vitpol Building Services Ltd"
@@ -24554,11 +24579,6 @@
     {
       "jobNumber": "117875",
       "projectName": "27 Fountain House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117593",
-      "projectName": "56 Queen Anne Street",
       "companyName": null
     },
     {
