@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:52:37.972Z",
+  "generatedAt": "2026-12-03T09:02:37.357Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -161,7 +161,7 @@
       "jobNumber": "117902",
       "projectName": "60 Marlborough Place",
       "companyName": "Griggs Homes",
-      "value": null,
+      "value": 49554.97,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -179,7 +179,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "34 Doors, 21 Frames",
       "materialSummaryText": null,
       "estimatorName": "madi",
       "priceOrder": null,
