@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:27:07.767Z",
+  "generatedAt": "2026-12-03T11:37:09.799Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14050,7 +14050,19 @@
       "flagged": {
         "statusFlag": "First Off Drawing Check",
         "statusSince": "2026-12-03T11:26:39Z",
-        "openNotes": [],
+        "openNotes": [
+          {
+            "id": 227149,
+            "action": "1st Check",
+            "target": null,
+            "assignedTo": "Anth",
+            "createdAt": "2026-12-03T11:32:50Z",
+            "completeBy": "2026-12-03",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
         "level": "red"
       },
       "phaseTimes": {
