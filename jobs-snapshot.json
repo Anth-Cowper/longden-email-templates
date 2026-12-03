@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:17:07.684Z",
+  "generatedAt": "2026-12-03T10:27:08.596Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -30,7 +30,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": null,
+      "quoteQueue": 1,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -113,7 +113,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": null,
+      "quoteQueue": 2,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -196,7 +196,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 3,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -258,7 +258,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 4,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -302,130 +302,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 182905,
-      "jobNumber": "117907",
-      "projectName": "The Grange Hospital",
-      "companyName": "John Weaver Contractors Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-04T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-09T00:00:00.000Z",
-      "quotedCompanies": [
-        "John Weaver Contractors Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-04T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-02T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 182942,
-      "jobNumber": "117909",
-      "projectName": "36 St Johns Wood Road",
-      "companyName": "Mivan",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-04T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-09T00:00:00.000Z",
-      "quotedCompanies": [
-        "Mivan"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-04T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-02T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 106576,
       "jobNumber": "117894",
       "projectName": "Garden Cottage",
@@ -444,7 +320,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 5,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -509,6 +385,130 @@
       "paymentMarker": null
     },
     {
+      "projectId": 182905,
+      "jobNumber": "117907",
+      "projectName": "The Grange Hospital",
+      "companyName": "John Weaver Contractors Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 6,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-04T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-09T00:00:00.000Z",
+      "quotedCompanies": [
+        "John Weaver Contractors Ltd"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-04T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-02T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 182942,
+      "jobNumber": "117909",
+      "projectName": "36 St Johns Wood Road",
+      "companyName": "Mivan",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 7,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-04T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-09T00:00:00.000Z",
+      "quotedCompanies": [
+        "Mivan"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-04T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-02T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 98113,
       "jobNumber": "117891",
       "projectName": "5 Pembroke Villas",
@@ -527,7 +527,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 8,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -589,7 +589,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": null,
+      "quoteQueue": 9,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -683,7 +683,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 10,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -745,7 +745,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 11,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -807,7 +807,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": null,
+      "quoteQueue": 12,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -890,7 +890,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 13,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -962,7 +962,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 14,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -1024,7 +1024,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 15,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -1086,7 +1086,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": null,
+      "quoteQueue": 16,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -22052,18 +22052,13 @@
   ],
   "allJobs": [
     {
-      "jobNumber": "117906",
-      "projectName": "Mells Square",
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
@@ -22092,13 +22087,28 @@
       "companyName": null
     },
     {
+      "jobNumber": "117906",
+      "projectName": "Mells Square",
+      "companyName": null
+    },
+    {
       "jobNumber": "117903",
       "projectName": "46 South Eaton Place",
       "companyName": null
     },
     {
+      "jobNumber": "117891",
+      "projectName": "5 Pembroke Villas",
+      "companyName": null
+    },
+    {
       "jobNumber": "117536",
       "projectName": "London City Lionesses Training Ground",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
@@ -22117,11 +22127,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117907",
-      "projectName": "The Grange Hospital",
-      "companyName": null
-    },
-    {
       "jobNumber": "117879",
       "projectName": "136 Tonbridge Road",
       "companyName": null
@@ -22129,11 +22134,6 @@
     {
       "jobNumber": "117878",
       "projectName": "Pembroke College (Staircase 1-4)",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117900",
-      "projectName": "Bell House",
       "companyName": null
     },
     {
@@ -22162,8 +22162,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
+      "jobNumber": "117900",
+      "projectName": "Bell House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117907",
+      "projectName": "The Grange Hospital",
       "companyName": null
     },
     {
@@ -22197,18 +22202,23 @@
       "companyName": null
     },
     {
+      "jobNumber": "117908",
+      "projectName": "Parkhead Station House",
+      "companyName": null
+    },
+    {
       "jobNumber": "117870",
       "projectName": "Bee and Station",
       "companyName": null
     },
     {
-      "jobNumber": "117889",
-      "projectName": "Walton Park",
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
-      "jobNumber": "117908",
-      "projectName": "Parkhead Station House",
+      "jobNumber": "117889",
+      "projectName": "Walton Park",
       "companyName": null
     },
     {
@@ -22247,13 +22257,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117909",
-      "projectName": "36 St Johns Wood Road",
+      "jobNumber": "117874",
+      "projectName": "Flat 38, Old Court Road",
       "companyName": null
     },
     {
-      "jobNumber": "117874",
-      "projectName": "Flat 38, Old Court Road",
+      "jobNumber": "117909",
+      "projectName": "36 St Johns Wood Road",
       "companyName": null
     },
     {
@@ -22539,11 +22549,6 @@
     {
       "jobNumber": "117820",
       "projectName": "40-42 Ebury Street",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117891",
-      "projectName": "5 Pembroke Villas",
       "companyName": null
     },
     {
@@ -23582,6 +23587,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
+    },
+    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -23639,11 +23649,6 @@
     {
       "jobNumber": "117799",
       "projectName": "The Carrington",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
       "companyName": null
     },
     {
@@ -23707,11 +23712,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117860",
-      "projectName": "1&2 Cumberland Place",
-      "companyName": null
-    },
-    {
       "jobNumber": "117862",
       "projectName": "Birmingham Botanical Gardens",
       "companyName": null
@@ -23719,6 +23719,11 @@
     {
       "jobNumber": "117614",
       "projectName": "Flat 9",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117860",
+      "projectName": "1&2 Cumberland Place",
       "companyName": null
     },
     {
@@ -24382,13 +24387,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117859",
-      "projectName": "14 Warwick Road",
+      "jobNumber": "117838",
+      "projectName": "St Michael le Belfrey",
       "companyName": null
     },
     {
-      "jobNumber": "117838",
-      "projectName": "St Michael le Belfrey",
+      "jobNumber": "117859",
+      "projectName": "14 Warwick Road",
       "companyName": null
     },
     {
@@ -24459,11 +24464,6 @@
     {
       "jobNumber": "117840",
       "projectName": "BYD / Honda Development",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -24542,13 +24542,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117868",
-      "projectName": "17-22 South Audley Street",
+      "jobNumber": "117767",
+      "projectName": "BRNC Dartmouth College",
       "companyName": null
     },
     {
-      "jobNumber": "117767",
-      "projectName": "BRNC Dartmouth College",
+      "jobNumber": "117868",
+      "projectName": "17-22 South Audley Street",
       "companyName": null
     },
     {
