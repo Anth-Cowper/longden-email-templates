@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:17:07.749Z",
+  "generatedAt": "2026-12-03T11:22:07.761Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -10983,7 +10983,7 @@
       "deliveryDateConfirmedAt": null,
       "expectedCompletionDate": null,
       "disputedOn": null,
-      "salesStage": null,
+      "salesStage": "Secured",
       "quoteQueue": null,
       "quoteDateSent": "2026-10-13T12:53:53.663Z",
       "depositPaidAt": null,
