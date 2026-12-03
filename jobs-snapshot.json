@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:28:45.654Z",
+  "generatedAt": "2026-12-03T14:38:45.142Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -3391,13 +3391,13 @@
             "lineTag": null
           },
           {
-            "id": "crm-460611",
+            "id": "crm-496998",
             "action": "CRM event - Government of Jersey",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-01T11:43:22.186Z",
-            "completeBy": "2026-12-02",
+            "createdAt": "2026-12-03T14:34:24.666Z",
+            "completeBy": "2026-12-09",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
