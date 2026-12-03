@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:47:37.316Z",
+  "generatedAt": "2026-12-03T07:52:37.322Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1033,104 +1033,6 @@
       "stageDays": {
         "working": 13,
         "calendar": 17
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 98105,
-      "jobNumber": "117889",
-      "projectName": "Walton Park",
-      "companyName": "3B Construction · Ashleigh (Scotland) Ltd · Brian Carson Building Contractors Limited · Broatch Construction Ltd · RH Irving Construction Ltd",
-      "value": 33986.77,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-01T15:17:46.053Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "20 Doors, 16 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-01T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": "2026-12-08T00:00:00.000Z",
-      "quotedCompanies": [
-        "3B Construction",
-        "Ashleigh (Scotland) Ltd",
-        "Brian Carson Building Contractors Limited",
-        "Broatch Construction Ltd",
-        "RH Irving Construction Ltd"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": null,
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-01T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169197,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-02-16",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 219379,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-01T15:21:46Z",
-            "completeBy": "2026-12-08",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-134973",
-            "action": "CRM Telephone Call - RH Irving Construction Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2027-02-16",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 2,
-        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6438,6 +6340,104 @@
       "stageDays": {
         "working": 3,
         "calendar": 3
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 98105,
+      "jobNumber": "117889",
+      "projectName": "Walton Park",
+      "companyName": "3B Construction · Ashleigh (Scotland) Ltd · Brian Carson Building Contractors Limited · Broatch Construction Ltd · RH Irving Construction Ltd",
+      "value": 33986.77,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-03T07:49:36.080Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "20 Doors, 16 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-20T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-25T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "3B Construction",
+        "Ashleigh (Scotland) Ltd",
+        "Brian Carson Building Contractors Limited",
+        "Broatch Construction Ltd",
+        "RH Irving Construction Ltd"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-06T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-03T07:49:36.080Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169197,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-02-16",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": 219379,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-01T15:21:46Z",
+            "completeBy": "2026-12-08",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-134973",
+            "action": "CRM Telephone Call - RH Irving Construction Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2027-02-16",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
