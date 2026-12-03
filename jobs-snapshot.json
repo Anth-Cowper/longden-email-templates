@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:18:45.030Z",
+  "generatedAt": "2026-12-03T13:28:45.709Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -30,7 +30,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 2,
+      "quoteQueue": 1,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -113,7 +113,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 3,
+      "quoteQueue": 2,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -152,6 +152,89 @@
       "stageDays": {
         "working": 1,
         "calendar": 1
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1696,
+      "jobNumber": "117494",
+      "projectName": "31 Wilton Place",
+      "companyName": "InteriorLAB",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": 3,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-10T00:00:00.000Z",
+      "quotedCompanies": [
+        "InteriorLAB"
+      ],
+      "quoteRevision": 5,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-07T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-03T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 196125,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-24T08:32:59Z",
+            "completeBy": "2026-12-15",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-424331",
+            "action": "CRM event - InteriorLAB",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T11:55:38.407Z",
+            "completeBy": "2026-12-15",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4927,7 +5010,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 1,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-03T12:14:00Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12252,89 +12335,6 @@
       "stageDays": {
         "working": 318,
         "calendar": 456
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1696,
-      "jobNumber": "117494",
-      "projectName": "31 Wilton Place",
-      "companyName": "InteriorLAB",
-      "value": 28928.22,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-24T08:32:00Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "19 Doors, 19 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-16T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "InteriorLAB"
-      ],
-      "quoteRevision": 5,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2025-09-02T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-24T08:32:00Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 196125,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-24T08:32:59Z",
-            "completeBy": "2026-12-15",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-424331",
-            "action": "CRM event - InteriorLAB",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T11:55:38.407Z",
-            "completeBy": "2026-12-15",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 7,
-        "calendar": 9
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21621,13 +21621,28 @@
   ],
   "allJobs": [
     {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
+      "jobNumber": "117906",
+      "projectName": "Mells Square",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117891",
+      "projectName": "5 Pembroke Villas",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -21656,18 +21671,8 @@
       "companyName": null
     },
     {
-      "jobNumber": "117906",
-      "projectName": "Mells Square",
-      "companyName": null
-    },
-    {
       "jobNumber": "117903",
       "projectName": "46 South Eaton Place",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117891",
-      "projectName": "5 Pembroke Villas",
       "companyName": null
     },
     {
@@ -21676,18 +21681,8 @@
       "companyName": null
     },
     {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
-      "companyName": null
-    },
-    {
       "jobNumber": "117886",
       "projectName": "31 and 32 Charles II Place",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117900",
-      "projectName": "Bell House",
       "companyName": null
     },
     {
@@ -21696,8 +21691,18 @@
       "companyName": null
     },
     {
+      "jobNumber": "117900",
+      "projectName": "Bell House",
+      "companyName": null
+    },
+    {
       "jobNumber": "117883",
       "projectName": "Stoneleigh Abbey",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117907",
+      "projectName": "The Grange Hospital",
       "companyName": null
     },
     {
@@ -21736,11 +21741,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117907",
-      "projectName": "The Grange Hospital",
-      "companyName": null
-    },
-    {
       "jobNumber": "117599",
       "projectName": "60-68 Ledbury Road",
       "companyName": null
@@ -21776,18 +21776,8 @@
       "companyName": null
     },
     {
-      "jobNumber": "117908",
-      "projectName": "Parkhead Station House",
-      "companyName": null
-    },
-    {
       "jobNumber": "117870",
       "projectName": "Bee and Station",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -21803,6 +21793,16 @@
     {
       "jobNumber": "117869",
       "projectName": "Courtauld Institute of Art",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117908",
+      "projectName": "Parkhead Station House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -21836,13 +21836,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117909",
-      "projectName": "36 St Johns Wood Road",
+      "jobNumber": "117893",
+      "projectName": "Ebury Street Mews",
       "companyName": null
     },
     {
-      "jobNumber": "117893",
-      "projectName": "Ebury Street Mews",
+      "jobNumber": "117909",
+      "projectName": "36 St Johns Wood Road",
       "companyName": null
     },
     {
@@ -21921,11 +21921,6 @@
       "companyName": "Bascombe & Drew Ltd"
     },
     {
-      "jobNumber": "117894",
-      "projectName": "Garden Cottage",
-      "companyName": null
-    },
-    {
       "jobNumber": "117858",
       "projectName": "Leamington Spa Station",
       "companyName": "Capel (CS) Ltd"
@@ -21993,6 +21988,11 @@
     {
       "jobNumber": "116169",
       "projectName": "Elegant Doors",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117894",
+      "projectName": "Garden Cottage",
       "companyName": null
     },
     {
@@ -23161,11 +23161,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
-    },
-    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -23209,6 +23204,11 @@
       "jobNumber": "117785",
       "projectName": "51 Greencroft Gardens",
       "companyName": "GMM Builders Ltd"
+    },
+    {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
     },
     {
       "jobNumber": "117783",
@@ -23286,23 +23286,18 @@
       "companyName": null
     },
     {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
-      "companyName": null
-    },
-    {
       "jobNumber": "117614",
       "projectName": "Flat 9",
       "companyName": null
     },
     {
-      "jobNumber": "117860",
-      "projectName": "1&2 Cumberland Place",
+      "jobNumber": "117417",
+      "projectName": "Curved Doorset",
       "companyName": null
     },
     {
-      "jobNumber": "117417",
-      "projectName": "Curved Doorset",
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
@@ -23343,6 +23338,11 @@
     {
       "jobNumber": "112460",
       "projectName": "49-53 Whitehall",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117860",
+      "projectName": "1&2 Cumberland Place",
       "companyName": null
     },
     {
@@ -24111,13 +24111,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117767",
-      "projectName": "BRNC Dartmouth College",
+      "jobNumber": "117868",
+      "projectName": "17-22 South Audley Street",
       "companyName": null
     },
     {
-      "jobNumber": "117868",
-      "projectName": "17-22 South Audley Street",
+      "jobNumber": "117767",
+      "projectName": "BRNC Dartmouth College",
       "companyName": null
     },
     {
