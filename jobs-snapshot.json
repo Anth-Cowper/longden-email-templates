@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:53:45.030Z",
+  "generatedAt": "2026-12-03T13:08:45.026Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4198,89 +4198,6 @@
       "stageDays": {
         "working": 142,
         "calendar": 202
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1797,
-      "jobNumber": "117595",
-      "projectName": "19 Grange Road",
-      "companyName": "LDB Construction UK Ltd",
-      "value": 84285.84,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-09-07T16:26:31.447Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "50 Doors, 38 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-09-07T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "LDB Construction UK Ltd"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-01-20T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-09-07T16:26:31.447Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169116,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-02",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-1939",
-            "action": "CRM Telephone Call - LDB Construction UK Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-09-07T14:58:03.952Z",
-            "completeBy": "2026-12-02",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 63,
-        "calendar": 87
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -30629,6 +30546,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117595",
+      "projectName": "19 Grange Road",
+      "companyName": null
+    },
+    {
       "jobNumber": "117620",
       "projectName": "Building 3 Carrwood Park",
       "companyName": null
@@ -30646,11 +30568,6 @@
     {
       "jobNumber": "117594",
       "projectName": "12a Church Row",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117595",
-      "projectName": "19 Grange Road",
       "companyName": null
     },
     {
