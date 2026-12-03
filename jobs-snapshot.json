@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:22:09.009Z",
+  "generatedAt": "2026-12-03T12:27:09.028Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2611,89 +2611,6 @@
       "stageDays": {
         "working": 69,
         "calendar": 98
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1998,
-      "jobNumber": "117796",
-      "projectName": "34 Berkeley Square",
-      "companyName": "Urban Interior Solutions",
-      "value": 25291.46,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": "2026-10-16T10:02:52.003Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-30T13:45:32Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "11 Doors, 4 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "madi",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Madi Glen",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Urban Interior Solutions"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-07-29T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-30T13:45:32Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 216778,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-30T13:45:42Z",
-            "completeBy": "2026-12-07",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8936",
-            "action": "CRM Telephone Call - Urban Interior Solutions",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-10-16T10:02:52.003Z",
-            "completeBy": "2026-10-23",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 3,
-        "calendar": 3
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20356,6 +20273,172 @@
       "paymentMarker": null
     },
     {
+      "projectId": 2033,
+      "jobNumber": "117831",
+      "projectName": "Blackburn College",
+      "companyName": "BAM Construction Ltd - Northern (Salford)",
+      "value": 96958.06,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-02T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-02T10:46:27.977Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-11-26T15:15:04Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "46 Leaves, 26 Frames, 249 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "BAM Construction Ltd - Northern (Salford)"
+      ],
+      "quoteRevision": 3,
+      "stage": "Orders",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-02T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-02T10:46:27.977Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169078,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-09-17",
+            "kind": "todo",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 216776,
+            "action": "Waiting for Order - today",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-11-30T11:58:14Z",
+            "completeBy": "2026-11-30",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 221967,
+            "action": "Raise deposit invoice",
+            "target": null,
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-02T10:44:12Z",
+            "completeBy": "2026-12-02",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
+      },
+      "invoiceMarker": "Invoiced",
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1998,
+      "jobNumber": "117796",
+      "projectName": "34 Berkeley Square",
+      "companyName": "Urban Interior Solutions",
+      "value": 25291.46,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-03T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-03T12:24:46.030Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-11-30T13:45:32Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "11 Leaves, 4 Frames, 8 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
+      "estimatorName": "madi",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "Madi Glen",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Urban Interior Solutions"
+      ],
+      "quoteRevision": 1,
+      "stage": "Orders",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-03T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-03T12:24:46.030Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 216778,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-30T13:45:42Z",
+            "completeBy": "2026-12-07",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": "Due",
+      "paymentMarker": null
+    },
+    {
       "projectId": 1030,
       "jobNumber": "116824",
       "projectName": "Netherby Hall Tower",
@@ -21716,100 +21799,6 @@
         "samplesBy": null,
         "early": false
       }
-    },
-    {
-      "projectId": 2033,
-      "jobNumber": "117831",
-      "projectName": "Blackburn College",
-      "companyName": "BAM Construction Ltd - Northern (Salford)",
-      "value": 96958.06,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-02T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-02T10:46:27.977Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-26T15:15:04Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "46 Leaves, 26 Frames, 249 Miscellaneous",
-      "materialSummaryText": "Poplar (Tulipwood), Sapele",
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "BAM Construction Ltd - Northern (Salford)"
-      ],
-      "quoteRevision": 3,
-      "stage": "Orders",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-02T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-02T10:46:27.977Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169078,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-09-17",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 216776,
-            "action": "Waiting for Order - today",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-30T11:58:14Z",
-            "completeBy": "2026-11-30",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 221967,
-            "action": "Raise deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-02T10:44:12Z",
-            "completeBy": "2026-12-02",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": "Invoiced",
-      "paymentMarker": null
     }
   ],
   "allJobs": [
@@ -24144,11 +24133,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117796",
-      "projectName": "34 Berkeley Square",
-      "companyName": null
-    },
-    {
       "jobNumber": "117838",
       "projectName": "St Michael le Belfrey",
       "companyName": null
@@ -24157,6 +24141,11 @@
       "jobNumber": "117859",
       "projectName": "14 Warwick Road",
       "companyName": null
+    },
+    {
+      "jobNumber": "117796",
+      "projectName": "34 Berkeley Square",
+      "companyName": "Urban Interior Solutions"
     },
     {
       "jobNumber": "117824",
