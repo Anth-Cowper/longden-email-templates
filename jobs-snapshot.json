@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:03:45.393Z",
+  "generatedAt": "2026-12-03T14:28:45.654Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -19327,9 +19327,9 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Signed off into Production",
+      "schedulingStatusName": "Production ticket check complete",
       "schedulingPosition": "U",
-      "percentComplete": 93,
+      "percentComplete": 100,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
