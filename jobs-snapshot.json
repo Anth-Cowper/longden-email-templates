@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:38:45.471Z",
+  "generatedAt": "2026-12-03T13:58:45.599Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16,7 +16,7 @@
       "jobNumber": "117906",
       "projectName": "Mells Square",
       "companyName": "BBF Interiors Limited",
-      "value": null,
+      "value": 137640.22,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -34,7 +34,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "70 Doors, 35 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "priceOrder": null,
@@ -63,8 +63,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-496996",
+            "action": "CRM Telephone Call - BBF Interiors Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 1,
@@ -3724,11 +3734,11 @@
             "lineTag": null
           },
           {
-            "id": "crm-8918",
+            "id": "crm-496995",
             "action": "CRM Telephone Call - Urban Interior Solutions",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-10-05T12:33:44.606Z",
-            "completeBy": "2026-12-08",
+            "createdAt": "2026-12-03T13:55:18.080Z",
+            "completeBy": "2026-12-17",
             "kind": "crm",
             "level": "green"
           }
