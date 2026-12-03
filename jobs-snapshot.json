@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:23:45.398Z",
+  "generatedAt": "2026-12-03T15:43:45.753Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -11,78 +11,6 @@
     "Disputed"
   ],
   "boardRows": [
-    {
-      "projectId": 182891,
-      "jobNumber": "117906",
-      "projectName": "Mells Square",
-      "companyName": "BBF Interiors Limited",
-      "value": 137640.22,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 2,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "70 Doors, 35 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-03T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-09T00:00:00.000Z",
-      "quotedCompanies": [
-        "BBF Interiors Limited"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-03T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-02T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": "crm-496996",
-            "action": "CRM Telephone Call - BBF Interiors Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-10",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
     {
       "projectId": 1696,
       "jobNumber": "117494",
@@ -3410,89 +3338,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1889,
-      "jobNumber": "117687",
-      "projectName": "Abingdon Abbey Buildings",
-      "companyName": "Savvy Construction",
-      "value": 31015.88,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-04-14T14:31:44.250Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "10 Doors, 8 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-04-10T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-04-20T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Savvy Construction"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-04-10T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-04-14T14:31:44.250Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169117,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-02",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-7649",
-            "action": "CRM event - Savvy Construction",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-05-15T11:37:58.605Z",
-            "completeBy": "2026-12-02",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 164,
-        "calendar": 233
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1882,
       "jobNumber": "117680",
       "projectName": "1 Elia Street",
@@ -4031,100 +3876,6 @@
       "stageDays": {
         "working": 7,
         "calendar": 9
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1848,
-      "jobNumber": "117646",
-      "projectName": "55-57 Onslow Square",
-      "companyName": "LDB Construction UK Ltd",
-      "value": 60048.35,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-27T12:33:23Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "25 Doors, 20 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "LDB Construction UK Ltd"
-      ],
-      "quoteRevision": 3,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-03-05T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-27T12:33:23Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169120,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-02",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 209043,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T12:33:36Z",
-            "completeBy": "2026-12-04",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-424337",
-            "action": "CRM event - LDB Construction UK Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T14:02:53.406Z",
-            "completeBy": "2027-01-13",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 4,
-        "calendar": 6
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4756,6 +4507,89 @@
       "stageDays": {
         "working": 2,
         "calendar": 2
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 182891,
+      "jobNumber": "117906",
+      "projectName": "Mells Square",
+      "companyName": "BBF Interiors Limited",
+      "value": 137640.22,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 2,
+      "quoteDateSent": "2026-12-03T15:42:59Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "70 Doors, 35 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-03T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "BBF Interiors Limited"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-02T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-03T15:42:59Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 229736,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-03T15:43:43Z",
+            "completeBy": "2026-12-10",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-496996",
+            "action": "CRM Telephone Call - BBF Interiors Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10948,6 +10782,89 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1848,
+      "jobNumber": "117646",
+      "projectName": "55-57 Onslow Square",
+      "companyName": "LDB Construction UK Ltd",
+      "value": 60048.35,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-11-27T12:33:23Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "25 Doors, 20 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-26T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-11T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "LDB Construction UK Ltd"
+      ],
+      "quoteRevision": 3,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-03-05T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-27T12:33:23Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 209043,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T12:33:36Z",
+            "completeBy": "2027-01-13",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-424337",
+            "action": "CRM event - LDB Construction UK Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T14:02:53.406Z",
+            "completeBy": "2027-01-13",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 4,
+        "calendar": 6
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1846,
       "jobNumber": "117644",
       "projectName": "(New House) Sugarswell Lane",
@@ -13301,10 +13218,10 @@
       "estimatedSignOff": null,
       "jobSummaryText": "34 Doors, 21 Frames",
       "materialSummaryText": null,
-      "estimatorName": "madi",
+      "estimatorName": null,
       "priceOrder": null,
       "schedulerName": null,
-      "estimatorFullName": "Madi Glen",
+      "estimatorFullName": null,
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -21355,11 +21272,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117902",
-      "projectName": "60 Marlborough Place",
-      "companyName": "Griggs Homes"
-    },
-    {
       "jobNumber": "117905",
       "projectName": "2 Fitzhardinge Street",
       "companyName": null
@@ -21383,6 +21295,11 @@
       "jobNumber": "117536",
       "projectName": "London City Lionesses Training Ground",
       "companyName": null
+    },
+    {
+      "jobNumber": "117902",
+      "projectName": "60 Marlborough Place",
+      "companyName": "Griggs Homes"
     },
     {
       "jobNumber": "117886",
@@ -21447,6 +21364,11 @@
     {
       "jobNumber": "117599",
       "projectName": "60-68 Ledbury Road",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117687",
+      "projectName": "Abingdon Abbey Buildings",
       "companyName": null
     },
     {
@@ -23707,11 +23629,6 @@
     {
       "jobNumber": "117880",
       "projectName": "Paterson's Partitions LT",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117687",
-      "projectName": "Abingdon Abbey Buildings",
       "companyName": null
     },
     {
