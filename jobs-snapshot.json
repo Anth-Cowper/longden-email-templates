@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:18:45.256Z",
+  "generatedAt": "2026-12-03T16:23:45.969Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -7042,7 +7042,7 @@
       "quoteDateSent": "2026-12-03T13:32:41Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": "16 Doors, 9 Frames",
+      "jobSummaryText": "4 Doors, 2 Frames",
       "materialSummaryText": null,
       "estimatorName": "George",
       "priceOrder": null,
@@ -13126,7 +13126,7 @@
       "jobNumber": "117902",
       "projectName": "60 Marlborough Place",
       "companyName": "Griggs Homes",
-      "value": 49554.97,
+      "value": 50199.9,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -13141,7 +13141,7 @@
       "disputedOn": null,
       "salesStage": null,
       "quoteQueue": null,
-      "quoteDateSent": "2026-12-03T09:43:50Z",
+      "quoteDateSent": "2026-12-03T16:19:14Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
       "jobSummaryText": "34 Doors, 21 Frames",
@@ -13154,27 +13154,39 @@
       "schedulingStatusName": null,
       "schedulingPosition": null,
       "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-02T00:00:00.000Z",
+      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-04T00:00:00.000Z",
       "quoteCustomerReturn": null,
       "quotedCompanies": [
         "Griggs Homes"
       ],
-      "quoteRevision": 1,
+      "quoteRevision": 2,
       "clientRevision": false,
       "stage": "Estimating",
       "phaseId": null,
       "phaseNumber": null,
       "sortDate": null,
       "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-03T09:43:50Z",
+      "stageEnteredAt": "2026-12-03T16:19:14Z",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 229738,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-03T16:19:43Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
       },
       "stageDays": {
         "working": 0,
@@ -13723,7 +13735,7 @@
       "companyName": "Four Square Design & Build",
       "value": 25278.19,
       "phaseStatus": "Scheduling WIP",
-      "drawingRevision": null,
+      "drawingRevision": "A",
       "remake": false,
       "orderDate": "2026-10-14T00:00:00.000Z",
       "orderTriggeredAt": "2026-10-14T11:09:23.300Z",
