@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:33:45.289Z",
+  "generatedAt": "2026-12-03T16:43:45.550Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1996,9 +1996,9 @@
             "action": "CRM event - Blou Dynamic Limited",
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-10-16T07:39:30.693Z",
-            "completeBy": "2026-12-02",
+            "completeBy": "2026-12-09",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
