@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:52:08.997Z",
+  "generatedAt": "2026-12-03T11:57:09.373Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -36,10 +36,10 @@
       "estimatedSignOff": null,
       "jobSummaryText": "34 Doors, 32 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "priceOrder": null,
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -1975,7 +1975,7 @@
             "action": "CRM Telephone Call - RM Construction Ltd",
             "assignedTo": "Saqib Sindhu",
             "createdAt": null,
-            "completeBy": "2027-01-19",
+            "completeBy": "2027-02-17",
             "kind": "crm",
             "level": "green"
           }
@@ -2304,10 +2304,10 @@
             "lineTag": null
           },
           {
-            "id": "crm-478799",
+            "id": "crm-487893",
             "action": "CRM event - J Reddington  (JRL)",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-03T09:24:41.846Z",
+            "createdAt": "2026-12-03T11:54:07.121Z",
             "completeBy": "2026-12-16",
             "kind": "crm",
             "level": "green"
@@ -21897,6 +21897,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117900",
+      "projectName": "Bell House",
+      "companyName": null
+    },
+    {
       "jobNumber": "117632",
       "projectName": "4A Abercorn Place",
       "companyName": null
@@ -21939,11 +21944,6 @@
     {
       "jobNumber": "117826",
       "projectName": "London House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117900",
-      "projectName": "Bell House",
       "companyName": null
     },
     {
