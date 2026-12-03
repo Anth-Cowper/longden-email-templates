@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:37:37.696Z",
+  "generatedAt": "2026-12-03T09:42:37.365Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4492,9 +4492,9 @@
             "target": null,
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-24T08:36:59Z",
-            "completeBy": "2026-12-01",
+            "completeBy": "2027-01-12",
             "kind": "task",
-            "level": "red",
+            "level": "green",
             "lineTag": null
           },
           {
@@ -4502,7 +4502,7 @@
             "action": "CRM Telephone Call - AIS Interiors",
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-17T10:04:10.914Z",
-            "completeBy": "2027-02-03",
+            "completeBy": "2027-01-12",
             "kind": "crm",
             "level": "green"
           }
