@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:17:09.069Z",
+  "generatedAt": "2026-12-03T12:22:09.009Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4795,24 +4795,6 @@
           {
             "id": "crm-324636",
             "action": "CRM Telephone Call - EJ Interiors",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-18T13:51:17.700Z",
-            "completeBy": "2027-01-12",
-            "kind": "crm",
-            "level": "green"
-          },
-          {
-            "id": "crm-324637",
-            "action": "CRM Telephone Call - EJ Interiors",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-18T13:51:17.700Z",
-            "completeBy": "2027-01-12",
-            "kind": "crm",
-            "level": "green"
-          },
-          {
-            "id": "crm-324639",
-            "action": "CRM Telephone Call - Thomas Alexander Ltd",
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-18T13:51:17.700Z",
             "completeBy": "2027-01-12",
