@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:48:45.027Z",
+  "generatedAt": "2026-12-03T12:53:45.030Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16,7 +16,7 @@
       "jobNumber": "117838",
       "projectName": "St Michael le Belfrey",
       "companyName": "Egg Contracts Ltd",
-      "value": null,
+      "value": 19289.33,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -34,7 +34,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "20 Doors, 11 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "priceOrder": null,
