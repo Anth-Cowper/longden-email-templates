@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:47:37.423Z",
+  "generatedAt": "2026-12-03T09:57:37.386Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -3022,6 +3022,17 @@
             "completeBy": "2026-11-18",
             "kind": "todo",
             "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 193554,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "madi",
+            "createdAt": "2026-11-23T16:08:47Z",
+            "completeBy": null,
+            "kind": "reminder",
+            "level": "amber",
             "lineTag": null
           },
           {
