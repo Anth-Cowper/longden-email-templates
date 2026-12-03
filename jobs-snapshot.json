@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:23:45.276Z",
+  "generatedAt": "2026-12-03T17:28:45.277Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2928,89 +2928,6 @@
       "stageDays": {
         "working": 19,
         "calendar": 27
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1925,
-      "jobNumber": "117723",
-      "projectName": "20 Woodville Road",
-      "companyName": "Weald Building Services",
-      "value": 52599.89,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-05-21T11:44:58.067Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "28 Doors, 18 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "Toe-knee",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Tony Oliver",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-05-13T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-05-18T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Weald Building Services"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-05-13T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-05-21T11:44:58.067Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169128,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-02",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8956",
-            "action": "CRM Telephone Call - Weald Building Services",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-08-20T19:04:57.899Z",
-            "completeBy": "2026-12-02",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 138,
-        "calendar": 196
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9705,6 +9622,89 @@
       "stageDays": {
         "working": 134,
         "calendar": 189
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1925,
+      "jobNumber": "117723",
+      "projectName": "20 Woodville Road",
+      "companyName": "Weald Building Services",
+      "value": 52599.89,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-05-21T11:44:58.067Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "28 Doors, 18 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "Toe-knee",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "Tony Oliver",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-05-13T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-05-18T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Weald Building Services"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-05-13T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-05-21T11:44:58.067Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169128,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-16",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8956",
+            "action": "CRM Telephone Call - Weald Building Services",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-08-20T19:04:57.899Z",
+            "completeBy": "2026-12-16",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 138,
+        "calendar": 196
       },
       "invoiceMarker": null,
       "paymentMarker": null
