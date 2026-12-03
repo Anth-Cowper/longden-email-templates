@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:37:09.799Z",
+  "generatedAt": "2026-12-03T11:52:08.997Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16,7 +16,7 @@
       "jobNumber": "117900",
       "projectName": "Bell House",
       "companyName": "PIB Contractors Ltd",
-      "value": null,
+      "value": 66608.42,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -34,7 +34,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "34 Doors, 32 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "priceOrder": null,
