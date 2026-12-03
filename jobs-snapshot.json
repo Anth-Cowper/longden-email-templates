@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:43:41.632Z",
+  "generatedAt": "2026-12-03T12:48:45.027Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -3541,7 +3541,7 @@
             "target": null,
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-01-26",
+            "completeBy": "2027-01-12",
             "kind": "todo",
             "level": "green",
             "lineTag": null
@@ -3562,7 +3562,7 @@
             "action": "CRM event - Stella Rossa",
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-23T10:58:02.643Z",
-            "completeBy": "2026-12-15",
+            "completeBy": "2027-01-12",
             "kind": "crm",
             "level": "green"
           }
@@ -19467,7 +19467,7 @@
       "remake": false,
       "orderDate": "2026-07-06T00:00:00.000Z",
       "orderTriggeredAt": "2026-07-06T16:26:55.777Z",
-      "releasedAt": null,
+      "releasedAt": "2026-12-03T10:53:03.227Z",
       "deliveryDate": "2027-01-25T00:00:00.000Z",
       "deliveryDateConfirmed": false,
       "deliveryDateConfirmedBy": null,
@@ -19497,8 +19497,8 @@
       "stage": "Production",
       "phaseId": 1006,
       "phaseNumber": "3",
-      "sortDate": null,
-      "stageEnteredAt": null,
+      "sortDate": "2026-12-03T10:53:03.227Z",
+      "stageEnteredAt": "2026-12-03T10:53:03.227Z",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
@@ -19519,7 +19519,10 @@
         ],
         "level": "green"
       },
-      "stageDays": null,
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
       "invoiceMarker": null,
       "paymentMarker": null,
       "cnc": {
@@ -19561,7 +19564,7 @@
       "remake": false,
       "orderDate": "2026-09-16T00:00:00.000Z",
       "orderTriggeredAt": "2026-09-16T07:07:48.953Z",
-      "releasedAt": null,
+      "releasedAt": "2026-12-03T12:28:36.210Z",
       "deliveryDate": "2027-02-08T00:00:00.000Z",
       "deliveryDateConfirmed": false,
       "deliveryDateConfirmedBy": null,
@@ -19591,8 +19594,8 @@
       "stage": "Production",
       "phaseId": 1013,
       "phaseNumber": "2",
-      "sortDate": null,
-      "stageEnteredAt": null,
+      "sortDate": "2026-12-03T12:28:36.210Z",
+      "stageEnteredAt": "2026-12-03T12:28:36.210Z",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
@@ -19613,7 +19616,10 @@
         ],
         "level": "green"
       },
-      "stageDays": null,
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
       "invoiceMarker": null,
       "paymentMarker": null,
       "cnc": {
@@ -24143,13 +24149,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117680",
-      "projectName": "1 Elia Street",
+      "jobNumber": "117477",
+      "projectName": "Westcott House",
       "companyName": null
     },
     {
-      "jobNumber": "117477",
-      "projectName": "Westcott House",
+      "jobNumber": "117680",
+      "projectName": "1 Elia Street",
       "companyName": null
     },
     {
