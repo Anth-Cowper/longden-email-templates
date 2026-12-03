@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:42:07.864Z",
+  "generatedAt": "2026-12-03T10:52:07.773Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4695,13 +4695,13 @@
             "lineTag": null
           },
           {
-            "id": "crm-6797",
+            "id": "crm-487884",
             "action": "CRM event - CT Built Ltd",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-06-02T09:57:09.204Z",
-            "completeBy": "2026-11-24",
+            "createdAt": "2026-12-03T10:51:54.387Z",
+            "completeBy": "2027-04-21",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
@@ -16018,7 +16018,7 @@
       "jobNumber": "117245",
       "projectName": "71 Gloucester Place",
       "companyName": "GD Construction Ltd",
-      "value": 15658.94,
+      "value": 15287.3,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": "D",
       "remake": false,
@@ -16069,7 +16069,7 @@
         "job": "117245",
         "project": "71 Gloucester Place",
         "phase": "3",
-        "value": 15658.94,
+        "value": 15287.3,
         "start": "2026-09-07",
         "startedBy": "added",
         "cancelled": false,
@@ -22047,7 +22047,7 @@
         "working": 1,
         "calendar": 1
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": "Invoiced",
       "paymentMarker": null
     }
   ],
@@ -22170,6 +22170,11 @@
     {
       "jobNumber": "117907",
       "projectName": "The Grange Hospital",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117599",
+      "projectName": "60-68 Ledbury Road",
       "companyName": null
     },
     {
@@ -24045,11 +24050,6 @@
     {
       "jobNumber": "117598",
       "projectName": "8 Carlos Place",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117599",
-      "projectName": "60-68 Ledbury Road",
       "companyName": null
     },
     {
