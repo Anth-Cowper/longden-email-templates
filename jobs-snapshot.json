@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:22:38.247Z",
+  "generatedAt": "2026-12-03T09:27:37.411Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2472,13 +2472,13 @@
             "lineTag": null
           },
           {
-            "id": "crm-324615",
+            "id": "crm-478799",
             "action": "CRM event - J Reddington  (JRL)",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-18T08:41:29.169Z",
-            "completeBy": "2026-12-01",
+            "createdAt": "2026-12-03T09:24:41.846Z",
+            "completeBy": "2026-12-16",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
@@ -19782,114 +19782,6 @@
       }
     },
     {
-      "projectId": 1930,
-      "jobNumber": "117728",
-      "projectName": "7 Sheffield Terrace",
-      "companyName": "Vitpol Building Services Ltd",
-      "value": 16569.98,
-      "phaseStatus": "Manufacture",
-      "drawingRevision": "f",
-      "remake": false,
-      "orderDate": "2026-06-15T00:00:00.000Z",
-      "orderTriggeredAt": "2026-06-15T16:07:11.961Z",
-      "releasedAt": "2026-10-15T14:45:11.920Z",
-      "deliveryDate": "2026-12-21T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": "2026-12-14T00:00:00.000Z",
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-06-19T00:00:00.000Z",
-      "estimatedSignOff": "2026-10-02T00:00:00.000Z",
-      "jobSummaryText": "4 Leaves, 4 Frames, 5 Miscellaneous",
-      "materialSummaryText": "Poplar (Tulipwood), Sapele",
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": "Toe-knee",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Production ticket check complete",
-      "schedulingPosition": "U",
-      "percentComplete": 100,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Production",
-      "phaseId": 996,
-      "phaseNumber": "1",
-      "sortDate": "2026-10-15T14:45:11.920Z",
-      "stageEnteredAt": "2026-10-15T14:45:11.920Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 224558,
-            "action": "Pallet 1 ready for delivery (Phs1) - 23 items, sent by Glenda Bousfield",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-03T08:39:27Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          },
-          {
-            "id": 224559,
-            "action": "Pallet 2 ready for delivery (Phs1) - 6 items, sent by Glenda Bousfield",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-03T08:41:49Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          }
-        ],
-        "level": "amber"
-      },
-      "stageDays": {
-        "working": 35,
-        "calendar": 49
-      },
-      "invoiceMarker": "Overdue",
-      "paymentMarker": null,
-      "cnc": {
-        "status": "done",
-        "statusLabel": "CNC complete",
-        "waitingOn": null,
-        "waitingOnLabel": null,
-        "note": "Cutters ordered - 21/10/26",
-        "keeps": null,
-        "keepsLabel": null,
-        "frames": 4,
-        "doors": 4,
-        "curves": 0,
-        "templates": 0,
-        "ironmongery": "Hinge here, use our intu. 0.8mm - Hinge only",
-        "actionId": null,
-        "waitingBy": null,
-        "waitingSince": null,
-        "doneAt": "2026-10-26 12:00:00",
-        "doneBy": null,
-        "updatedAt": "2026-11-17 08:12:35",
-        "updatedBy": null,
-        "samples": null,
-        "samplesLabel": null,
-        "samplesNote": "",
-        "samplesAt": null,
-        "samplesBy": null,
-        "early": false
-      }
-    },
-    {
       "projectId": 1788,
       "jobNumber": "117586",
       "projectName": "1b Chester Row",
@@ -20029,7 +19921,7 @@
         "working": 30,
         "calendar": 42
       },
-      "invoiceMarker": "Invoiced",
+      "invoiceMarker": "Due",
       "paymentMarker": null,
       "cnc": {
         "status": "done",
@@ -20491,6 +20383,76 @@
         "calendar": 0
       },
       "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1930,
+      "jobNumber": "117728",
+      "projectName": "7 Sheffield Terrace",
+      "companyName": "Vitpol Building Services Ltd",
+      "value": 16569.98,
+      "phaseStatus": "Manufacture",
+      "drawingRevision": "f",
+      "remake": false,
+      "orderDate": "2026-06-15T00:00:00.000Z",
+      "orderTriggeredAt": "2026-06-15T16:07:11.961Z",
+      "releasedAt": "2026-10-15T14:45:11.920Z",
+      "deliveryDate": "2026-12-21T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": "2026-12-14T00:00:00.000Z",
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-06-19T00:00:00.000Z",
+      "estimatedSignOff": "2026-10-02T00:00:00.000Z",
+      "jobSummaryText": "4 Leaves, 4 Frames, 5 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": "Toe-knee",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Tony Oliver",
+      "schedulingStatusName": "Production ticket check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Post production/delivery",
+      "phaseId": 996,
+      "phaseNumber": "1",
+      "sortDate": "2026-06-19T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-21T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 224560,
+            "action": "Confirm delivery cost for Delivery Nr. 1 (Phs1) once invoiced.",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-03T09:27:16Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": "Overdue",
       "paymentMarker": null
     },
     {
@@ -24939,6 +24901,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117821",
+      "projectName": "Edition, Bridley Drive",
+      "companyName": null
+    },
+    {
       "jobNumber": "117153",
       "projectName": "7-8 Albert Hall Mansions",
       "companyName": null
@@ -24961,11 +24928,6 @@
     {
       "jobNumber": "117735",
       "projectName": "Sophora House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117821",
-      "projectName": "Edition, Bridley Drive",
       "companyName": null
     },
     {
