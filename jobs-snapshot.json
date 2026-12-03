@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:08:45.026Z",
+  "generatedAt": "2026-12-03T13:18:45.030Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -36,10 +36,10 @@
       "estimatedSignOff": null,
       "jobSummaryText": "20 Doors, 11 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "priceOrder": null,
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
