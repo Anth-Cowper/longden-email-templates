@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:57:09.373Z",
+  "generatedAt": "2026-12-03T12:02:09.103Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4723,90 +4723,6 @@
       "stageDays": {
         "working": 267,
         "calendar": 385
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1634,
-      "jobNumber": "117432",
-      "projectName": "9 The Little Boltons",
-      "companyName": "4M Interior Solutions Ltd · GPF Lewis PLC (Head Office)",
-      "value": 52381.12,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2025-09-03T10:46:44.793Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "25 Doors, 23 Frames, 3 Miscellaneous",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2025-09-03T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "4M Interior Solutions Ltd",
-        "GPF Lewis PLC (Head Office)"
-      ],
-      "quoteRevision": 2,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2025-07-03T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2025-09-03T10:46:44.793Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169103,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-25",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8090",
-            "action": "CRM event - 4M Interior Solutions Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-03-23T15:31:50.416Z",
-            "completeBy": "2026-11-25",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 318,
-        "calendar": 456
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12853,6 +12769,90 @@
       "stageDays": {
         "working": 190,
         "calendar": 273
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1634,
+      "jobNumber": "117432",
+      "projectName": "9 The Little Boltons",
+      "companyName": "4M Interior Solutions Ltd · GPF Lewis PLC (Head Office)",
+      "value": 52381.12,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2025-09-03T10:46:44.793Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "25 Doors, 23 Frames, 3 Miscellaneous",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2025-09-03T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "4M Interior Solutions Ltd",
+        "GPF Lewis PLC (Head Office)"
+      ],
+      "quoteRevision": 2,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2025-07-03T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2025-09-03T10:46:44.793Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169103,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-02-03",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8090",
+            "action": "CRM event - 4M Interior Solutions Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-03-23T15:31:50.416Z",
+            "completeBy": "2027-02-03",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 318,
+        "calendar": 456
       },
       "invoiceMarker": null,
       "paymentMarker": null
