@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:37:37.394Z",
+  "generatedAt": "2026-12-03T08:42:37.769Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -19829,8 +19829,31 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 224558,
+            "action": "Pallet 1 ready for delivery (Phs1) - 23 items, sent by Glenda Bousfield",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-03T08:39:27Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          },
+          {
+            "id": 224559,
+            "action": "Pallet 2 ready for delivery (Phs1) - 6 items, sent by Glenda Bousfield",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-03T08:41:49Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
       },
       "stageDays": {
         "working": 35,
