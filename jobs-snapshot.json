@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:48:23.433Z",
+  "generatedAt": "2026-12-04T08:08:23.434Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -8289,17 +8289,6 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": 216774,
-            "action": "Timber confirmation",
-            "target": null,
-            "assignedTo": "George",
-            "createdAt": "2026-11-30T11:14:57.257Z",
-            "completeBy": null,
-            "kind": "reminder",
-            "level": "amber",
-            "lineTag": null
-          },
-          {
             "id": 216784,
             "action": "Quote follow-up",
             "target": null,
@@ -8320,7 +8309,7 @@
             "level": "green"
           }
         ],
-        "level": "amber"
+        "level": "green"
       },
       "stageDays": {
         "working": 4,
