@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:53:23.909Z",
+  "generatedAt": "2026-12-04T10:03:23.540Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -20042,6 +20042,17 @@
         "statusFlag": null,
         "statusSince": null,
         "openNotes": [
+          {
+            "id": 232327,
+            "action": "Architrave TBC",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-04T10:01:34Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          },
           {
             "id": 169078,
             "action": "Follow-up",
