@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:28:23.878Z",
+  "generatedAt": "2026-12-04T08:33:23.725Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12147,80 +12147,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 159455,
-      "jobNumber": "117902",
-      "projectName": "60 Marlborough Place",
-      "companyName": "Griggs Homes",
-      "value": 50199.9,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-03T16:19:14Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "34 Doors, 21 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "madi",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Madi Glen",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-04T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Griggs Homes"
-      ],
-      "quoteRevision": 2,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": null,
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-03T16:19:14Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 229738,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-03T16:19:43Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          }
-        ],
-        "level": "amber"
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1696,
       "jobNumber": "117494",
       "projectName": "31 Wilton Place",
@@ -13189,6 +13115,80 @@
       "stageDays": {
         "working": 14,
         "calendar": 18
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 159455,
+      "jobNumber": "117902",
+      "projectName": "60 Marlborough Place",
+      "companyName": "Griggs Homes",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": "2026-12-11T00:00:00.000Z",
+      "quotedCompanies": [
+        "Griggs Homes"
+      ],
+      "quoteRevision": 2,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": null,
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-04T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 229738,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-03T16:19:43Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21204,6 +21204,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117902",
+      "projectName": "60 Marlborough Place",
+      "companyName": "Griggs Homes"
+    },
+    {
       "jobNumber": "117891",
       "projectName": "5 Pembroke Villas",
       "companyName": null
@@ -21252,11 +21257,6 @@
       "jobNumber": "117536",
       "projectName": "London City Lionesses Training Ground",
       "companyName": null
-    },
-    {
-      "jobNumber": "117902",
-      "projectName": "60 Marlborough Place",
-      "companyName": "Griggs Homes"
     },
     {
       "jobNumber": "117886",
