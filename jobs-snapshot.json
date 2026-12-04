@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:18:23.778Z",
+  "generatedAt": "2026-12-04T08:23:23.738Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -19524,6 +19524,17 @@
         "statusFlag": null,
         "statusSince": null,
         "openNotes": [
+          {
+            "id": 232323,
+            "action": "Send courtesy check",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-04T08:23:17Z",
+            "completeBy": "2026-12-11",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
           {
             "id": 224557,
             "action": "Confirm delivery cost for Delivery Nr. 1 (Phs1) once invoiced.",
