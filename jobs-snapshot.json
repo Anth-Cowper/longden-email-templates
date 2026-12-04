@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:53:24.069Z",
+  "generatedAt": "2026-12-04T13:58:24.059Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12489,10 +12489,10 @@
       "paymentMarker": null
     },
     {
-      "projectId": 98113,
-      "jobNumber": "117891",
-      "projectName": "5 Pembroke Villas",
-      "companyName": "LDB Construction UK Ltd",
+      "projectId": 191483,
+      "jobNumber": "117910",
+      "projectName": "The Malverleys",
+      "companyName": "CC London Construction Ltd",
       "value": null,
       "phaseStatus": null,
       "drawingRevision": null,
@@ -12521,8 +12521,142 @@
       "schedulingStatusName": null,
       "schedulingPosition": null,
       "percentComplete": null,
-      "quoteDateReceived": "2026-11-06T00:00:00.000Z",
+      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
       "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-11T00:00:00.000Z",
+      "quotedCompanies": [
+        "CC London Construction Ltd"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-09T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-04T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": "crm-506104",
+            "action": "CRM event - CC London Construction Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T10:38:26.785Z",
+            "completeBy": "2027-02-24",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2064,
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
+      "companyName": "Messenger Construction Limited",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 5,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-10-09T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-10T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-10-16T00:00:00.000Z",
+      "quotedCompanies": [
+        "Messenger Construction Limited"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-10T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-10-09T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 40,
+        "calendar": 56
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 98113,
+      "jobNumber": "117891",
+      "projectName": "5 Pembroke Villas",
+      "companyName": "LDB Construction UK Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 6,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-06T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
       "quoteCustomerReturn": "2026-11-13T00:00:00.000Z",
       "quotedCompanies": [
         "LDB Construction UK Ltd"
@@ -12532,7 +12666,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
+      "sortDate": "2026-12-11T00:00:00.000Z",
       "noQuotedCompany": false,
       "stageEnteredAt": "2026-11-06T00:00:00.000Z",
       "salesOwner": null,
@@ -12546,6 +12680,78 @@
       "stageDays": {
         "working": 20,
         "calendar": 28
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 191494,
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
+      "companyName": "TMJ Interiors",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 7,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-11T00:00:00.000Z",
+      "quotedCompanies": [
+        "TMJ Interiors"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-11T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-04T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": "crm-506119",
+            "action": "CRM event - TMJ Interiors",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T12:21:41.307Z",
+            "completeBy": "2027-02-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12569,7 +12775,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 5,
+      "quoteQueue": 8,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12663,7 +12869,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 6,
+      "quoteQueue": 9,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12702,212 +12908,6 @@
       "stageDays": {
         "working": 15,
         "calendar": 21
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 191483,
-      "jobNumber": "117910",
-      "projectName": "The Malverleys",
-      "companyName": "CC London Construction Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 7,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-11T00:00:00.000Z",
-      "quotedCompanies": [
-        "CC London Construction Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-04T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": "crm-506104",
-            "action": "CRM event - CC London Construction Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T10:38:26.785Z",
-            "completeBy": "2027-02-24",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2064,
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
-      "companyName": "Messenger Construction Limited",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 8,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-10-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-10T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-10-16T00:00:00.000Z",
-      "quotedCompanies": [
-        "Messenger Construction Limited"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-10T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-10-09T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 40,
-        "calendar": 56
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 191494,
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
-      "companyName": "TMJ Interiors",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 9,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-11T00:00:00.000Z",
-      "quotedCompanies": [
-        "TMJ Interiors"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-11T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-04T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": "crm-506119",
-            "action": "CRM event - TMJ Interiors",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T12:21:41.307Z",
-            "completeBy": "2027-02-10",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13086,7 +13086,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 13,
+      "quoteQueue": 12,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13148,7 +13148,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 14,
+      "quoteQueue": 13,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -21100,8 +21100,23 @@
       "companyName": "Griggs Homes"
     },
     {
+      "jobNumber": "117891",
+      "projectName": "5 Pembroke Villas",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
+      "companyName": null
+    },
+    {
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -21117,16 +21132,6 @@
     {
       "jobNumber": "117898",
       "projectName": "Stockhill Lane Fire Station",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117891",
-      "projectName": "5 Pembroke Villas",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
@@ -21147,11 +21152,6 @@
     {
       "jobNumber": "117910",
       "projectName": "The Malverleys",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -21185,18 +21185,23 @@
       "companyName": null
     },
     {
+      "jobNumber": "117907",
+      "projectName": "The Grange Hospital",
+      "companyName": null
+    },
+    {
       "jobNumber": "117892",
       "projectName": "Gable Joinery",
       "companyName": null
     },
     {
-      "jobNumber": "117881",
-      "projectName": "4 Clifton Hill",
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
       "companyName": null
     },
     {
-      "jobNumber": "117907",
-      "projectName": "The Grange Hospital",
+      "jobNumber": "117881",
+      "projectName": "4 Clifton Hill",
       "companyName": null
     },
     {
@@ -21212,11 +21217,6 @@
     {
       "jobNumber": "117826",
       "projectName": "London House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
       "companyName": null
     },
     {
@@ -21237,11 +21237,6 @@
     {
       "jobNumber": "117908",
       "projectName": "Parkhead Station House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -21272,6 +21267,11 @@
     {
       "jobNumber": "117870",
       "projectName": "Bee and Station",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -22645,6 +22645,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
+    },
+    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -22683,11 +22688,6 @@
       "jobNumber": "117785",
       "projectName": "51 Greencroft Gardens",
       "companyName": "GMM Builders Ltd"
-    },
-    {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
     },
     {
       "jobNumber": "117783",
@@ -22770,13 +22770,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117614",
-      "projectName": "Flat 9",
+      "jobNumber": "117860",
+      "projectName": "1&2 Cumberland Place",
       "companyName": null
     },
     {
-      "jobNumber": "117860",
-      "projectName": "1&2 Cumberland Place",
+      "jobNumber": "117614",
+      "projectName": "Flat 9",
       "companyName": null
     },
     {
