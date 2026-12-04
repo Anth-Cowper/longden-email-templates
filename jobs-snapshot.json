@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:28:24.193Z",
+  "generatedAt": "2026-12-04T13:53:24.069Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13068,68 +13068,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 2062,
-      "jobNumber": "117860",
-      "projectName": "1&2 Cumberland Place",
-      "companyName": "Holloway Li",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 12,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-10-08T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-14T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-10-15T00:00:00.000Z",
-      "quotedCompanies": [
-        "Holloway Li"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2027-01-14T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-10-08T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 41,
-        "calendar": 57
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 2013,
       "jobNumber": "117811",
       "projectName": "Haigh Hall",
@@ -22837,6 +22775,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117860",
+      "projectName": "1&2 Cumberland Place",
+      "companyName": null
+    },
+    {
       "jobNumber": "117417",
       "projectName": "Curved Doorset",
       "companyName": null
@@ -22884,11 +22827,6 @@
     {
       "jobNumber": "112460",
       "projectName": "49-53 Whitehall",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117860",
-      "projectName": "1&2 Cumberland Place",
       "companyName": null
     },
     {
