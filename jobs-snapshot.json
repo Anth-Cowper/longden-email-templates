@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:03:23.540Z",
+  "generatedAt": "2026-12-04T10:33:23.575Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16036,7 +16036,7 @@
       "orderDate": "2026-08-28T00:00:00.000Z",
       "orderTriggeredAt": "2026-08-28T10:28:27.349Z",
       "releasedAt": null,
-      "deliveryDate": null,
+      "deliveryDate": "2027-02-12T00:00:00.000Z",
       "deliveryDateConfirmed": false,
       "deliveryDateConfirmedBy": null,
       "deliveryDateConfirmedAt": null,
