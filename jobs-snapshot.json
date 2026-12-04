@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:43:23.600Z",
+  "generatedAt": "2026-12-04T11:48:23.948Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12812,7 +12812,7 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-10-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-13T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-10T00:00:00.000Z",
       "quoteCustomerReturn": "2026-10-16T00:00:00.000Z",
       "quotedCompanies": [
         "Messenger Construction Limited"
@@ -12822,7 +12822,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2027-01-13T00:00:00.000Z",
+      "sortDate": "2026-12-10T00:00:00.000Z",
       "noQuotedCompany": false,
       "stageEnteredAt": "2026-10-09T00:00:00.000Z",
       "salesOwner": null,
