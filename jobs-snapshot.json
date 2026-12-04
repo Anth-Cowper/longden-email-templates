@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:58:23.652Z",
+  "generatedAt": "2026-12-04T09:03:23.879Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13436,177 +13436,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 2031,
-      "jobNumber": "117829",
-      "projectName": " Flat 49 Cheniston Gardens",
-      "companyName": "Four Square Design & Build",
-      "value": 25278.19,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "A",
-      "remake": false,
-      "orderDate": "2026-10-14T00:00:00.000Z",
-      "orderTriggeredAt": "2026-10-14T11:09:23.300Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-10-30T00:00:00.000Z",
-      "estimatedSignOff": "2027-01-08T00:00:00.000Z",
-      "jobSummaryText": "11 Leaves, 2 Overpanels, 11 Frames, 1 Miscellaneous",
-      "materialSummaryText": "Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": "Toe-knee",
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "First off drawings check complete",
-      "schedulingPosition": "U",
-      "percentComplete": 18,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 45182,
-      "phaseNumber": "1",
-      "sortDate": "2026-10-30T00:00:00.000Z",
-      "stageEnteredAt": "2026-11-04",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 227149,
-            "action": "1st Check",
-            "target": null,
-            "assignedTo": "Anth",
-            "createdAt": "2026-12-03T11:32:50Z",
-            "completeBy": "2026-12-03",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": {
-        "projectId": 2031,
-        "job": "117829",
-        "project": " Flat 49 Cheniston Gardens",
-        "phase": "1",
-        "value": 25278.19,
-        "start": "2026-11-04",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 22,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 22,
-          "totalCalDays": 30,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 30,
-          "waitingOnUsDays": 7,
-          "waitingOnClientDays": 15,
-          "holdsKnown": true
-        },
-        "currentStatus": {
-          "name": "First off drawings check complete",
-          "since": "2026-12-04",
-          "days": 0,
-          "calDays": 0
-        },
-        "stays": [
-          {
-            "status": "Initial RFI Sent",
-            "position": "T",
-            "from": "2026-11-04",
-            "to": "2026-11-04",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Initial RFI Sent",
-            "position": "T",
-            "from": "2026-11-04",
-            "to": "2026-11-17",
-            "days": 9,
-            "calDays": 13
-          },
-          {
-            "status": "Waiting for Structural Openings",
-            "position": "T",
-            "from": "2026-11-17",
-            "to": "2026-11-25",
-            "days": 6,
-            "calDays": 8
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-11-25",
-            "to": "2026-12-03",
-            "days": 6,
-            "calDays": 8
-          },
-          {
-            "status": "Rev A Drawing sent",
-            "position": "T",
-            "from": "2026-12-03",
-            "to": "2026-12-03",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "First Off Drawing Check",
-            "position": "U",
-            "from": "2026-12-03",
-            "to": "2026-12-04",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "First off drawings check complete",
-            "position": "U",
-            "from": "2026-12-04",
-            "to": null,
-            "days": 0,
-            "calDays": 0
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 22,
-          "calDays": 30
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-10-30",
-        "until": null,
-        "days": 25,
-        "calDays": 35
-      },
-      "stageDays": {
-        "working": 22,
-        "calendar": 30
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 486,
       "jobNumber": "116273",
       "projectName": "26 Gilston Road",
@@ -17522,6 +17351,165 @@
       "stageDays": {
         "working": 21,
         "calendar": 29
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2031,
+      "jobNumber": "117829",
+      "projectName": " Flat 49 Cheniston Gardens",
+      "companyName": "Four Square Design & Build",
+      "value": 25278.19,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": "A",
+      "remake": false,
+      "orderDate": "2026-10-14T00:00:00.000Z",
+      "orderTriggeredAt": "2026-10-14T11:09:23.300Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-10-30T00:00:00.000Z",
+      "estimatedSignOff": "2027-01-08T00:00:00.000Z",
+      "jobSummaryText": "11 Leaves, 2 Overpanels, 11 Frames, 1 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "Alfie Price",
+      "priceOrder": null,
+      "schedulerName": "Toe-knee",
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": "Tony Oliver",
+      "schedulingStatusName": "First off drawings check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 18,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 45182,
+      "phaseNumber": "1",
+      "sortDate": "2026-10-30T00:00:00.000Z",
+      "stageEnteredAt": "2026-11-04",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "phaseTimes": {
+        "projectId": 2031,
+        "job": "117829",
+        "project": " Flat 49 Cheniston Gardens",
+        "phase": "1",
+        "value": 25278.19,
+        "start": "2026-11-04",
+        "startedBy": "added",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 22,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 22,
+          "totalCalDays": 30,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 30,
+          "waitingOnUsDays": 7,
+          "waitingOnClientDays": 15,
+          "holdsKnown": true
+        },
+        "currentStatus": {
+          "name": "First off drawings check complete",
+          "since": "2026-12-04",
+          "days": 0,
+          "calDays": 0
+        },
+        "stays": [
+          {
+            "status": "Initial RFI Sent",
+            "position": "T",
+            "from": "2026-11-04",
+            "to": "2026-11-04",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Initial RFI Sent",
+            "position": "T",
+            "from": "2026-11-04",
+            "to": "2026-11-17",
+            "days": 9,
+            "calDays": 13
+          },
+          {
+            "status": "Waiting for Structural Openings",
+            "position": "T",
+            "from": "2026-11-17",
+            "to": "2026-11-25",
+            "days": 6,
+            "calDays": 8
+          },
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-11-25",
+            "to": "2026-12-03",
+            "days": 6,
+            "calDays": 8
+          },
+          {
+            "status": "Rev A Drawing sent",
+            "position": "T",
+            "from": "2026-12-03",
+            "to": "2026-12-03",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "First Off Drawing Check",
+            "position": "U",
+            "from": "2026-12-03",
+            "to": "2026-12-04",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "First off drawings check complete",
+            "position": "U",
+            "from": "2026-12-04",
+            "to": null,
+            "days": 0,
+            "calDays": 0
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 22,
+          "calDays": 30
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2026-10-30",
+        "until": null,
+        "days": 25,
+        "calDays": 35
+      },
+      "stageDays": {
+        "working": 22,
+        "calendar": 30
       },
       "invoiceMarker": null,
       "paymentMarker": null
