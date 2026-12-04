@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:18:24.137Z",
+  "generatedAt": "2026-12-04T12:23:24.138Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12892,8 +12892,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-506119",
+            "action": "CRM event - TMJ Interiors",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T12:21:41.307Z",
+            "completeBy": "2027-02-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 0,
@@ -21257,11 +21267,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
-      "companyName": null
-    },
-    {
       "jobNumber": "117904",
       "projectName": "9 Bentinck Street W1U 2EL",
       "companyName": null
@@ -21269,6 +21274,11 @@
     {
       "jobNumber": "117826",
       "projectName": "London House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
       "companyName": null
     },
     {
