@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:08:24.029Z",
+  "generatedAt": "2026-12-04T11:23:23.983Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1771,13 +1771,13 @@
             "lineTag": null
           },
           {
-            "id": "crm-8463",
+            "id": "crm-506107",
             "action": "CRM Telephone Call - McAleer & Rushe Contracts UK Ltd",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-08-19T11:52:07.581Z",
-            "completeBy": "2026-11-25",
+            "createdAt": "2026-12-04T11:21:28.940Z",
+            "completeBy": "2027-02-24",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
@@ -30289,6 +30289,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117717",
+      "projectName": "55 Broadway (Skirting & Architrave)",
+      "companyName": null
+    },
+    {
       "jobNumber": "117718",
       "projectName": "Corscale LHR",
       "companyName": null
@@ -30296,11 +30301,6 @@
     {
       "jobNumber": "117716",
       "projectName": "Lynden Hill Clinic",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117717",
-      "projectName": "55 Broadway (Skirting & Architrave)",
       "companyName": null
     },
     {
