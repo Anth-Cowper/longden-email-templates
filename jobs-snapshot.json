@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:33:23.635Z",
+  "generatedAt": "2026-12-04T11:43:23.600Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1216,13 +1216,13 @@
             "lineTag": null
           },
           {
-            "id": "crm-162104",
+            "id": "crm-506114",
             "action": "CRM event - Jupiter Construction",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-11T11:27:37.614Z",
-            "completeBy": "2026-11-25",
+            "createdAt": "2026-12-04T11:38:58.634Z",
+            "completeBy": "2027-01-06",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
@@ -3042,6 +3042,89 @@
       "stageDays": {
         "working": 1,
         "calendar": 1
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 182926,
+      "jobNumber": "117908",
+      "projectName": "Parkhead Station House",
+      "companyName": "Manners Specialist Joinery",
+      "value": 34508.67,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 1,
+      "quoteDateSent": "2026-12-04T11:42:29Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "14 Doors, 9 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Manners Specialist Joinery"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-02T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-04T11:42:29Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 232329,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T11:43:22Z",
+            "completeBy": "2026-12-11",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-506112",
+            "action": "CRM Telephone Call - Manners Specialist Joinery",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-11",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12194,78 +12277,6 @@
       "stageDays": {
         "working": 0,
         "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 182926,
-      "jobNumber": "117908",
-      "projectName": "Parkhead Station House",
-      "companyName": "Manners Specialist Joinery",
-      "value": 34508.67,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 1,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "14 Doors, 9 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-09T00:00:00.000Z",
-      "quotedCompanies": [
-        "Manners Specialist Joinery"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-07T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-02T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": "crm-506112",
-            "action": "CRM Telephone Call - Manners Specialist Joinery",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-11",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 2,
-        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -30539,6 +30550,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117808",
+      "projectName": "Cygnet Health Care",
+      "companyName": null
+    },
+    {
       "jobNumber": "117804",
       "projectName": "5 Woodside Road",
       "companyName": null
@@ -30546,11 +30562,6 @@
     {
       "jobNumber": "117806",
       "projectName": "Ronnie Scott's (1st Floor)",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117808",
-      "projectName": "Cygnet Health Care",
       "companyName": null
     },
     {
