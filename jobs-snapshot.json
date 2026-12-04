@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:08:23.434Z",
+  "generatedAt": "2026-12-04T08:18:23.778Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1042,90 +1042,6 @@
       "stageDays": {
         "working": 57,
         "calendar": 79
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2023,
-      "jobNumber": "117821",
-      "projectName": "Edition, Bridley Drive",
-      "companyName": "FJ Corvan Limited · J Reddington  (JRL)",
-      "value": 29433.91,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-09-02T11:58:32.437Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "15 Doors, 12 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-08-19T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-08-27T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "FJ Corvan Limited",
-        "J Reddington  (JRL)"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-08-19T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-09-02T11:58:32.437Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169087,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-17",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-487893",
-            "action": "CRM event - J Reddington  (JRL)",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-03T11:54:07.121Z",
-            "completeBy": "2026-12-16",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 67,
-        "calendar": 93
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6814,6 +6730,90 @@
       "stageDays": {
         "working": 65,
         "calendar": 91
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2023,
+      "jobNumber": "117821",
+      "projectName": "Edition, Bridley Drive",
+      "companyName": "FJ Corvan Limited · J Reddington  (JRL)",
+      "value": 29433.91,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-09-02T11:58:32.437Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "15 Doors, 12 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-08-19T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-08-27T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "FJ Corvan Limited",
+        "J Reddington  (JRL)"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-08-19T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-09-02T11:58:32.437Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169087,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-16",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-487893",
+            "action": "CRM event - J Reddington  (JRL)",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-03T11:54:07.121Z",
+            "completeBy": "2026-12-16",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 67,
+        "calendar": 93
       },
       "invoiceMarker": null,
       "paymentMarker": null
