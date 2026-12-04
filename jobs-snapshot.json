@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:38:23.605Z",
+  "generatedAt": "2026-12-04T10:43:23.659Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2982,7 +2982,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 2,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-03T15:42:59Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -11144,7 +11144,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 3,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-04T08:34:49Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12217,7 +12217,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 4,
+      "quoteQueue": 1,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12279,7 +12279,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 5,
+      "quoteQueue": 2,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12362,7 +12362,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 6,
+      "quoteQueue": 3,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12424,7 +12424,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 7,
+      "quoteQueue": 4,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12486,7 +12486,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 8,
+      "quoteQueue": 5,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12548,7 +12548,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 9,
+      "quoteQueue": 6,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12642,7 +12642,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 10,
+      "quoteQueue": 7,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12686,6 +12686,78 @@
       "paymentMarker": null
     },
     {
+      "projectId": 191483,
+      "jobNumber": "117910",
+      "projectName": "The Malverleys",
+      "companyName": "CC London Construction Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 8,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-11T00:00:00.000Z",
+      "quotedCompanies": [
+        "CC London Construction Ltd"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-09T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-04T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": "crm-506104",
+            "action": "CRM event - CC London Construction Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T10:38:26.785Z",
+            "completeBy": "2027-02-24",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 2064,
       "jobNumber": "117862",
       "projectName": "Birmingham Botanical Gardens",
@@ -12704,7 +12776,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 11,
+      "quoteQueue": 9,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12766,7 +12838,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 12,
+      "quoteQueue": 10,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12849,7 +12921,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 13,
+      "quoteQueue": 11,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12921,7 +12993,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 14,
+      "quoteQueue": 12,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12983,7 +13055,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 15,
+      "quoteQueue": 13,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13045,7 +13117,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 16,
+      "quoteQueue": 14,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13084,68 +13156,6 @@
       "stageDays": {
         "working": 14,
         "calendar": 18
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 191483,
-      "jobNumber": "117910",
-      "projectName": "The Malverleys",
-      "companyName": "CC London Construction Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-11T00:00:00.000Z",
-      "quotedCompanies": [
-        "CC London Construction Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-04T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -19989,7 +19999,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 1,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-03T16:32:39Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -21253,28 +21263,18 @@
       "companyName": "Griggs Homes"
     },
     {
-      "jobNumber": "117891",
-      "projectName": "5 Pembroke Villas",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
-      "companyName": null
-    },
-    {
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
       "companyName": null
     },
     {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
+      "jobNumber": "117910",
+      "projectName": "The Malverleys",
       "companyName": null
     },
     {
-      "jobNumber": "117906",
-      "projectName": "Mells Square",
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -21293,18 +21293,28 @@
       "companyName": null
     },
     {
-      "jobNumber": "117910",
-      "projectName": "The Malverleys",
-      "companyName": null
-    },
-    {
       "jobNumber": "117903",
       "projectName": "46 South Eaton Place",
       "companyName": null
     },
     {
+      "jobNumber": "117906",
+      "projectName": "Mells Square",
+      "companyName": null
+    },
+    {
       "jobNumber": "117536",
       "projectName": "London City Lionesses Training Ground",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117891",
+      "projectName": "5 Pembroke Villas",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
@@ -21378,6 +21388,16 @@
       "companyName": null
     },
     {
+      "jobNumber": "117908",
+      "projectName": "Parkhead Station House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
+      "companyName": null
+    },
+    {
       "jobNumber": "117877",
       "projectName": "George and Dragon Hall",
       "companyName": null
@@ -21428,16 +21448,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117908",
-      "projectName": "Parkhead Station House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
-      "companyName": null
-    },
-    {
       "jobNumber": "117628",
       "projectName": "101 Ebury Street",
       "companyName": null
@@ -21473,11 +21483,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117909",
-      "projectName": "36 St Johns Wood Road",
-      "companyName": null
-    },
-    {
       "jobNumber": "112074",
       "projectName": "Spring Elms Lane",
       "companyName": "Essex Heritage Properties Limited"
@@ -21491,6 +21496,11 @@
       "jobNumber": "112295",
       "projectName": "11 Queens  Gardens",
       "companyName": "TJ Ross Joiners Ltd"
+    },
+    {
+      "jobNumber": "117909",
+      "projectName": "36 St Johns Wood Road",
+      "companyName": null
     },
     {
       "jobNumber": "117876",
@@ -21551,6 +21561,11 @@
       "jobNumber": "116089",
       "projectName": "23 Tregunter Road",
       "companyName": "Bascombe & Drew Ltd"
+    },
+    {
+      "jobNumber": "117894",
+      "projectName": "Garden Cottage",
+      "companyName": null
     },
     {
       "jobNumber": "117858",
@@ -21620,11 +21635,6 @@
     {
       "jobNumber": "116169",
       "projectName": "Elegant Doors",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117894",
-      "projectName": "Garden Cottage",
       "companyName": null
     },
     {
@@ -22793,6 +22803,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
+    },
+    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -22831,11 +22846,6 @@
       "jobNumber": "117785",
       "projectName": "51 Greencroft Gardens",
       "companyName": "GMM Builders Ltd"
-    },
-    {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
     },
     {
       "jobNumber": "117783",
@@ -22918,18 +22928,23 @@
       "companyName": null
     },
     {
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
+      "companyName": null
+    },
+    {
       "jobNumber": "117614",
       "projectName": "Flat 9",
       "companyName": null
     },
     {
-      "jobNumber": "117417",
-      "projectName": "Curved Doorset",
+      "jobNumber": "117860",
+      "projectName": "1&2 Cumberland Place",
       "companyName": null
     },
     {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
+      "jobNumber": "117417",
+      "projectName": "Curved Doorset",
       "companyName": null
     },
     {
@@ -22970,11 +22985,6 @@
     {
       "jobNumber": "112460",
       "projectName": "49-53 Whitehall",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117860",
-      "projectName": "1&2 Cumberland Place",
       "companyName": null
     },
     {
@@ -23743,11 +23753,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117767",
-      "projectName": "BRNC Dartmouth College",
-      "companyName": null
-    },
-    {
       "jobNumber": "117735",
       "projectName": "Sophora House",
       "companyName": null
@@ -23755,6 +23760,11 @@
     {
       "jobNumber": "117723",
       "projectName": "20 Woodville Road",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117767",
+      "projectName": "BRNC Dartmouth College",
       "companyName": null
     },
     {
