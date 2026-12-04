@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:48:24.074Z",
+  "generatedAt": "2026-12-04T08:53:23.562Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13465,7 +13465,7 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Alfie Price",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "First Off Drawing Check",
+      "schedulingStatusName": "First off drawings check complete",
       "schedulingPosition": "U",
       "percentComplete": 18,
       "quoteDateReceived": null,
@@ -13481,8 +13481,8 @@
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
-        "statusFlag": "First Off Drawing Check",
-        "statusSince": "2026-12-03T11:26:39Z",
+        "statusFlag": null,
+        "statusSince": null,
         "openNotes": [
           {
             "id": 227149,
@@ -13523,10 +13523,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "First Off Drawing Check",
-          "since": "2026-12-03",
-          "days": 1,
-          "calDays": 1
+          "name": "First off drawings check complete",
+          "since": "2026-12-04",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -13573,9 +13573,17 @@
             "status": "First Off Drawing Check",
             "position": "U",
             "from": "2026-12-03",
-            "to": null,
+            "to": "2026-12-04",
             "days": 1,
             "calDays": 1
+          },
+          {
+            "status": "First off drawings check complete",
+            "position": "U",
+            "from": "2026-12-04",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
