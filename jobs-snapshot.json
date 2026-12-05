@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:08:24.235Z",
+  "generatedAt": "2026-12-05T12:13:24.226Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13243,8 +13243,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-515237",
+            "action": "CRM event - LGM Developments Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-05T12:10:41.775Z",
+            "completeBy": "2026-12-09",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 0,
@@ -21200,11 +21210,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117912",
-      "projectName": "Downlands Park",
-      "companyName": null
-    },
-    {
       "jobNumber": "117903",
       "projectName": "46 South Eaton Place",
       "companyName": null
@@ -21222,6 +21227,11 @@
     {
       "jobNumber": "117910",
       "projectName": "The Malverleys",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117912",
+      "projectName": "Downlands Park",
       "companyName": null
     },
     {
