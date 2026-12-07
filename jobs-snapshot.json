@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:13:28.453Z",
+  "generatedAt": "2026-12-07T14:18:28.464Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1313,6 +1313,89 @@
       "stageDays": {
         "working": 5,
         "calendar": 7
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1969,
+      "jobNumber": "117767",
+      "projectName": "BRNC Dartmouth College",
+      "companyName": "Optimum Carpentry & Joinery Ltd",
+      "value": 4750.73,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": 2,
+      "quoteDateSent": "2026-12-07T14:15:02Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "3 Doors, 1 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-08-25T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Optimum Carpentry & Joinery Ltd"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-06-18T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-07T14:15:02Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169208,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-07",
+            "kind": "todo",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": "crm-44973",
+            "action": "CRM Telephone Call - Optimum Carpentry & Joinery Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-03T12:16:23.213Z",
+            "completeBy": "2027-03-03",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12245,100 +12328,6 @@
       "stageDays": {
         "working": 1,
         "calendar": 3
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1969,
-      "jobNumber": "117767",
-      "projectName": "BRNC Dartmouth College",
-      "companyName": "Optimum Carpentry & Joinery Ltd",
-      "value": 4750.73,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": 2,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "3 Doors, 1 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-08-25T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-09-01T00:00:00.000Z",
-      "quotedCompanies": [
-        "Optimum Carpentry & Joinery Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-07T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-08-25T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169208,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-03-03",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 209046,
-            "action": "FD60 Door. Will have to be flush ",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-27T13:27:21Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          },
-          {
-            "id": "crm-44973",
-            "action": "CRM Telephone Call - Optimum Carpentry & Joinery Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-03T12:16:23.213Z",
-            "completeBy": "2027-03-03",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "amber"
-      },
-      "stageDays": {
-        "working": 73,
-        "calendar": 104
       },
       "invoiceMarker": null,
       "paymentMarker": null
