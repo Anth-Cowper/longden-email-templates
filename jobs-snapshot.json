@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:28:28.698Z",
+  "generatedAt": "2026-12-07T10:33:28.426Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12157,7 +12157,7 @@
       "jobNumber": "117894",
       "projectName": "Garden Cottage",
       "companyName": "Heritage Limited",
-      "value": 71898.96,
+      "value": 73953.25,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -14620,9 +14620,9 @@
       "schedulerName": "Anth",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Anthony Cowper",
-      "schedulingStatusName": "Revised drawings sent [4]",
-      "schedulingPosition": "T",
-      "percentComplete": 80,
+      "schedulingStatusName": "Signed off into Production",
+      "schedulingPosition": "U",
+      "percentComplete": 93,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -14666,10 +14666,10 @@
           "holdsKnown": false
         },
         "currentStatus": {
-          "name": "Revised drawings sent [4]",
-          "since": "2026-11-23",
-          "days": 10,
-          "calDays": 14
+          "name": "Signed off into Production",
+          "since": "2026-12-07",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -14708,9 +14708,17 @@
             "status": "Revised drawings sent [4]",
             "position": "T",
             "from": "2026-11-23",
-            "to": null,
+            "to": "2026-12-07",
             "days": 10,
             "calDays": 14
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-12-07",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
