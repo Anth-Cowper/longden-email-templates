@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:13:28.638Z",
+  "generatedAt": "2026-12-07T09:18:28.422Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1572,11 +1572,11 @@
             "lineTag": null
           },
           {
-            "id": "crm-406205",
+            "id": "crm-533450",
             "action": "CRM event - Knox & Wells",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-25T12:04:30.135Z",
-            "completeBy": "2026-12-10",
+            "createdAt": "2026-12-07T09:17:37.808Z",
+            "completeBy": "2026-12-17",
             "kind": "crm",
             "level": "green"
           }
