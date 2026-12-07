@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:18:28.422Z",
+  "generatedAt": "2026-12-07T09:38:28.858Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1779,90 +1779,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1919,
-      "jobNumber": "117717",
-      "projectName": "55 Broadway (Skirting & Architrave)",
-      "companyName": "Curtis Furniture Ltd · McAleer & Rushe Contracts UK Ltd",
-      "value": 2447.76,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-05-22T11:39:50.953Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-05-22T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Curtis Furniture Ltd",
-        "McAleer & Rushe Contracts UK Ltd"
-      ],
-      "quoteRevision": 5,
-      "clientRevision": true,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-05-11T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-05-22T11:39:50.953Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169104,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-25",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-506107",
-            "action": "CRM Telephone Call - McAleer & Rushe Contracts UK Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T11:21:28.940Z",
-            "completeBy": "2027-02-24",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 139,
-        "calendar": 199
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1902,
       "jobNumber": "117700",
       "projectName": "Highlands College",
@@ -2390,89 +2306,6 @@
       "stageDays": {
         "working": 159,
         "calendar": 228
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1826,
-      "jobNumber": "117624",
-      "projectName": "55 Broadway (Doorsets)",
-      "companyName": "McAleer & Rushe Contracts UK Ltd",
-      "value": 7266.37,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-05-15T08:20:19.737Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "1 Doors, 1 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-05-15T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "McAleer & Rushe Contracts UK Ltd"
-      ],
-      "quoteRevision": 3,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-02-10T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-05-15T08:20:19.737Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169105,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-25",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-506109",
-            "action": "CRM event - McAleer & Rushe Contracts UK Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T11:24:18.355Z",
-            "completeBy": "2027-02-24",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 144,
-        "calendar": 206
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8601,6 +8434,90 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1919,
+      "jobNumber": "117717",
+      "projectName": "55 Broadway (Skirting & Architrave)",
+      "companyName": "Curtis Furniture Ltd · McAleer & Rushe Contracts UK Ltd",
+      "value": 2447.76,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-05-22T11:39:50.953Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "Alfie Price",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-05-22T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Curtis Furniture Ltd",
+        "McAleer & Rushe Contracts UK Ltd"
+      ],
+      "quoteRevision": 5,
+      "clientRevision": true,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-05-11T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-05-22T11:39:50.953Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169104,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-02-24",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-506107",
+            "action": "CRM Telephone Call - McAleer & Rushe Contracts UK Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T11:21:28.940Z",
+            "completeBy": "2027-02-24",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 139,
+        "calendar": 199
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1905,
       "jobNumber": "117703",
       "projectName": "Project Dram - Gordon & Macphail",
@@ -10096,6 +10013,89 @@
       "stageDays": {
         "working": 202,
         "calendar": 291
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1826,
+      "jobNumber": "117624",
+      "projectName": "55 Broadway (Doorsets)",
+      "companyName": "McAleer & Rushe Contracts UK Ltd",
+      "value": 7266.37,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-05-15T08:20:19.737Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "1 Doors, 1 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "Alfie Price",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-05-15T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "McAleer & Rushe Contracts UK Ltd"
+      ],
+      "quoteRevision": 3,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-02-10T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-05-15T08:20:19.737Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169105,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-02-24",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-506109",
+            "action": "CRM event - McAleer & Rushe Contracts UK Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T11:24:18.355Z",
+            "completeBy": "2027-02-24",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 144,
+        "calendar": 206
       },
       "invoiceMarker": null,
       "paymentMarker": null
