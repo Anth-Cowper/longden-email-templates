@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:03:28.620Z",
+  "generatedAt": "2026-12-07T16:08:28.544Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16054,8 +16054,8 @@
       "schedulerName": "madi",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Redrawing following Comments [1]",
-      "schedulingPosition": "U",
+      "schedulingStatusName": "Waiting Client Response",
+      "schedulingPosition": "T",
       "percentComplete": 52,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
@@ -16100,7 +16100,7 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Redrawing following Comments [1]",
+          "name": "Waiting Client Response",
           "since": "2026-12-07",
           "days": 0,
           "calDays": 0
@@ -16197,6 +16197,14 @@
           {
             "status": "Redrawing following Comments [1]",
             "position": "U",
+            "from": "2026-12-07",
+            "to": "2026-12-07",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Waiting Client Response",
+            "position": "T",
             "from": "2026-12-07",
             "to": null,
             "days": 0,
