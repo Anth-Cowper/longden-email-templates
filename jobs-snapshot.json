@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:53:29.319Z",
+  "generatedAt": "2026-12-07T08:58:28.974Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13834,6 +13834,17 @@
             "createdAt": "2026-12-07T08:43:30Z",
             "completeBy": "2026-12-08",
             "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": 240081,
+            "action": "Pre-production checks and release",
+            "target": null,
+            "assignedTo": "Toe-knee",
+            "createdAt": "2026-12-07T08:55:30Z",
+            "completeBy": "2026-12-12",
+            "kind": "todo",
             "level": "green",
             "lineTag": null
           }
