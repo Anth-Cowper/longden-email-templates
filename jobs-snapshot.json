@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:03:28.447Z",
+  "generatedAt": "2026-12-07T13:08:28.438Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -15325,341 +15325,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1965,
-      "jobNumber": "117763",
-      "projectName": "41 Manchester Street",
-      "companyName": "FMG (Construction) Ltd (Fairmile Homes)",
-      "value": 16358.75,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "H",
-      "remake": false,
-      "orderDate": "2026-07-31T00:00:00.000Z",
-      "orderTriggeredAt": "2026-07-31T07:35:59.394Z",
-      "releasedAt": null,
-      "deliveryDate": "2027-02-22T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-08-03T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-11T00:00:00.000Z",
-      "jobSummaryText": "10 Leaves, 9 Frames, 1 Miscellaneous",
-      "materialSummaryText": "Poplar (Tulipwood), Sapele",
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": "madi",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Manufacturing Paperwork Produced",
-      "schedulingPosition": "U",
-      "percentComplete": 100,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 1001,
-      "phaseNumber": "1",
-      "sortDate": "2026-08-03T00:00:00.000Z",
-      "stageEnteredAt": "2026-08-05",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "phaseTimes": {
-        "projectId": 1965,
-        "job": "117763",
-        "project": "41 Manchester Street",
-        "phase": "1",
-        "value": 16358.75,
-        "start": "2026-08-05",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 87,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 87,
-          "totalCalDays": 124,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 124,
-          "waitingOnUsDays": 14,
-          "waitingOnClientDays": 73,
-          "holdsKnown": true
-        },
-        "currentStatus": {
-          "name": "Manufacturing Paperwork Produced",
-          "since": "2026-12-07",
-          "days": 0,
-          "calDays": 0
-        },
-        "stays": [
-          {
-            "status": "Initial RFI Sent",
-            "position": "T",
-            "from": "2026-08-05",
-            "to": "2026-09-14",
-            "days": 27,
-            "calDays": 40
-          },
-          {
-            "status": "Waiting for templates",
-            "position": "T",
-            "from": "2026-09-14",
-            "to": "2026-09-24",
-            "days": 8,
-            "calDays": 10
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-09-24",
-            "to": "2026-09-30",
-            "days": 4,
-            "calDays": 6
-          },
-          {
-            "status": "First Off Drawing Check",
-            "position": "U",
-            "from": "2026-09-30",
-            "to": "2026-09-30",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "First off drawings check complete",
-            "position": "U",
-            "from": "2026-09-30",
-            "to": "2026-09-30",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Rev A Drawing sent",
-            "position": "T",
-            "from": "2026-09-30",
-            "to": "2026-10-07",
-            "days": 5,
-            "calDays": 7
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-10-07",
-            "to": "2026-10-07",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Revised drawings sent [1]",
-            "position": "T",
-            "from": "2026-10-07",
-            "to": "2026-10-16",
-            "days": 7,
-            "calDays": 9
-          },
-          {
-            "status": "Revised drawings sent [2]",
-            "position": "T",
-            "from": "2026-10-16",
-            "to": "2026-10-29",
-            "days": 9,
-            "calDays": 13
-          },
-          {
-            "status": "Waiting for Sign Off",
-            "position": "T",
-            "from": "2026-10-29",
-            "to": "2026-11-02",
-            "days": 2,
-            "calDays": 4
-          },
-          {
-            "status": "Final Approval",
-            "position": "T",
-            "from": "2026-11-02",
-            "to": "2026-11-03",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Comments recieved Redrawing",
-            "position": "U",
-            "from": "2026-11-03",
-            "to": "2026-11-03",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Final Approval",
-            "position": "T",
-            "from": "2026-11-03",
-            "to": "2026-11-06",
-            "days": 3,
-            "calDays": 3
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-11-06",
-            "to": "2026-11-09",
-            "days": 1,
-            "calDays": 3
-          },
-          {
-            "status": "Pre-release handover meeting",
-            "position": "U",
-            "from": "2026-11-09",
-            "to": "2026-11-11",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Redrawing to Templates [2]",
-            "position": "U",
-            "from": "2026-11-11",
-            "to": "2026-11-12",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Producing Templates",
-            "position": "U",
-            "from": "2026-11-12",
-            "to": "2026-11-16",
-            "days": 2,
-            "calDays": 4
-          },
-          {
-            "status": "Final Drawing [6]",
-            "position": "U",
-            "from": "2026-11-16",
-            "to": "2026-11-16",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Final Approval",
-            "position": "T",
-            "from": "2026-11-16",
-            "to": "2026-11-19",
-            "days": 3,
-            "calDays": 3
-          },
-          {
-            "status": "Production ticket check complete",
-            "position": "U",
-            "from": "2026-11-19",
-            "to": "2026-11-23",
-            "days": 2,
-            "calDays": 4
-          },
-          {
-            "status": "Ironmongery Queries Client",
-            "position": "T",
-            "from": "2026-11-23",
-            "to": "2026-11-24",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-24",
-            "to": "2026-11-27",
-            "days": 3,
-            "calDays": 3
-          },
-          {
-            "status": "Final Alterations",
-            "position": "U",
-            "from": "2026-11-27",
-            "to": "2026-11-27",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-27",
-            "to": "2026-11-30",
-            "days": 1,
-            "calDays": 3
-          },
-          {
-            "status": "Final Alterations",
-            "position": "U",
-            "from": "2026-11-30",
-            "to": "2026-11-30",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Final Approval",
-            "position": "T",
-            "from": "2026-11-30",
-            "to": "2026-12-03",
-            "days": 3,
-            "calDays": 3
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-12-03",
-            "to": "2026-12-03",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Pre-release handover meeting",
-            "position": "U",
-            "from": "2026-12-03",
-            "to": "2026-12-07",
-            "days": 2,
-            "calDays": 4
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-12-07",
-            "to": null,
-            "days": 0,
-            "calDays": 0
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 87,
-          "calDays": 124
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-08-03",
-        "until": null,
-        "days": 89,
-        "calDays": 126
-      },
-      "stageDays": {
-        "working": 87,
-        "calendar": 124
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1523,
       "jobNumber": "117321",
       "projectName": "Pollok Stables",
@@ -18981,6 +18646,103 @@
       "stageDays": {
         "working": 1,
         "calendar": 3
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null,
+      "cnc": {
+        "status": "todo",
+        "statusLabel": "To do",
+        "waitingOn": null,
+        "waitingOnLabel": null,
+        "note": "",
+        "keeps": null,
+        "keepsLabel": null,
+        "frames": null,
+        "doors": null,
+        "curves": null,
+        "templates": null,
+        "ironmongery": "",
+        "actionId": null,
+        "waitingBy": null,
+        "waitingSince": null,
+        "doneAt": null,
+        "doneBy": null,
+        "updatedAt": null,
+        "updatedBy": null,
+        "samples": null,
+        "samplesLabel": null,
+        "samplesNote": "",
+        "samplesAt": null,
+        "samplesBy": null,
+        "early": false
+      }
+    },
+    {
+      "projectId": 1965,
+      "jobNumber": "117763",
+      "projectName": "41 Manchester Street",
+      "companyName": "FMG (Construction) Ltd (Fairmile Homes)",
+      "value": 16358.75,
+      "phaseStatus": "Planning Pool",
+      "drawingRevision": "H",
+      "remake": false,
+      "orderDate": "2026-07-31T00:00:00.000Z",
+      "orderTriggeredAt": "2026-07-31T07:35:59.394Z",
+      "releasedAt": "2026-12-07T13:03:34.540Z",
+      "deliveryDate": "2027-02-22T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-08-03T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-11T00:00:00.000Z",
+      "jobSummaryText": "10 Leaves, 9 Frames, 1 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": "madi",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Madi Glen",
+      "schedulingStatusName": "Manufacturing Paperwork Produced",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Production",
+      "phaseId": 1001,
+      "phaseNumber": "1",
+      "sortDate": "2026-12-07T13:03:34.540Z",
+      "stageEnteredAt": "2026-12-07T13:03:34.540Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 240085,
+            "action": "Send delivery arrangements",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-07T13:08:20Z",
+            "completeBy": "2026-12-14",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null,
