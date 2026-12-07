@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:53:28.660Z",
+  "generatedAt": "2026-12-07T11:18:28.449Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -15351,7 +15351,7 @@
       "schedulerName": "madi",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Pre-release handover meeting",
+      "schedulingStatusName": "Manufacturing Paperwork Produced",
       "schedulingPosition": "U",
       "percentComplete": 100,
       "quoteDateReceived": null,
@@ -15397,10 +15397,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Pre-release handover meeting",
-          "since": "2026-12-03",
-          "days": 2,
-          "calDays": 4
+          "name": "Manufacturing Paperwork Produced",
+          "since": "2026-12-07",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -15623,9 +15623,17 @@
             "status": "Pre-release handover meeting",
             "position": "U",
             "from": "2026-12-03",
-            "to": null,
+            "to": "2026-12-07",
             "days": 2,
             "calDays": 4
+          },
+          {
+            "status": "Manufacturing Paperwork Produced",
+            "position": "U",
+            "from": "2026-12-07",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
