@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:23:29.662Z",
+  "generatedAt": "2026-12-07T15:53:28.552Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -675,89 +675,6 @@
       "stageDays": {
         "working": 66,
         "calendar": 94
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2024,
-      "jobNumber": "117822",
-      "projectName": "47 Banbury Road",
-      "companyName": "Benfield & Loxley (Oxford)",
-      "value": 19365.83,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-09-16T07:15:54.780Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "21 Doors, 20 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-09-16T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Benfield & Loxley (Oxford)"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-08-21T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-09-16T07:15:54.780Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169108,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-25",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8931",
-            "action": "CRM event - Benfield & Loxley (Oxford)",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-10-16T07:39:01.049Z",
-            "completeBy": "2026-12-07",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 58,
-        "calendar": 82
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20876,6 +20793,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117822",
+      "projectName": "47 Banbury Road",
+      "companyName": null
+    },
+    {
       "jobNumber": "117881",
       "projectName": "4 Clifton Hill",
       "companyName": null
@@ -22634,11 +22556,6 @@
       "jobNumber": "116333",
       "projectName": "67 Upper Berkeley Street",
       "companyName": "Dray Building Ltd"
-    },
-    {
-      "jobNumber": "117822",
-      "projectName": "47 Banbury Road",
-      "companyName": null
     },
     {
       "jobNumber": "116400",
