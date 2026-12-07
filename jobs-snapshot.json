@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:48:29.102Z",
+  "generatedAt": "2026-12-07T08:53:29.319Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -935,17 +935,6 @@
         "statusFlag": null,
         "statusSince": null,
         "openNotes": [
-          {
-            "id": 169079,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Anth",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-09-24",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
           {
             "id": "crm-8905",
             "action": "CRM Telephone Call - Pyrodec Ltd",
