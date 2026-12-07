@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:18:28.464Z",
+  "generatedAt": "2026-12-07T14:23:28.735Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -4727,17 +4727,6 @@
         "statusFlag": null,
         "statusSince": null,
         "openNotes": [
-          {
-            "id": 169145,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-15",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
           {
             "id": 240086,
             "action": "Quote follow-up",
