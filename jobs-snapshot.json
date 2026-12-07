@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:13:28.550Z",
+  "generatedAt": "2026-12-07T16:18:28.542Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1170,7 +1170,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 2,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-07T14:15:02Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -3156,89 +3156,6 @@
       "stageDays": {
         "working": 17,
         "calendar": 25
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 98109,
-      "jobNumber": "117890",
-      "projectName": "Kings Hall Leisure Centre",
-      "companyName": "Trinity Renovations",
-      "value": 61431.92,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-27T12:35:06Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "40 Doors, 40 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-23T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-10T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Trinity Renovations"
-      ],
-      "quoteRevision": 2,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-06T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-27T12:35:06Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 209044,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T12:35:37Z",
-            "completeBy": "2027-01-13",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-469713",
-            "action": "CRM Telephone Call - Trinity Renovations",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T16:02:35.919Z",
-            "completeBy": "2027-01-13",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 6,
-        "calendar": 10
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12174,7 +12091,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 1,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-07T14:07:46Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12564,7 +12481,7 @@
       "jobNumber": "117912",
       "projectName": "Downlands Park",
       "companyName": "LGM Developments Ltd",
-      "value": 21939.78,
+      "value": 21432.46,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12578,16 +12495,16 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 3,
+      "quoteQueue": 1,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
       "jobSummaryText": "8 Doors, 6 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "priceOrder": null,
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -12632,6 +12549,89 @@
       "paymentMarker": null
     },
     {
+      "projectId": 98109,
+      "jobNumber": "117890",
+      "projectName": "Kings Hall Leisure Centre",
+      "companyName": "Trinity Renovations",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": 2,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-07T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-08T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-14T00:00:00.000Z",
+      "quotedCompanies": [
+        "Trinity Renovations"
+      ],
+      "quoteRevision": 2,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-08T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-07T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 209044,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T12:35:37Z",
+            "completeBy": "2027-01-13",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-469713",
+            "action": "CRM Telephone Call - Trinity Renovations",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T16:02:35.919Z",
+            "completeBy": "2027-01-13",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 182942,
       "jobNumber": "117909",
       "projectName": "36 St Johns Wood Road",
@@ -12650,7 +12650,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 4,
+      "quoteQueue": 3,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12712,7 +12712,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 5,
+      "quoteQueue": 4,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12774,7 +12774,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 6,
+      "quoteQueue": 5,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12846,7 +12846,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 7,
+      "quoteQueue": 6,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12908,7 +12908,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 8,
+      "quoteQueue": 7,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12980,7 +12980,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 9,
+      "quoteQueue": 8,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13042,7 +13042,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 10,
+      "quoteQueue": 9,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13104,7 +13104,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 11,
+      "quoteQueue": 10,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13187,7 +13187,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 12,
+      "quoteQueue": 11,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13259,7 +13259,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 13,
+      "quoteQueue": 12,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13321,7 +13321,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 14,
+      "quoteQueue": 13,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -20691,23 +20691,8 @@
       "companyName": "Griggs Homes"
     },
     {
-      "jobNumber": "117861",
-      "projectName": "Newton House",
-      "companyName": "John Weaver Contractors Ltd"
-    },
-    {
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -20726,8 +20711,18 @@
       "companyName": null
     },
     {
+      "jobNumber": "117861",
+      "projectName": "Newton House",
+      "companyName": "John Weaver Contractors Ltd"
+    },
+    {
       "jobNumber": "117912",
       "projectName": "Downlands Park",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117910",
+      "projectName": "The Malverleys",
       "companyName": null
     },
     {
@@ -20746,13 +20741,18 @@
       "companyName": null
     },
     {
-      "jobNumber": "117910",
-      "projectName": "The Malverleys",
+      "jobNumber": "117891",
+      "projectName": "5 Pembroke Villas",
       "companyName": null
     },
     {
-      "jobNumber": "117891",
-      "projectName": "5 Pembroke Villas",
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -20773,16 +20773,6 @@
     {
       "jobNumber": "117883",
       "projectName": "Stoneleigh Abbey",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117907",
-      "projectName": "The Grange Hospital",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
       "companyName": null
     },
     {
@@ -20816,6 +20806,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117907",
+      "projectName": "The Grange Hospital",
+      "companyName": null
+    },
+    {
       "jobNumber": "117904",
       "projectName": "9 Bentinck Street W1U 2EL",
       "companyName": null
@@ -20823,6 +20818,11 @@
     {
       "jobNumber": "117826",
       "projectName": "London House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
       "companyName": null
     },
     {
@@ -20856,11 +20856,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
-      "companyName": null
-    },
-    {
       "jobNumber": "117871",
       "projectName": "Radlett House",
       "companyName": null
@@ -20873,6 +20868,11 @@
     {
       "jobNumber": "117568",
       "projectName": "Ireland House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -20931,11 +20931,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117909",
-      "projectName": "36 St Johns Wood Road",
-      "companyName": null
-    },
-    {
       "jobNumber": "112074",
       "projectName": "Spring Elms Lane",
       "companyName": "Essex Heritage Properties Limited"
@@ -20949,6 +20944,11 @@
       "jobNumber": "112295",
       "projectName": "11 Queens  Gardens",
       "companyName": "TJ Ross Joiners Ltd"
+    },
+    {
+      "jobNumber": "117909",
+      "projectName": "36 St Johns Wood Road",
+      "companyName": null
     },
     {
       "jobNumber": "117876",
@@ -21096,11 +21096,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117899",
-      "projectName": "Middleton Old Grammar School",
-      "companyName": null
-    },
-    {
       "jobNumber": "117819",
       "projectName": "1 Holbein Mews",
       "companyName": null
@@ -21169,6 +21164,11 @@
       "jobNumber": "116270",
       "projectName": "Avonbank Building - Phase 2",
       "companyName": "Bespoke Construction Services Limited"
+    },
+    {
+      "jobNumber": "117899",
+      "projectName": "Middleton Old Grammar School",
+      "companyName": null
     },
     {
       "jobNumber": "116290",
@@ -22251,6 +22251,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
+    },
+    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -22289,11 +22294,6 @@
       "jobNumber": "117785",
       "projectName": "51 Greencroft Gardens",
       "companyName": "GMM Builders Ltd"
-    },
-    {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
     },
     {
       "jobNumber": "117783",
@@ -22386,13 +22386,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
+      "jobNumber": "117417",
+      "projectName": "Curved Doorset",
       "companyName": null
     },
     {
-      "jobNumber": "117417",
-      "projectName": "Curved Doorset",
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
@@ -23191,11 +23191,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117767",
-      "projectName": "BRNC Dartmouth College",
-      "companyName": null
-    },
-    {
       "jobNumber": "117735",
       "projectName": "Sophora House",
       "companyName": null
@@ -23203,6 +23198,11 @@
     {
       "jobNumber": "117723",
       "projectName": "20 Woodville Road",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117767",
+      "projectName": "BRNC Dartmouth College",
       "companyName": null
     },
     {
