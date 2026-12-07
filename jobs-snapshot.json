@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:33:29.156Z",
+  "generatedAt": "2026-12-07T08:43:29.370Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2486,100 +2486,6 @@
       "stageDays": {
         "working": 159,
         "calendar": 228
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1854,
-      "jobNumber": "117652",
-      "projectName": "National Gallery",
-      "companyName": "AIS Interiors",
-      "value": 48864.61,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-24T08:36:46Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "17 Doors, 12 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-17T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-12T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "AIS Interiors"
-      ],
-      "quoteRevision": 3,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-03-10T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-11-24T08:36:46Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169088,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-18",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 196126,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-24T08:36:59Z",
-            "completeBy": "2027-01-12",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-315571",
-            "action": "CRM Telephone Call - AIS Interiors",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T10:04:10.914Z",
-            "completeBy": "2027-01-12",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 9,
-        "calendar": 13
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9630,6 +9536,89 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1854,
+      "jobNumber": "117652",
+      "projectName": "National Gallery",
+      "companyName": "AIS Interiors",
+      "value": 48864.61,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-11-24T08:36:46Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "17 Doors, 12 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-17T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-12T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "AIS Interiors"
+      ],
+      "quoteRevision": 3,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-03-10T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-11-24T08:36:46Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 196126,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-24T08:36:59Z",
+            "completeBy": "2027-01-12",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-315571",
+            "action": "CRM Telephone Call - AIS Interiors",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T10:04:10.914Z",
+            "completeBy": "2027-01-12",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 9,
+        "calendar": 13
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1848,
       "jobNumber": "117646",
       "projectName": "55-57 Onslow Square",
@@ -13506,273 +13495,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 2029,
-      "jobNumber": "117827",
-      "projectName": "5 Denmark Street",
-      "companyName": "Sterling Property Holdings Ltd",
-      "value": 22479.4,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "D",
-      "remake": false,
-      "orderDate": "2026-09-25T00:00:00.000Z",
-      "orderTriggeredAt": "2026-09-23T14:36:12.535Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-09-25T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
-      "jobSummaryText": "2 Leaves, 16 Frames, 16 Miscellaneous",
-      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "Alfie Price",
-      "priceOrder": null,
-      "schedulerName": "Toe-knee",
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Production ticket check complete",
-      "schedulingPosition": "U",
-      "percentComplete": 100,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 1016,
-      "phaseNumber": "1",
-      "sortDate": "2026-09-25T00:00:00.000Z",
-      "stageEnteredAt": "2026-09-25",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 224561,
-            "action": "check",
-            "target": null,
-            "assignedTo": "Anth",
-            "createdAt": "2026-12-03T10:11:18Z",
-            "completeBy": "2026-12-07",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": {
-        "projectId": 2029,
-        "job": "117827",
-        "project": "5 Denmark Street",
-        "phase": "1",
-        "value": 22479.4,
-        "start": "2026-09-25",
-        "startedBy": "deposit",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 51,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 51,
-          "totalCalDays": 73,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 73,
-          "waitingOnUsDays": 10,
-          "waitingOnClientDays": 41,
-          "holdsKnown": true
-        },
-        "currentStatus": {
-          "name": "Production ticket check complete",
-          "since": "2026-12-03",
-          "days": 2,
-          "calDays": 4
-        },
-        "stays": [
-          {
-            "status": "Initial RFI Sent",
-            "position": "T",
-            "from": "2026-09-25",
-            "to": "2026-10-06",
-            "days": 7,
-            "calDays": 11
-          },
-          {
-            "status": "Waiting for Structural Openings",
-            "position": "T",
-            "from": "2026-10-06",
-            "to": "2026-10-06",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-10-06",
-            "to": "2026-10-08",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-10-08",
-            "to": "2026-10-26",
-            "days": 12,
-            "calDays": 18
-          },
-          {
-            "status": "Client Scheduled Meeting",
-            "position": "T",
-            "from": "2026-10-26",
-            "to": "2026-10-27",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-10-27",
-            "to": "2026-10-27",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Client Scheduled Meeting",
-            "position": "T",
-            "from": "2026-10-27",
-            "to": "2026-10-27",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-10-27",
-            "to": "2026-10-28",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-10-28",
-            "to": "2026-10-28",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-10-28",
-            "to": "2026-10-29",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Revised drawings sent [1]",
-            "position": "T",
-            "from": "2026-10-29",
-            "to": "2026-11-10",
-            "days": 8,
-            "calDays": 12
-          },
-          {
-            "status": "Waiting Client Response",
-            "position": "T",
-            "from": "2026-11-10",
-            "to": "2026-11-10",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Waiting Client Response",
-            "position": "T",
-            "from": "2026-11-10",
-            "to": "2026-11-18",
-            "days": 6,
-            "calDays": 8
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-11-18",
-            "to": "2026-11-20",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Revised drawings sent [2]",
-            "position": "T",
-            "from": "2026-11-20",
-            "to": "2026-11-24",
-            "days": 2,
-            "calDays": 4
-          },
-          {
-            "status": "Redrawing With Mouldings [3]",
-            "position": "U",
-            "from": "2026-11-24",
-            "to": "2026-11-26",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Waiting for Sign Off",
-            "position": "T",
-            "from": "2026-11-26",
-            "to": "2026-12-03",
-            "days": 5,
-            "calDays": 7
-          },
-          {
-            "status": "Production Ticket Check",
-            "position": "U",
-            "from": "2026-12-03",
-            "to": "2026-12-03",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Production ticket check complete",
-            "position": "U",
-            "from": "2026-12-03",
-            "to": null,
-            "days": 2,
-            "calDays": 4
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 51,
-          "calDays": 73
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-09-25",
-        "until": null,
-        "days": 51,
-        "calDays": 73
-      },
-      "stageDays": {
-        "working": 51,
-        "calendar": 73
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 486,
       "jobNumber": "116273",
       "projectName": "26 Gilston Road",
@@ -16661,6 +16383,261 @@
       "stageDays": {
         "working": 53,
         "calendar": 75
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2029,
+      "jobNumber": "117827",
+      "projectName": "5 Denmark Street",
+      "companyName": "Sterling Property Holdings Ltd",
+      "value": 22479.4,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": "D",
+      "remake": false,
+      "orderDate": "2026-09-25T00:00:00.000Z",
+      "orderTriggeredAt": "2026-09-23T14:36:12.535Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-09-25T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
+      "jobSummaryText": "2 Leaves, 16 Frames, 16 Miscellaneous",
+      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "Alfie Price",
+      "priceOrder": null,
+      "schedulerName": "Toe-knee",
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": "Tony Oliver",
+      "schedulingStatusName": "Production ticket check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 1016,
+      "phaseNumber": "1",
+      "sortDate": "2026-09-25T00:00:00.000Z",
+      "stageEnteredAt": "2026-09-25",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "phaseTimes": {
+        "projectId": 2029,
+        "job": "117827",
+        "project": "5 Denmark Street",
+        "phase": "1",
+        "value": 22479.4,
+        "start": "2026-09-25",
+        "startedBy": "deposit",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 51,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 51,
+          "totalCalDays": 73,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 73,
+          "waitingOnUsDays": 10,
+          "waitingOnClientDays": 41,
+          "holdsKnown": true
+        },
+        "currentStatus": {
+          "name": "Production ticket check complete",
+          "since": "2026-12-03",
+          "days": 2,
+          "calDays": 4
+        },
+        "stays": [
+          {
+            "status": "Initial RFI Sent",
+            "position": "T",
+            "from": "2026-09-25",
+            "to": "2026-10-06",
+            "days": 7,
+            "calDays": 11
+          },
+          {
+            "status": "Waiting for Structural Openings",
+            "position": "T",
+            "from": "2026-10-06",
+            "to": "2026-10-06",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-10-06",
+            "to": "2026-10-08",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Design Query Client",
+            "position": "T",
+            "from": "2026-10-08",
+            "to": "2026-10-26",
+            "days": 12,
+            "calDays": 18
+          },
+          {
+            "status": "Client Scheduled Meeting",
+            "position": "T",
+            "from": "2026-10-26",
+            "to": "2026-10-27",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-10-27",
+            "to": "2026-10-27",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Client Scheduled Meeting",
+            "position": "T",
+            "from": "2026-10-27",
+            "to": "2026-10-27",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-10-27",
+            "to": "2026-10-28",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-10-28",
+            "to": "2026-10-28",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-10-28",
+            "to": "2026-10-29",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Revised drawings sent [1]",
+            "position": "T",
+            "from": "2026-10-29",
+            "to": "2026-11-10",
+            "days": 8,
+            "calDays": 12
+          },
+          {
+            "status": "Waiting Client Response",
+            "position": "T",
+            "from": "2026-11-10",
+            "to": "2026-11-10",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Waiting Client Response",
+            "position": "T",
+            "from": "2026-11-10",
+            "to": "2026-11-18",
+            "days": 6,
+            "calDays": 8
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-11-18",
+            "to": "2026-11-20",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Revised drawings sent [2]",
+            "position": "T",
+            "from": "2026-11-20",
+            "to": "2026-11-24",
+            "days": 2,
+            "calDays": 4
+          },
+          {
+            "status": "Redrawing With Mouldings [3]",
+            "position": "U",
+            "from": "2026-11-24",
+            "to": "2026-11-26",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Waiting for Sign Off",
+            "position": "T",
+            "from": "2026-11-26",
+            "to": "2026-12-03",
+            "days": 5,
+            "calDays": 7
+          },
+          {
+            "status": "Production Ticket Check",
+            "position": "U",
+            "from": "2026-12-03",
+            "to": "2026-12-03",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Production ticket check complete",
+            "position": "U",
+            "from": "2026-12-03",
+            "to": null,
+            "days": 2,
+            "calDays": 4
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 51,
+          "calDays": 73
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2026-09-25",
+        "until": null,
+        "days": 51,
+        "calDays": 73
+      },
+      "stageDays": {
+        "working": 51,
+        "calendar": 73
       },
       "invoiceMarker": null,
       "paymentMarker": null
