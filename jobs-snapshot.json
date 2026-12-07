@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:33:28.950Z",
+  "generatedAt": "2026-12-07T12:38:28.458Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1592,8 +1592,8 @@
       "projectId": 1862,
       "jobNumber": "117660",
       "projectName": "20 Hertford Street",
-      "companyName": "Ethos Construction Ltd",
-      "value": 135279.91,
+      "companyName": "Ansonby Group Ltd · Ethos Construction Ltd · Hira Construction D & B Ltd · Lupoi Design Studio (LDS)",
+      "value": 136944.73,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -1608,7 +1608,7 @@
       "disputedOn": null,
       "salesStage": null,
       "quoteQueue": null,
-      "quoteDateSent": "2026-08-18T13:19:09.057Z",
+      "quoteDateSent": "2026-08-04T15:33:01.400Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
       "jobSummaryText": "76 Doors, 64 Frames",
@@ -1621,20 +1621,23 @@
       "schedulingStatusName": null,
       "schedulingPosition": null,
       "percentComplete": null,
-      "quoteDateReceived": "2026-08-12T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-08-13T00:00:00.000Z",
+      "quoteDateReceived": "2026-03-13T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-07-20T00:00:00.000Z",
       "quoteCustomerReturn": null,
       "quotedCompanies": [
-        "Ethos Construction Ltd"
+        "Ansonby Group Ltd",
+        "Ethos Construction Ltd",
+        "Hira Construction D & B Ltd",
+        "Lupoi Design Studio (LDS)"
       ],
-      "quoteRevision": 1,
-      "clientRevision": false,
+      "quoteRevision": 0,
+      "clientRevision": true,
       "stage": "Estimating",
       "phaseId": null,
       "phaseNumber": null,
       "sortDate": "2026-03-13T00:00:00.000Z",
       "noQuotedCompany": false,
-      "stageEnteredAt": "2026-08-18T13:19:09.057Z",
+      "stageEnteredAt": "2026-08-04T15:33:01.400Z",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
@@ -1665,8 +1668,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 78,
-        "calendar": 111
+        "working": 88,
+        "calendar": 125
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -30063,14 +30066,14 @@
       "companyName": null
     },
     {
-      "jobNumber": "117658",
-      "projectName": "Royal Concert Hall",
-      "companyName": "RIG Construction Elements Ltd"
-    },
-    {
       "jobNumber": "117660",
       "projectName": "20 Hertford Street",
       "companyName": null
+    },
+    {
+      "jobNumber": "117658",
+      "projectName": "Royal Concert Hall",
+      "companyName": "RIG Construction Elements Ltd"
     },
     {
       "jobNumber": "117661",
