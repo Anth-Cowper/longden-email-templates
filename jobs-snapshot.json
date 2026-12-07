@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:58:28.482Z",
+  "generatedAt": "2026-12-07T08:33:29.156Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14096,9 +14096,9 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Matthew Thomas",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Pricing sent",
-      "schedulingPosition": "T",
-      "percentComplete": 27,
+      "schedulingStatusName": "Signed off into Production",
+      "schedulingPosition": "U",
+      "percentComplete": 93,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -14142,10 +14142,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Pricing sent",
-          "since": "2026-12-02",
-          "days": 3,
-          "calDays": 5
+          "name": "Signed off into Production",
+          "since": "2026-12-07",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -14184,9 +14184,17 @@
             "status": "Pricing sent",
             "position": "T",
             "from": "2026-12-02",
-            "to": null,
+            "to": "2026-12-07",
             "days": 3,
             "calDays": 5
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-12-07",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
