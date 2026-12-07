@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:08:29.265Z",
+  "generatedAt": "2026-12-07T15:18:29.202Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14951,8 +14951,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 240089,
+            "action": "Pre-release meeting required",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-07T15:15:36Z",
+            "completeBy": "2026-12-09",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "green"
       },
       "phaseTimes": {
         "projectId": 1276,
