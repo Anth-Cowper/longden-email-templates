@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:18:28.930Z",
+  "generatedAt": "2026-12-07T10:28:28.698Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -8403,89 +8403,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1902,
-      "jobNumber": "117700",
-      "projectName": "Highlands College",
-      "companyName": "Government of Jersey",
-      "value": 17032.54,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-04-24T10:50:12.647Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "9 Doors, 6 Frames, 49 Miscellaneous",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-04-20T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-04-28T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Government of Jersey"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-04-20T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-04-24T10:50:12.647Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169091,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-14",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-496998",
-            "action": "CRM event - Government of Jersey",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-03T14:34:24.666Z",
-            "completeBy": "2026-12-14",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 158,
-        "calendar": 227
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1899,
       "jobNumber": "117697",
       "projectName": "Ruskin School of Art",
@@ -12240,7 +12157,7 @@
       "jobNumber": "117894",
       "projectName": "Garden Cottage",
       "companyName": "Heritage Limited",
-      "value": 95440.83,
+      "value": 71898.96,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -19951,6 +19868,78 @@
         "calendar": 5
       },
       "invoiceMarker": "Overdue",
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1902,
+      "jobNumber": "117700",
+      "projectName": "Highlands College",
+      "companyName": "Government of Jersey",
+      "value": 17032.54,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-07T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-07T10:25:26.004Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-04-24T10:50:12.647Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "7 Leaves, 2 Overpanels, 6 Frames, 49 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-04-20T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-04-28T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Government of Jersey"
+      ],
+      "quoteRevision": 0,
+      "stage": "Orders",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-07T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-07T10:25:26.004Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169091,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-14",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
@@ -30127,6 +30116,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117700",
+      "projectName": "Highlands College",
+      "companyName": "Government of Jersey"
+    },
+    {
       "jobNumber": "117691",
       "projectName": "Northumberland House",
       "companyName": null
@@ -30154,11 +30148,6 @@
     {
       "jobNumber": "117701",
       "projectName": "Hurst Place",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117700",
-      "projectName": "Highlands College",
       "companyName": null
     },
     {
