@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:43:29.370Z",
+  "generatedAt": "2026-12-07T08:48:29.102Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2569,94 +2569,6 @@
       "stageDays": {
         "working": 144,
         "calendar": 206
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1795,
-      "jobNumber": "117593",
-      "projectName": "56 Queen Anne Street",
-      "companyName": "Blou Dynamic Limited · Buxton Building Contractors (Surrey) · Forcia Limited · GPF Lewis PLC (Head Office) · Horohoe Construction Ltd · PAL Fire Protection",
-      "value": 148770.42,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-10-30T10:21:51.797Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "64 Doors, 53 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "madi",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "Madi Glen",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-10-28T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Blou Dynamic Limited",
-        "Buxton Building Contractors (Surrey)",
-        "Forcia Limited",
-        "GPF Lewis PLC (Head Office)",
-        "Horohoe Construction Ltd",
-        "PAL Fire Protection"
-      ],
-      "quoteRevision": 2,
-      "clientRevision": true,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-01-16T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-10-30T10:21:51.797Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169092,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-18",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-424339",
-            "action": "CRM event - Horohoe Construction Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T14:22:30.642Z",
-            "completeBy": "2026-12-22",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 26,
-        "calendar": 38
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10617,6 +10529,94 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1795,
+      "jobNumber": "117593",
+      "projectName": "56 Queen Anne Street",
+      "companyName": "Blou Dynamic Limited · Buxton Building Contractors (Surrey) · Forcia Limited · GPF Lewis PLC (Head Office) · Horohoe Construction Ltd · PAL Fire Protection",
+      "value": 148770.42,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-10-30T10:21:51.797Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "64 Doors, 53 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "madi",
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": "Madi Glen",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-10-28T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Blou Dynamic Limited",
+        "Buxton Building Contractors (Surrey)",
+        "Forcia Limited",
+        "GPF Lewis PLC (Head Office)",
+        "Horohoe Construction Ltd",
+        "PAL Fire Protection"
+      ],
+      "quoteRevision": 2,
+      "clientRevision": true,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-01-16T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-10-30T10:21:51.797Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169092,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-17",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-424339",
+            "action": "CRM event - Horohoe Construction Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T14:22:30.642Z",
+            "completeBy": "2026-12-22",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 26,
+        "calendar": 38
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1789,
       "jobNumber": "117587",
       "projectName": "Luton Musjid",
@@ -13836,8 +13836,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 240079,
+            "action": "Pre-release meeting required",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-07T08:43:30Z",
+            "completeBy": "2026-12-08",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "green"
       },
       "phaseTimes": {
         "projectId": 1400,
@@ -14698,9 +14710,9 @@
       "orderTriggeredAt": "2025-11-24T17:21:01.299Z",
       "releasedAt": null,
       "deliveryDate": "2027-05-07T00:00:00.000Z",
-      "deliveryDateConfirmed": true,
-      "deliveryDateConfirmedBy": "Anth",
-      "deliveryDateConfirmedAt": "2026-11-25T12:59:56.889Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
