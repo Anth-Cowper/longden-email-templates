@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:39:17.579Z",
+  "generatedAt": "2026-12-08T08:44:17.635Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12601,8 +12601,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 247849,
+            "action": "Missing door types ",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-08T08:40:12Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
       },
       "stageDays": {
         "working": 4,
@@ -13221,107 +13233,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 2040,
-      "jobNumber": "117838",
-      "projectName": "St Michael le Belfrey",
-      "companyName": "Egg Contracts Ltd",
-      "value": 8072.89,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-04T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-04T09:40:41.511Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-03T16:32:39Z",
-      "depositPaidAt": "2026-12-04",
-      "estimatedSignOff": null,
-      "jobSummaryText": "4 Leaves, 2 Frames",
-      "materialSummaryText": "Poplar (Tulipwood), Sapele",
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-03T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Egg Contracts Ltd"
-      ],
-      "quoteRevision": 1,
-      "stage": "Scheduling",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-04",
-      "stageEnteredAt": "2026-12-04",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 247847,
-            "action": "RFI required",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-08T08:34:11Z",
-            "completeBy": "2026-12-08",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 169129,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-08",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 232326,
-            "action": "Raise deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-04T09:27:08Z",
-            "completeBy": "2026-12-04",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": null,
-      "jobTimes": {
-        "depositPaid": "2026-12-04",
-        "until": null,
-        "days": 2,
-        "calDays": 4
-      },
-      "stageDays": {
-        "working": 2,
-        "calendar": 4
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1578,
       "jobNumber": "117376",
       "projectName": "The Worshipfull Company of Dyers",
@@ -13809,6 +13720,80 @@
       },
       "stageDays": null,
       "invoiceMarker": "Due",
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2040,
+      "jobNumber": "117838",
+      "projectName": "St Michael le Belfrey",
+      "companyName": "Egg Contracts Ltd",
+      "value": 0,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-04T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-04T09:40:41.511Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "priceOrder": null,
+      "schedulerName": "Toe-knee",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Tony Oliver",
+      "schedulingStatusName": "Compiling RFI",
+      "schedulingPosition": "U",
+      "percentComplete": 6.5,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 102362,
+      "phaseNumber": "1",
+      "sortDate": null,
+      "stageEnteredAt": null,
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 247850,
+            "action": "RFI required",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-08T08:44:11Z",
+            "completeBy": "2026-12-08",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "phaseTimes": null,
+      "jobTimes": {
+        "depositPaid": "2026-12-04",
+        "until": null,
+        "days": 2,
+        "calDays": 4
+      },
+      "stageDays": null,
+      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
