@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:54:17.886Z",
+  "generatedAt": "2026-12-08T08:59:18.033Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12601,20 +12601,8 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [
-          {
-            "id": 247849,
-            "action": "Missing door types ",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-08T08:40:12Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          }
-        ],
-        "level": "amber"
+        "openNotes": [],
+        "level": null
       },
       "stageDays": {
         "working": 4,
@@ -13653,7 +13641,7 @@
       "jobNumber": "117796",
       "projectName": "34 Berkeley Square",
       "companyName": "Urban Interior Solutions",
-      "value": 0,
+      "value": 25792,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": null,
       "remake": false,
