@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:51:06.782Z",
+  "generatedAt": "2026-12-08T10:56:12.515Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -3062,7 +3062,7 @@
       "disputedOn": null,
       "salesStage": "Secured",
       "quoteQueue": null,
-      "quoteDateSent": "2026-12-03T12:14:00Z",
+      "quoteDateSent": "2026-12-08T10:55:41Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
       "jobSummaryText": "34 Doors, 32 Frames",
@@ -3088,7 +3088,7 @@
       "phaseNumber": null,
       "sortDate": "2026-11-17T00:00:00.000Z",
       "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-03T12:14:00Z",
+      "stageEnteredAt": "2026-12-08T10:55:41Z",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
@@ -3096,12 +3096,12 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": 227150,
+            "id": 258188,
             "action": "Quote follow-up",
             "target": null,
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-03T12:14:02Z",
-            "completeBy": "2026-12-10",
+            "createdAt": "2026-12-08T10:56:09Z",
+            "completeBy": "2026-12-15",
             "kind": "task",
             "level": "green",
             "lineTag": null
@@ -3119,8 +3119,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 3,
-        "calendar": 5
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
