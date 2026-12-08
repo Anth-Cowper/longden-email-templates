@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:41:48.009Z",
+  "generatedAt": "2026-12-08T10:01:47.864Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2737,89 +2737,6 @@
       "stageDays": {
         "working": 1,
         "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 182891,
-      "jobNumber": "117906",
-      "projectName": "Mells Square",
-      "companyName": "BBF Interiors Limited",
-      "value": 76664.51,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-03T15:42:59Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "70 Doors, 35 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "priceOrder": null,
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-03T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "BBF Interiors Limited"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-02T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-03T15:42:59Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 229736,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-03T15:43:43Z",
-            "completeBy": "2026-12-10",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-496996",
-            "action": "CRM Telephone Call - BBF Interiors Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-10",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 3,
-        "calendar": 5
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20974,6 +20891,11 @@
       "companyName": "Griggs Homes"
     },
     {
+      "jobNumber": "117906",
+      "projectName": "Mells Square",
+      "companyName": null
+    },
+    {
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
       "companyName": null
@@ -21011,11 +20933,6 @@
     {
       "jobNumber": "117903",
       "projectName": "46 South Eaton Place",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117906",
-      "projectName": "Mells Square",
       "companyName": null
     },
     {
