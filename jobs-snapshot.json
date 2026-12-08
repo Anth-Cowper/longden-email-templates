@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:45:43.653Z",
+  "generatedAt": "2026-12-08T18:50:43.367Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13135,6 +13135,68 @@
       "paymentMarker": null
     },
     {
+      "projectId": 214846,
+      "jobNumber": "117915",
+      "projectName": "Brunei Hall",
+      "companyName": "Shape London",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "priceOrder": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-08T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-15T00:00:00.000Z",
+      "quotedCompanies": [
+        "Shape London"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-11T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-08T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 214840,
       "jobNumber": "117913",
       "projectName": "34 Ferncroft Avenue",
@@ -21336,6 +21398,11 @@
       "jobNumber": "116089",
       "projectName": "23 Tregunter Road",
       "companyName": "Bascombe & Drew Ltd"
+    },
+    {
+      "jobNumber": "117915",
+      "projectName": "Brunei Hall",
+      "companyName": null
     },
     {
       "jobNumber": "117858",
