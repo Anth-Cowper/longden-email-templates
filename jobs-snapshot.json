@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:20:43.228Z",
+  "generatedAt": "2026-12-08T13:40:43.103Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16507,8 +16507,8 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Alfie Price",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "First off drawings check complete",
-      "schedulingPosition": "U",
+      "schedulingStatusName": "Rev A Drawing sent",
+      "schedulingPosition": "T",
       "percentComplete": 19.6,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
@@ -16553,10 +16553,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "First off drawings check complete",
-          "since": "2026-12-04",
-          "days": 2,
-          "calDays": 4
+          "name": "Rev A Drawing sent",
+          "since": "2026-12-08",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -16611,9 +16611,17 @@
             "status": "First off drawings check complete",
             "position": "U",
             "from": "2026-12-04",
-            "to": null,
+            "to": "2026-12-08",
             "days": 2,
             "calDays": 4
+          },
+          {
+            "status": "Rev A Drawing sent",
+            "position": "T",
+            "from": "2026-12-08",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
