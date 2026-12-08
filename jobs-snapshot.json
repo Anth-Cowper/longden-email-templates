@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:10:43.710Z",
+  "generatedAt": "2026-12-08T12:20:43.228Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -152,17 +152,6 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": 169197,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-02-16",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
             "id": 219379,
             "action": "Quote follow-up",
             "target": null,
@@ -178,7 +167,7 @@
             "action": "CRM Telephone Call - RH Irving Construction Ltd",
             "assignedTo": "Saqib Sindhu",
             "createdAt": null,
-            "completeBy": "2027-02-16",
+            "completeBy": "2027-04-14",
             "kind": "crm",
             "level": "green"
           }
