@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:06:52.237Z",
+  "generatedAt": "2026-12-08T10:11:56.493Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12471,7 +12471,7 @@
       "jobNumber": "117907",
       "projectName": "The Grange Hospital",
       "companyName": "John Weaver Contractors Ltd",
-      "value": null,
+      "value": 6656.89,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12489,7 +12489,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "6 Doors, 4 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "priceOrder": null,
@@ -12518,8 +12518,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-579006",
+            "action": "CRM Telephone Call - John Weaver Contractors Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-15",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 4,
@@ -16671,7 +16681,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "9 Miscellaneous",
       "materialSummaryText": null,
       "estimatorName": "madi",
       "priceOrder": null,
@@ -16733,7 +16743,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "1 Miscellaneous",
       "materialSummaryText": null,
       "estimatorName": "George",
       "priceOrder": null,
