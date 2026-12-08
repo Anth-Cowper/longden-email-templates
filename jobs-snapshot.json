@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:35:43.679Z",
+  "generatedAt": "2026-12-08T14:40:43.267Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12040,7 +12040,7 @@
       "projectId": 1974,
       "jobNumber": "117772",
       "projectName": "Barry Dock Office",
-      "companyName": "Alwyn Jones Architects · Knox & Wells",
+      "companyName": "Knox & Wells",
       "value": null,
       "phaseStatus": null,
       "drawingRevision": null,
@@ -12089,12 +12089,12 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": 216784,
-            "action": "Quote follow-up",
+            "id": 260775,
+            "action": "New PO - check the deposit invoice",
             "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-30T16:33:43Z",
-            "completeBy": "2026-12-07",
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-08T14:38:13Z",
+            "completeBy": "2026-12-08",
             "kind": "task",
             "level": "red",
             "lineTag": null
@@ -23213,6 +23213,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117772",
+      "projectName": "Barry Dock Office",
+      "companyName": "Knox & Wells"
+    },
+    {
       "jobNumber": "117859",
       "projectName": "14 Warwick Road",
       "companyName": null
@@ -23221,11 +23226,6 @@
       "jobNumber": "117796",
       "projectName": "34 Berkeley Square",
       "companyName": "Urban Interior Solutions"
-    },
-    {
-      "jobNumber": "117772",
-      "projectName": "Barry Dock Office",
-      "companyName": null
     },
     {
       "jobNumber": "117838",
@@ -25210,7 +25210,7 @@
     {
       "jobNumber": "116435",
       "projectName": "277 Earlsfield Road ",
-      "companyName": "Longden Doors UK Ltd"
+      "companyName": "FrankieGaff Ltd"
     },
     {
       "jobNumber": "116436",
