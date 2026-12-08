@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:20:43.148Z",
+  "generatedAt": "2026-12-08T15:35:43.220Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -10355,11 +10355,11 @@
             "lineTag": null
           },
           {
-            "id": "crm-424339",
+            "id": "crm-606340",
             "action": "CRM event - Horohoe Construction Ltd",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T14:22:30.642Z",
-            "completeBy": "2026-12-22",
+            "createdAt": "2026-12-08T15:33:15.570Z",
+            "completeBy": "2027-01-14",
             "kind": "crm",
             "level": "green"
           }
