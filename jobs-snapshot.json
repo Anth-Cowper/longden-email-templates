@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:39:20.259Z",
+  "generatedAt": "2026-12-09T12:49:21.167Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12257,321 +12257,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1957,
-      "jobNumber": "117755",
-      "projectName": "1 Cheyne Gardens",
-      "dateReceived": "2026-06-11T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "LDB Construction UK Ltd",
-      "value": 53137.55,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-09T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-09T11:39:56.895Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-09T10:43:36Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "31 Miscellaneous",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "LDB Construction UK Ltd"
-      ],
-      "quoteRevision": 2,
-      "stage": "Orders",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-09T11:39:56.895Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169085,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-16",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 263370,
-            "action": "New PO - check the deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-09T11:41:57Z",
-            "completeBy": "2026-12-09",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": "Invoiced",
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1974,
-      "jobNumber": "117772",
-      "projectName": "Barry Dock Office",
-      "dateReceived": "2026-06-23T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Knox & Wells",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-08T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-08T14:35:28.206Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-30T16:33:42.953Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-06-23T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-10-05T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Alwyn Jones Architects",
-        "Knox & Wells"
-      ],
-      "quoteRevision": 0,
-      "stage": "Orders",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-08T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-08T14:35:28.206Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 260775,
-            "action": "New PO - check the deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-08T14:38:13Z",
-            "completeBy": "2026-12-08",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": "Overdue",
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2063,
-      "jobNumber": "117861",
-      "projectName": "Newton House",
-      "dateReceived": "2026-10-08T00:00:00.000Z",
-      "createdAt": "2026-10-08 13:56:57",
-      "companyName": "John Weaver Contractors Ltd",
-      "value": 5739.42,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-07T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-07T15:03:50.235Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-07T14:07:46Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "2 Leaves",
-      "materialSummaryText": "European Oak, Sapele",
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-07T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-08T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "John Weaver Contractors Ltd"
-      ],
-      "quoteRevision": 1,
-      "stage": "Orders",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-07T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-07T15:03:50.235Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 240088,
-            "action": "New PO - check the deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-07T15:05:41Z",
-            "completeBy": "2026-12-07",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 2,
-        "calendar": 2
-      },
-      "invoiceMarker": "Overdue",
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1902,
-      "jobNumber": "117700",
-      "projectName": "Highlands College",
-      "dateReceived": "2026-04-20T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Government of Jersey",
-      "value": 17032.54,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-07T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-07T10:25:26.004Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-04-24T10:50:12.647Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "7 Leaves, 2 Overpanels, 6 Frames, 49 Miscellaneous",
-      "materialSummaryText": "Poplar (Tulipwood), Sapele",
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-04-20T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-04-28T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Government of Jersey"
-      ],
-      "quoteRevision": 0,
-      "stage": "Orders",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-07T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-07T10:25:26.004Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169091,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-14",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 240084,
-            "action": "New PO - check the deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-07T10:52:06Z",
-            "completeBy": "2026-12-07",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 2,
-        "calendar": 2
-      },
-      "invoiceMarker": "Overdue",
-      "paymentMarker": null
-    },
-    {
       "projectId": 98109,
       "jobNumber": "117890",
       "projectName": "Kings Hall Leisure Centre",
@@ -13044,6 +12729,69 @@
       "paymentMarker": null
     },
     {
+      "projectId": 216994,
+      "jobNumber": "117917",
+      "projectName": "Tillypronie House",
+      "dateReceived": "2026-12-09T00:00:00.000Z",
+      "createdAt": "2026-12-09 12:38:36",
+      "companyName": "Chap Group Limited",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 8,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-16T00:00:00.000Z",
+      "quotedCompanies": [
+        "Chap Group Limited"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-15T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-09T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 133952,
       "jobNumber": "117897",
       "projectName": "Allt-Na-Giubhsaich",
@@ -13064,7 +12812,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 8,
+      "quoteQueue": 9,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13127,7 +12875,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 9,
+      "quoteQueue": 10,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13211,7 +12959,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 10,
+      "quoteQueue": 11,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13284,7 +13032,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 11,
+      "quoteQueue": 12,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13347,7 +13095,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 12,
+      "quoteQueue": 13,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13390,18 +13138,18 @@
       "paymentMarker": null
     },
     {
-      "projectId": 216994,
-      "jobNumber": "117917",
-      "projectName": "Tillypronie House",
-      "dateReceived": "2026-12-09T00:00:00.000Z",
-      "createdAt": "2026-12-09 12:38:36",
-      "companyName": "Chap Group Limited",
-      "value": null,
+      "projectId": 1957,
+      "jobNumber": "117755",
+      "projectName": "1 Cheyne Gardens",
+      "dateReceived": "2026-06-11T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "LDB Construction UK Ltd",
+      "value": 53137.55,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
+      "orderDate": "2026-12-09T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-09T11:39:56.895Z",
       "releasedAt": null,
       "deliveryDate": null,
       "deliveryDateConfirmed": false,
@@ -13411,10 +13159,10 @@
       "disputedOn": null,
       "salesStage": null,
       "quoteQueue": null,
-      "quoteDateSent": null,
+      "quoteDateSent": "2026-12-09T10:43:36Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "31 Miscellaneous",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
@@ -13424,32 +13172,284 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-16T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
       "quotedCompanies": [
-        "Chap Group Limited"
+        "LDB Construction UK Ltd"
       ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
+      "quoteRevision": 2,
+      "stage": "Orders",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-15T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-09T00:00:00.000Z",
+      "sortDate": "2026-12-09T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-09T11:39:56.895Z",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 169085,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-16",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": 263370,
+            "action": "New PO - check the deposit invoice",
+            "target": null,
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-09T11:41:57Z",
+            "completeBy": "2026-12-09",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
       },
       "stageDays": {
         "working": 0,
         "calendar": 0
       },
-      "invoiceMarker": null,
+      "invoiceMarker": "Invoiced",
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1974,
+      "jobNumber": "117772",
+      "projectName": "Barry Dock Office",
+      "dateReceived": "2026-06-23T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Knox & Wells",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-08T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-08T14:35:28.206Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-11-30T16:33:42.953Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-06-23T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-10-05T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Alwyn Jones Architects",
+        "Knox & Wells"
+      ],
+      "quoteRevision": 0,
+      "stage": "Orders",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-08T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-08T14:35:28.206Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 260775,
+            "action": "New PO - check the deposit invoice",
+            "target": null,
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-08T14:38:13Z",
+            "completeBy": "2026-12-08",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
+      },
+      "invoiceMarker": "Overdue",
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2063,
+      "jobNumber": "117861",
+      "projectName": "Newton House",
+      "dateReceived": "2026-10-08T00:00:00.000Z",
+      "createdAt": "2026-10-08 13:56:57",
+      "companyName": "John Weaver Contractors Ltd",
+      "value": 5739.42,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-07T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-07T15:03:50.235Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-07T14:07:46Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "2 Leaves",
+      "materialSummaryText": "European Oak, Sapele",
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-07T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-08T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "John Weaver Contractors Ltd"
+      ],
+      "quoteRevision": 1,
+      "stage": "Orders",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-07T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-07T15:03:50.235Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 240088,
+            "action": "New PO - check the deposit invoice",
+            "target": null,
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-07T15:05:41Z",
+            "completeBy": "2026-12-07",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 2,
+        "calendar": 2
+      },
+      "invoiceMarker": "Overdue",
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1902,
+      "jobNumber": "117700",
+      "projectName": "Highlands College",
+      "dateReceived": "2026-04-20T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Government of Jersey",
+      "value": 17032.54,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-07T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-07T10:25:26.004Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-04-24T10:50:12.647Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "7 Leaves, 2 Overpanels, 6 Frames, 49 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-04-20T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-04-28T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Government of Jersey"
+      ],
+      "quoteRevision": 0,
+      "stage": "Orders",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-07T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-07T10:25:26.004Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169091,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-14",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": 240084,
+            "action": "New PO - check the deposit invoice",
+            "target": null,
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-07T10:52:06Z",
+            "completeBy": "2026-12-07",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 2,
+        "calendar": 2
+      },
+      "invoiceMarker": "Overdue",
       "paymentMarker": null
     },
     {
@@ -13681,312 +13681,6 @@
       "stageDays": {
         "working": 59,
         "calendar": 83
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1932,
-      "jobNumber": "117730",
-      "projectName": "12A St Vincent Street",
-      "dateReceived": "2026-05-17T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Invicta Construction Ltd",
-      "value": 12200.31,
-      "phaseStatus": "On Amend",
-      "drawingRevision": "D",
-      "remake": false,
-      "orderDate": "2026-08-28T00:00:00.000Z",
-      "orderTriggeredAt": "2026-08-28T10:28:27.349Z",
-      "releasedAt": "2026-12-04T10:47:47.000Z",
-      "deliveryDate": "2027-02-12T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-09-09T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
-      "jobSummaryText": "4 Leaves, 4 Frames, 3 Miscellaneous",
-      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "George",
-      "schedulerName": "madi",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Production ticket check complete",
-      "schedulingPosition": "U",
-      "percentComplete": 100,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 1008,
-      "phaseNumber": "1",
-      "sortDate": "2026-09-09T00:00:00.000Z",
-      "stageEnteredAt": "2026-09-11",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 232328,
-            "action": "Send delivery arrangements",
-            "target": null,
-            "assignedTo": "Daniella Jackson",
-            "createdAt": "2026-12-04T10:48:18Z",
-            "completeBy": "2026-12-11",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 209042,
-            "action": "final ticket checks sent to anth ",
-            "target": null,
-            "assignedTo": "Anth",
-            "createdAt": "2026-11-27T12:25:13Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          }
-        ],
-        "level": "amber"
-      },
-      "phaseTimes": {
-        "projectId": 1932,
-        "job": "117730",
-        "project": "12A St Vincent Street",
-        "phase": "1",
-        "value": 12200.31,
-        "start": "2026-09-11",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": "2026-12-04",
-          "running": false,
-          "totalDays": 60,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 60,
-          "totalCalDays": 84,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 84,
-          "waitingOnUsDays": 8,
-          "waitingOnClientDays": 52,
-          "holdsKnown": true
-        },
-        "currentStatus": null,
-        "stays": [
-          {
-            "status": "Initial RFI Sent",
-            "position": "T",
-            "from": "2026-09-11",
-            "to": "2026-09-21",
-            "days": 6,
-            "calDays": 10
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-09-21",
-            "to": "2026-09-21",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "First Off Drawing Check",
-            "position": "U",
-            "from": "2026-09-21",
-            "to": "2026-09-22",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Rev A Drawing sent",
-            "position": "T",
-            "from": "2026-09-22",
-            "to": "2026-10-05",
-            "days": 9,
-            "calDays": 13
-          },
-          {
-            "status": "Revised drawings sent [1]",
-            "position": "T",
-            "from": "2026-10-05",
-            "to": "2026-10-07",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Waiting for Structural Openings",
-            "position": "T",
-            "from": "2026-10-07",
-            "to": "2026-11-10",
-            "days": 24,
-            "calDays": 34
-          },
-          {
-            "status": "Ironmongery Queries Client",
-            "position": "T",
-            "from": "2026-11-10",
-            "to": "2026-11-12",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-12",
-            "to": "2026-11-16",
-            "days": 2,
-            "calDays": 4
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-11-16",
-            "to": "2026-11-16",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-16",
-            "to": "2026-11-23",
-            "days": 5,
-            "calDays": 7
-          },
-          {
-            "status": "Revised drawings sent [2]",
-            "position": "T",
-            "from": "2026-11-23",
-            "to": "2026-11-24",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-11-24",
-            "to": "2026-11-25",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Pre-release handover meeting",
-            "position": "U",
-            "from": "2026-11-25",
-            "to": "2026-11-25",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-11-25",
-            "to": "2026-11-25",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Pre-release handover meeting",
-            "position": "U",
-            "from": "2026-11-25",
-            "to": "2026-11-26",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Final Alterations",
-            "position": "U",
-            "from": "2026-11-26",
-            "to": "2026-11-26",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Revised drawings sent [6]",
-            "position": "T",
-            "from": "2026-11-26",
-            "to": "2026-11-26",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Final Approval",
-            "position": "T",
-            "from": "2026-11-26",
-            "to": "2026-11-27",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-11-27",
-            "to": "2026-11-27",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Production Ticket Check",
-            "position": "U",
-            "from": "2026-11-27",
-            "to": "2026-12-02",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Production ticket check complete",
-            "position": "U",
-            "from": "2026-12-02",
-            "to": "2026-12-03",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Production Ticket Check",
-            "position": "U",
-            "from": "2026-12-03",
-            "to": "2026-12-04",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Production ticket check complete",
-            "position": "U",
-            "from": "2026-12-04",
-            "to": "2026-12-04",
-            "days": 0,
-            "calDays": 0
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 63,
-          "calDays": 89
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-09-09",
-        "until": null,
-        "days": 65,
-        "calDays": 91
-      },
-      "stageDays": {
-        "working": 63,
-        "calendar": 89
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -19776,6 +19470,116 @@
       }
     },
     {
+      "projectId": 1932,
+      "jobNumber": "117730",
+      "projectName": "12A St Vincent Street",
+      "dateReceived": "2026-05-17T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Invicta Construction Ltd",
+      "value": 12200.31,
+      "phaseStatus": "Planning Pool",
+      "drawingRevision": "D",
+      "remake": false,
+      "orderDate": "2026-08-28T00:00:00.000Z",
+      "orderTriggeredAt": "2026-08-28T10:28:27.349Z",
+      "releasedAt": "2026-12-04T10:47:47.000Z",
+      "deliveryDate": "2027-02-12T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-09-09T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
+      "jobSummaryText": "4 Leaves, 4 Frames, 3 Miscellaneous",
+      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "George",
+      "schedulerName": "madi",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Madi Glen",
+      "schedulingStatusName": "Production ticket check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Production",
+      "phaseId": 1008,
+      "phaseNumber": "1",
+      "sortDate": "2026-12-04T10:47:47.000Z",
+      "stageEnteredAt": "2026-12-04T10:47:47.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 232328,
+            "action": "Send delivery arrangements",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-04T10:48:18Z",
+            "completeBy": "2026-12-11",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": 209042,
+            "action": "final ticket checks sent to anth ",
+            "target": null,
+            "assignedTo": "Anth",
+            "createdAt": "2026-11-27T12:25:13Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
+      },
+      "stageDays": {
+        "working": 3,
+        "calendar": 5
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null,
+      "cnc": {
+        "status": "todo",
+        "statusLabel": "To do",
+        "waitingOn": null,
+        "waitingOnLabel": null,
+        "note": "",
+        "keeps": null,
+        "keepsLabel": null,
+        "frames": null,
+        "doors": null,
+        "curves": null,
+        "templates": null,
+        "ironmongery": "",
+        "actionId": null,
+        "waitingBy": null,
+        "waitingSince": null,
+        "doneAt": null,
+        "doneBy": null,
+        "updatedAt": null,
+        "updatedBy": null,
+        "samples": null,
+        "samplesLabel": null,
+        "samplesNote": "",
+        "samplesAt": null,
+        "samplesBy": null,
+        "early": false,
+        "cutters": null
+      }
+    },
+    {
       "projectId": 2029,
       "jobNumber": "117827",
       "projectName": "5 Denmark Street",
@@ -21576,8 +21380,23 @@
       "companyName": null
     },
     {
+      "jobNumber": "117891",
+      "projectName": "5 Pembroke Villas",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117916",
+      "projectName": "Kier Hardie Health Park",
+      "companyName": null
+    },
+    {
       "jobNumber": "117906",
       "projectName": "Mells Square",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
@@ -21611,8 +21430,8 @@
       "companyName": "John Weaver Contractors Ltd"
     },
     {
-      "jobNumber": "117891",
-      "projectName": "5 Pembroke Villas",
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -21636,28 +21455,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117916",
-      "projectName": "Kier Hardie Health Park",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
-      "companyName": null
-    },
-    {
       "jobNumber": "117886",
       "projectName": "31 and 32 Charles II Place",
       "companyName": null
     },
     {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117917",
-      "projectName": "Tillypronie House",
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
       "companyName": null
     },
     {
@@ -21668,6 +21472,11 @@
     {
       "jobNumber": "117883",
       "projectName": "Stoneleigh Abbey",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117917",
+      "projectName": "Tillypronie House",
       "companyName": null
     },
     {
@@ -21716,11 +21525,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
-      "companyName": null
-    },
-    {
       "jobNumber": "117599",
       "projectName": "60-68 Ledbury Road",
       "companyName": null
@@ -21756,11 +21560,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
-      "companyName": null
-    },
-    {
       "jobNumber": "116948",
       "projectName": "The George Hotel",
       "companyName": null
@@ -21768,6 +21567,11 @@
     {
       "jobNumber": "117540",
       "projectName": "4 The Stables",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -21861,11 +21665,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117915",
-      "projectName": "Brunei Hall",
-      "companyName": null
-    },
-    {
       "jobNumber": "117876",
       "projectName": "Flat 33",
       "companyName": null
@@ -21924,6 +21723,11 @@
       "jobNumber": "116089",
       "projectName": "23 Tregunter Road",
       "companyName": "Bascombe & Drew Ltd"
+    },
+    {
+      "jobNumber": "117915",
+      "projectName": "Brunei Hall",
+      "companyName": null
     },
     {
       "jobNumber": "117858",
@@ -22001,18 +21805,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117895",
-      "projectName": "1 Wyndham Yard",
-      "companyName": null
-    },
-    {
       "jobNumber": "117890",
       "projectName": "Kings Hall Leisure Centre",
       "companyName": null
     },
     {
-      "jobNumber": "117899",
-      "projectName": "Middleton Old Grammar School",
+      "jobNumber": "117895",
+      "projectName": "1 Wyndham Yard",
       "companyName": null
     },
     {
@@ -22084,6 +21883,11 @@
       "jobNumber": "116270",
       "projectName": "Avonbank Building - Phase 2",
       "companyName": "Bespoke Construction Services Limited"
+    },
+    {
+      "jobNumber": "117899",
+      "projectName": "Middleton Old Grammar School",
+      "companyName": null
     },
     {
       "jobNumber": "116290",
@@ -23166,6 +22970,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
+    },
+    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -23204,11 +23013,6 @@
       "jobNumber": "117785",
       "projectName": "51 Greencroft Gardens",
       "companyName": "GMM Builders Ltd"
-    },
-    {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
     },
     {
       "jobNumber": "117783",
@@ -23301,6 +23105,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
+      "companyName": null
+    },
+    {
       "jobNumber": "117417",
       "projectName": "Curved Doorset",
       "companyName": null
@@ -23343,11 +23152,6 @@
     {
       "jobNumber": "112460",
       "projectName": "49-53 Whitehall",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
