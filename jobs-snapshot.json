@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:04:20.446Z",
+  "generatedAt": "2026-12-09T12:09:20.416Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1151,90 +1151,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1879,
-      "jobNumber": "117677",
-      "projectName": "26 Manchester Street",
-      "dateReceived": "2026-03-30T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Whistlers Limited",
-      "value": 6829.12,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-04-02T13:44:37.943Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "2 Doors, 2 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-03-30T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-04-09T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Whistlers Limited"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-03-30T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-04-02T13:44:37.943Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169141,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-09",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8682",
-            "action": "CRM event - Whistlers Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-08-14T08:41:06.632Z",
-            "completeBy": "2026-12-09",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 174,
-        "calendar": 251
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1859,
       "jobNumber": "117657",
       "projectName": "Shanwell House",
@@ -1421,91 +1337,6 @@
       "stageDays": {
         "working": 161,
         "calendar": 230
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1834,
-      "jobNumber": "117632",
-      "projectName": "4A Abercorn Place",
-      "dateReceived": "2026-02-19T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "LDB Construction UK Ltd · Whistlers Limited",
-      "value": 33372.48,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-03-02T14:53:49.597Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "26 Doors, 21 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-02-19T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-03-02T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "LDB Construction UK Ltd",
-        "Whistlers Limited"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-02-19T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-03-02T14:53:49.597Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169140,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-09",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8679",
-            "action": "CRM event - Whistlers Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-08-14T08:38:11.676Z",
-            "completeBy": "2026-12-09",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 197,
-        "calendar": 282
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9060,6 +8891,90 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1879,
+      "jobNumber": "117677",
+      "projectName": "26 Manchester Street",
+      "dateReceived": "2026-03-30T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Whistlers Limited",
+      "value": 6829.12,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-04-02T13:44:37.943Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "2 Doors, 2 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-03-30T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-04-09T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Whistlers Limited"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-03-30T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-04-02T13:44:37.943Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169141,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-03-17",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8682",
+            "action": "CRM event - Whistlers Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-08-14T08:41:06.632Z",
+            "completeBy": "2027-03-17",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 174,
+        "calendar": 251
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1877,
       "jobNumber": "117675",
       "projectName": "A&M Fife",
@@ -9901,6 +9816,91 @@
       "stageDays": {
         "working": 164,
         "calendar": 233
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1834,
+      "jobNumber": "117632",
+      "projectName": "4A Abercorn Place",
+      "dateReceived": "2026-02-19T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "LDB Construction UK Ltd · Whistlers Limited",
+      "value": 33372.48,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-03-02T14:53:49.597Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "26 Doors, 21 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-02-19T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-03-02T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "LDB Construction UK Ltd",
+        "Whistlers Limited"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-02-19T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-03-02T14:53:49.597Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169140,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-02-10",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8679",
+            "action": "CRM event - Whistlers Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-08-14T08:38:11.676Z",
+            "completeBy": "2027-02-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 197,
+        "calendar": 282
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12597,7 +12597,7 @@
       "dateReceived": "2026-12-08T00:00:00.000Z",
       "createdAt": "2026-12-08 18:44:19",
       "companyName": "Howard Bros Joinery Ltd",
-      "value": null,
+      "value": 83192.6,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12615,7 +12615,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "49 Doors, 48 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
@@ -21513,11 +21513,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117632",
-      "projectName": "4A Abercorn Place",
-      "companyName": null
-    },
-    {
       "jobNumber": "117900",
       "projectName": "Bell House",
       "companyName": null
@@ -21560,6 +21555,11 @@
     {
       "jobNumber": "117884",
       "projectName": "Oriel College",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117632",
+      "projectName": "4A Abercorn Place",
       "companyName": null
     },
     {
@@ -23763,11 +23763,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117677",
-      "projectName": "26 Manchester Street",
-      "companyName": null
-    },
-    {
       "jobNumber": "117678",
       "projectName": "92 New Bond Street",
       "companyName": null
@@ -23805,6 +23800,11 @@
     {
       "jobNumber": "117859",
       "projectName": "14 Warwick Road",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117677",
+      "projectName": "26 Manchester Street",
       "companyName": null
     },
     {
