@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:19:20.268Z",
+  "generatedAt": "2026-12-09T15:04:20.307Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -149,17 +149,6 @@
         "statusFlag": null,
         "statusSince": null,
         "openNotes": [
-          {
-            "id": 169084,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Alfie Price",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-09",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
           {
             "id": "crm-44949",
             "action": "CRM Telephone Call - Paterson's Partitions LTD",
@@ -13873,175 +13862,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1276,
-      "jobNumber": "117072",
-      "projectName": "38 Chelsea Square",
-      "dateReceived": "2024-06-25T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Verve Concepts",
-      "value": 14539.28,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "I",
-      "remake": false,
-      "orderDate": "2025-11-24T00:00:00.000Z",
-      "orderTriggeredAt": "2025-11-24T17:21:01.299Z",
-      "releasedAt": null,
-      "deliveryDate": "2027-02-08T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2025-12-04T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
-      "jobSummaryText": "8 Frames",
-      "materialSummaryText": "European Oak, Poplar (Tulipwood), Flush",
-      "estimatorName": "George",
-      "schedulerName": "Anth",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Anthony Cowper",
-      "schedulingStatusName": "Signed off into Production",
-      "schedulingPosition": "U",
-      "percentComplete": 91.3,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 774,
-      "phaseNumber": "1",
-      "sortDate": "2025-12-04T00:00:00.000Z",
-      "stageEnteredAt": "2025-12-16",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 240089,
-            "action": "Pre-release meeting required",
-            "target": null,
-            "assignedTo": "Daniella Jackson",
-            "createdAt": "2026-12-07T15:15:36Z",
-            "completeBy": "2026-12-09",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": {
-        "projectId": 1276,
-        "job": "117072",
-        "project": "38 Chelsea Square",
-        "phase": "1",
-        "value": 14539.28,
-        "start": "2025-12-16",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 248,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 248,
-          "totalCalDays": 358,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 358,
-          "waitingOnUsDays": 101,
-          "waitingOnClientDays": 115,
-          "holdsKnown": false
-        },
-        "currentStatus": {
-          "name": "Signed off into Production",
-          "since": "2026-12-07",
-          "days": 2,
-          "calDays": 2
-        },
-        "stays": [
-          {
-            "status": "Awaiting Drawing Comments",
-            "position": "T",
-            "from": "2026-02-03",
-            "to": "2026-05-20",
-            "days": 73,
-            "calDays": 106
-          },
-          {
-            "status": "Redrawing with Finishes [4]",
-            "position": "U",
-            "from": "2026-05-20",
-            "to": "2026-06-08",
-            "days": 12,
-            "calDays": 19
-          },
-          {
-            "status": "Stain Samples Longden",
-            "position": "U",
-            "from": "2026-06-08",
-            "to": "2026-10-08",
-            "days": 87,
-            "calDays": 122
-          },
-          {
-            "status": "Stain Samples Client",
-            "position": "T",
-            "from": "2026-10-08",
-            "to": "2026-11-23",
-            "days": 32,
-            "calDays": 46
-          },
-          {
-            "status": "Revised drawings sent [4]",
-            "position": "T",
-            "from": "2026-11-23",
-            "to": "2026-12-07",
-            "days": 10,
-            "calDays": 14
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-12-07",
-            "to": null,
-            "days": 2,
-            "calDays": 2
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 248,
-          "calDays": 358
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2025-12-04",
-        "until": null,
-        "days": 256,
-        "calDays": 370
-      },
-      "stageDays": {
-        "working": 248,
-        "calendar": 358
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null,
-      "finishSample": {
-        "state": "none",
-        "text": "Stain sample not recorded",
-        "released": false
-      }
-    },
-    {
       "projectId": 486,
       "jobNumber": "116273",
       "projectName": "26 Gilston Road",
@@ -15208,6 +15028,171 @@
       },
       "invoiceMarker": null,
       "paymentMarker": null
+    },
+    {
+      "projectId": 1276,
+      "jobNumber": "117072",
+      "projectName": "38 Chelsea Square",
+      "dateReceived": "2024-06-25T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Verve Concepts",
+      "value": 14539.28,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": "I",
+      "remake": false,
+      "orderDate": "2025-11-24T00:00:00.000Z",
+      "orderTriggeredAt": "2025-11-24T17:21:01.299Z",
+      "releasedAt": null,
+      "deliveryDate": "2027-02-08T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2025-12-04T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
+      "jobSummaryText": "8 Frames",
+      "materialSummaryText": "European Oak, Poplar (Tulipwood), Flush",
+      "estimatorName": "George",
+      "schedulerName": "Anth",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Anthony Cowper",
+      "schedulingStatusName": "Pre-release handover meeting",
+      "schedulingPosition": "U",
+      "percentComplete": 93.5,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 774,
+      "phaseNumber": "1",
+      "sortDate": "2025-12-04T00:00:00.000Z",
+      "stageEnteredAt": "2025-12-16",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "phaseTimes": {
+        "projectId": 1276,
+        "job": "117072",
+        "project": "38 Chelsea Square",
+        "phase": "1",
+        "value": 14539.28,
+        "start": "2025-12-16",
+        "startedBy": "added",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 248,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 248,
+          "totalCalDays": 358,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 358,
+          "waitingOnUsDays": 101,
+          "waitingOnClientDays": 115,
+          "holdsKnown": false
+        },
+        "currentStatus": {
+          "name": "Pre-release handover meeting",
+          "since": "2026-12-09",
+          "days": 0,
+          "calDays": 0
+        },
+        "stays": [
+          {
+            "status": "Awaiting Drawing Comments",
+            "position": "T",
+            "from": "2026-02-03",
+            "to": "2026-05-20",
+            "days": 73,
+            "calDays": 106
+          },
+          {
+            "status": "Redrawing with Finishes [4]",
+            "position": "U",
+            "from": "2026-05-20",
+            "to": "2026-06-08",
+            "days": 12,
+            "calDays": 19
+          },
+          {
+            "status": "Stain Samples Longden",
+            "position": "U",
+            "from": "2026-06-08",
+            "to": "2026-10-08",
+            "days": 87,
+            "calDays": 122
+          },
+          {
+            "status": "Stain Samples Client",
+            "position": "T",
+            "from": "2026-10-08",
+            "to": "2026-11-23",
+            "days": 32,
+            "calDays": 46
+          },
+          {
+            "status": "Revised drawings sent [4]",
+            "position": "T",
+            "from": "2026-11-23",
+            "to": "2026-12-07",
+            "days": 10,
+            "calDays": 14
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-12-07",
+            "to": "2026-12-09",
+            "days": 2,
+            "calDays": 2
+          },
+          {
+            "status": "Pre-release handover meeting",
+            "position": "U",
+            "from": "2026-12-09",
+            "to": null,
+            "days": 0,
+            "calDays": 0
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 248,
+          "calDays": 358
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2025-12-04",
+        "until": null,
+        "days": 256,
+        "calDays": 370
+      },
+      "stageDays": {
+        "working": 248,
+        "calendar": 358
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null,
+      "finishSample": {
+        "state": "none",
+        "text": "Stain sample not recorded",
+        "released": false
+      }
     },
     {
       "projectId": 1780,
