@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:34:20.450Z",
+  "generatedAt": "2026-12-09T15:49:20.817Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1791,6 +1791,90 @@
       "stageDays": {
         "working": 6,
         "calendar": 8
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 216994,
+      "jobNumber": "117917",
+      "projectName": "Tillypronie House",
+      "dateReceived": "2026-12-09T00:00:00.000Z",
+      "createdAt": "2026-12-09 12:38:36",
+      "companyName": "Chap Group Limited",
+      "value": 117777.72,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 8,
+      "quoteDateSent": "2026-12-09T15:47:26Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "41 Doors, 40 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Chap Group Limited"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-09T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-09T15:47:26Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 263373,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-09T15:48:22Z",
+            "completeBy": "2026-12-16",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-615490",
+            "action": "CRM Telephone Call - Chap Group Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-16",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12721,79 +12805,6 @@
         "statusSince": null,
         "openNotes": [],
         "level": null
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 216994,
-      "jobNumber": "117917",
-      "projectName": "Tillypronie House",
-      "dateReceived": "2026-12-09T00:00:00.000Z",
-      "createdAt": "2026-12-09 12:38:36",
-      "companyName": "Chap Group Limited",
-      "value": 118504.93,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 8,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "41 Doors, 40 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-16T00:00:00.000Z",
-      "quotedCompanies": [
-        "Chap Group Limited"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-15T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-09T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": "crm-615490",
-            "action": "CRM Telephone Call - Chap Group Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-16",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
       },
       "stageDays": {
         "working": 0,
