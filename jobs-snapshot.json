@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:04:20.307Z",
+  "generatedAt": "2026-12-09T15:29:20.671Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12736,7 +12736,7 @@
       "dateReceived": "2026-12-09T00:00:00.000Z",
       "createdAt": "2026-12-09 12:38:36",
       "companyName": "Chap Group Limited",
-      "value": null,
+      "value": 119656.67,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12754,7 +12754,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "41 Doors, 40 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
@@ -12782,8 +12782,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-615490",
+            "action": "CRM Telephone Call - Chap Group Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-16",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 0,
