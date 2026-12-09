@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:14:20.871Z",
+  "generatedAt": "2026-12-09T11:19:20.328Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -175,94 +175,6 @@
       "stageDays": {
         "working": 19,
         "calendar": 27
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 98105,
-      "jobNumber": "117889",
-      "projectName": "Walton Park",
-      "dateReceived": "2026-11-06T00:00:00.000Z",
-      "createdAt": "2026-11-06 16:50:59",
-      "companyName": "3B Construction · Ashleigh (Scotland) Ltd · Brian Carson Building Contractors Limited · Broatch Construction Ltd · RH Irving Construction Ltd",
-      "value": 34786.77,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-03T07:49:36.080Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "20 Doors, 16 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-20T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-25T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "3B Construction",
-        "Ashleigh (Scotland) Ltd",
-        "Brian Carson Building Contractors Limited",
-        "Broatch Construction Ltd",
-        "RH Irving Construction Ltd"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-06T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-03T07:49:36.080Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 219379,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-01T15:21:46Z",
-            "completeBy": "2026-12-08",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-134973",
-            "action": "CRM Telephone Call - RH Irving Construction Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2027-04-14",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 4,
-        "calendar": 6
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1677,90 +1589,6 @@
       "stageDays": {
         "working": 161,
         "calendar": 230
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1846,
-      "jobNumber": "117644",
-      "projectName": "(New House) Sugarswell Lane",
-      "dateReceived": "2026-03-04T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Construction Industry Buying Ltd",
-      "value": 54282.85,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-05-18T13:14:53.713Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "44 Doors, 37 Frames, 1 Screens",
-      "materialSummaryText": null,
-      "estimatorName": "Alfie Price",
-      "schedulerName": null,
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-05-18T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Construction Industry Buying Ltd"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-03-04T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-05-18T13:14:53.713Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169142,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-09",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8749",
-            "action": "CRM event - Wooldridge & Simpson Oxford Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-08-26T08:46:35.864Z",
-            "completeBy": "2026-12-09",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 145,
-        "calendar": 205
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3563,6 +3391,94 @@
       "stageDays": {
         "working": 7,
         "calendar": 9
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 98105,
+      "jobNumber": "117889",
+      "projectName": "Walton Park",
+      "dateReceived": "2026-11-06T00:00:00.000Z",
+      "createdAt": "2026-11-06 16:50:59",
+      "companyName": "3B Construction · Ashleigh (Scotland) Ltd · Brian Carson Building Contractors Limited · Broatch Construction Ltd · RH Irving Construction Ltd",
+      "value": 34786.77,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-03T07:49:36.080Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "20 Doors, 16 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-20T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-25T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "3B Construction",
+        "Ashleigh (Scotland) Ltd",
+        "Brian Carson Building Contractors Limited",
+        "Broatch Construction Ltd",
+        "RH Irving Construction Ltd"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-06T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-03T07:49:36.080Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 219379,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-01T15:21:46Z",
+            "completeBy": "2027-04-14",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-134973",
+            "action": "CRM Telephone Call - RH Irving Construction Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2027-04-14",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 4,
+        "calendar": 6
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9911,6 +9827,90 @@
       "stageDays": {
         "working": 8,
         "calendar": 12
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1846,
+      "jobNumber": "117644",
+      "projectName": "(New House) Sugarswell Lane",
+      "dateReceived": "2026-03-04T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Construction Industry Buying Ltd",
+      "value": 54282.85,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-05-18T13:14:53.713Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "44 Doors, 37 Frames, 1 Screens",
+      "materialSummaryText": null,
+      "estimatorName": "Alfie Price",
+      "schedulerName": null,
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-05-18T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Construction Industry Buying Ltd"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-03-04T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-05-18T13:14:53.713Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169142,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-02-17",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8749",
+            "action": "CRM event - Wooldridge & Simpson Oxford Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-08-26T08:46:35.864Z",
+            "completeBy": "2027-02-17",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 145,
+        "calendar": 205
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -23854,11 +23854,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117644",
-      "projectName": "(New House) Sugarswell Lane",
-      "companyName": null
-    },
-    {
       "jobNumber": "117880",
       "projectName": "Paterson's Partitions LT",
       "companyName": null
@@ -23931,6 +23926,11 @@
     {
       "jobNumber": "117786",
       "projectName": "Ewhurst, Marylands",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117644",
+      "projectName": "(New House) Sugarswell Lane",
       "companyName": null
     },
     {
