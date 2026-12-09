@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:14:20.263Z",
+  "generatedAt": "2026-12-09T14:19:20.268Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -3018,8 +3018,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 263372,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-09T14:14:20Z",
+            "completeBy": "2026-12-16",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 0,
