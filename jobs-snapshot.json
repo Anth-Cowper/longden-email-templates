@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:59:20.706Z",
+  "generatedAt": "2026-12-09T11:04:20.426Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1930,90 +1930,6 @@
       "stageDays": {
         "working": 197,
         "calendar": 282
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1815,
-      "jobNumber": "117613",
-      "projectName": "Asia House",
-      "dateReceived": "2026-02-03T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Diamond and Company (Scotland) Limited",
-      "value": 177829.8,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-02-09T10:19:49.910Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "104 Doors, 100 Frames, 1064 Miscellaneous",
-      "materialSummaryText": null,
-      "estimatorName": "Toe-knee",
-      "schedulerName": null,
-      "estimatorFullName": "Tony Oliver",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-02-03T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-02-10T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Diamond and Company (Scotland) Limited"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-02-03T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-02-09T10:19:49.910Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169134,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-08",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8004",
-            "action": "CRM Telephone Call - Diamond and Company (Scotland) Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-02-17T12:15:40.515Z",
-            "completeBy": "2026-12-08",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 212,
-        "calendar": 303
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10584,6 +10500,90 @@
       "stageDays": {
         "working": 191,
         "calendar": 274
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1815,
+      "jobNumber": "117613",
+      "projectName": "Asia House",
+      "dateReceived": "2026-02-03T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Diamond and Company (Scotland) Limited",
+      "value": 177829.8,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-02-09T10:19:49.910Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "104 Doors, 100 Frames, 1064 Miscellaneous",
+      "materialSummaryText": null,
+      "estimatorName": "Toe-knee",
+      "schedulerName": null,
+      "estimatorFullName": "Tony Oliver",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-02-03T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-02-10T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Diamond and Company (Scotland) Limited"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-02-03T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-02-09T10:19:49.910Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169134,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-04-28",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8004",
+            "action": "CRM Telephone Call - Diamond and Company (Scotland) Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-02-17T12:15:40.515Z",
+            "completeBy": "2027-04-28",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 212,
+        "calendar": 303
       },
       "invoiceMarker": null,
       "paymentMarker": null
