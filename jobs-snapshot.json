@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:19:20.140Z",
+  "generatedAt": "2026-12-09T09:29:19.962Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12744,7 +12744,7 @@
       "dateReceived": "2026-12-08T00:00:00.000Z",
       "createdAt": "2026-12-08 18:32:32",
       "companyName": "Tavener (CT & S) Joinery Ltd",
-      "value": null,
+      "value": 70852.97,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12762,7 +12762,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "40 Doors, 25 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
