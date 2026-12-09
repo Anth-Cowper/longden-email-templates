@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:54:20.670Z",
+  "generatedAt": "2026-12-09T10:59:20.706Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1575,90 +1575,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1870,
-      "jobNumber": "117668",
-      "projectName": "Malleny House",
-      "dateReceived": "2026-03-18T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "John Dennis & Company (Scotland) Ltd",
-      "value": 27332.03,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-04-10T09:12:33.450Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "12 Doors, 11 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-03-18T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-04-16T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "John Dennis & Company (Scotland) Ltd"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-03-18T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-04-10T09:12:33.450Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169107,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-25",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8696",
-            "action": "CRM Telephone Call - John Dennis & Company (Scotland) Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-08-10T10:47:10.188Z",
-            "completeBy": "2026-11-25",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 170,
-        "calendar": 243
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1859,
       "jobNumber": "117657",
       "projectName": "Shanwell House",
@@ -2014,90 +1930,6 @@
       "stageDays": {
         "working": 197,
         "calendar": 282
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1832,
-      "jobNumber": "117630",
-      "projectName": "37 Tanner Street",
-      "dateReceived": "2026-02-18T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "AK/A3 Architects",
-      "value": 38512.6,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-02-19T15:17:39.047Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "13 Doors, 13 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-02-18T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-02-12T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "AK/A3 Architects"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-02-18T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-02-19T15:17:39.047Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169133,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-08",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-615471",
-            "action": "CRM Telephone Call - AK/A3 Architects",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-09T10:53:45.727Z",
-            "completeBy": "2027-05-05",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 204,
-        "calendar": 293
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10416,6 +10248,90 @@
       "stageDays": {
         "working": 202,
         "calendar": 289
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1832,
+      "jobNumber": "117630",
+      "projectName": "37 Tanner Street",
+      "dateReceived": "2026-02-18T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "AK/A3 Architects",
+      "value": 38512.6,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-02-19T15:17:39.047Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "13 Doors, 13 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-02-18T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-02-12T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "AK/A3 Architects"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-02-18T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-02-19T15:17:39.047Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169133,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-05-05",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-615471",
+            "action": "CRM Telephone Call - AK/A3 Architects",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-09T10:53:45.727Z",
+            "completeBy": "2027-05-05",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 204,
+        "calendar": 293
       },
       "invoiceMarker": null,
       "paymentMarker": null
