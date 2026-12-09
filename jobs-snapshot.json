@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:49:20.035Z",
+  "generatedAt": "2026-12-09T10:54:20.670Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2084,13 +2084,13 @@
             "lineTag": null
           },
           {
-            "id": "crm-4719",
+            "id": "crm-615471",
             "action": "CRM Telephone Call - AK/A3 Architects",
             "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-04-14T09:37:27.873Z",
-            "completeBy": "2026-12-08",
+            "createdAt": "2026-12-09T10:53:45.727Z",
+            "completeBy": "2027-05-05",
             "kind": "crm",
-            "level": "red"
+            "level": "green"
           }
         ],
         "level": "red"
@@ -22958,6 +22958,11 @@
       "companyName": "Invicta Construction Ltd"
     },
     {
+      "jobNumber": "117630",
+      "projectName": "37 Tanner Street",
+      "companyName": null
+    },
+    {
       "jobNumber": "117571",
       "projectName": "Highclere Castle",
       "companyName": null
@@ -22976,11 +22981,6 @@
       "jobNumber": "117584",
       "projectName": "Holy Trinty Church",
       "companyName": "CLIVE GRAHAM ASSOCIATES LIMITED"
-    },
-    {
-      "jobNumber": "117630",
-      "projectName": "37 Tanner Street",
-      "companyName": null
     },
     {
       "jobNumber": "117631",
