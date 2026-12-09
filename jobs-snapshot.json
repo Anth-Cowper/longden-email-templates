@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:19:20.261Z",
+  "generatedAt": "2026-12-09T10:29:20.358Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18711,8 +18711,8 @@
       "invoiceMarker": "Overdue",
       "paymentMarker": null,
       "cnc": {
-        "status": "todo",
-        "statusLabel": "To do",
+        "status": "done",
+        "statusLabel": "CNC complete",
         "waitingOn": null,
         "waitingOnLabel": null,
         "note": "FRAME PGMS DONE\nArched head & bead pgms complete.",
@@ -18726,9 +18726,9 @@
         "actionId": null,
         "waitingBy": null,
         "waitingSince": null,
-        "doneAt": null,
-        "doneBy": null,
-        "updatedAt": "2026-11-24 07:21:51",
+        "doneAt": "2026-12-09 10:24:38",
+        "doneBy": "Duane Beagle",
+        "updatedAt": "2026-12-09 10:24:38",
         "updatedBy": "Duane Beagle",
         "samples": "all",
         "samplesLabel": "All here",
