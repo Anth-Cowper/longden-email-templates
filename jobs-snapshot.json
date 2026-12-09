@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:44:19.835Z",
+  "generatedAt": "2026-12-09T08:04:19.849Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13411,7 +13411,7 @@
       "salesStage": null,
       "quoteQueue": null,
       "quoteDateSent": "2026-11-26T15:15:04Z",
-      "depositPaidAt": null,
+      "depositPaidAt": "2026-12-08",
       "estimatedSignOff": null,
       "jobSummaryText": "46 Leaves, 26 Frames, 249 Miscellaneous",
       "materialSummaryText": "Poplar (Tulipwood), Sapele",
@@ -13429,11 +13429,11 @@
         "BAM Construction Ltd - Northern (Salford)"
       ],
       "quoteRevision": 3,
-      "stage": "Orders",
+      "stage": "Scheduling",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-02T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-02T10:46:27.977Z",
+      "sortDate": "2026-12-08",
+      "stageEnteredAt": "2026-12-08",
       "salesOwner": null,
       "salesOwnerCode": null,
       "flagged": {
@@ -13476,11 +13476,18 @@
         ],
         "level": "red"
       },
-      "stageDays": {
-        "working": 5,
-        "calendar": 7
+      "phaseTimes": null,
+      "jobTimes": {
+        "depositPaid": "2026-12-08",
+        "until": null,
+        "days": 1,
+        "calDays": 1
       },
-      "invoiceMarker": "Overdue",
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
+      },
+      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
