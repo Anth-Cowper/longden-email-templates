@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:59:20.259Z",
+  "generatedAt": "2026-12-09T14:04:20.244Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12609,7 +12609,7 @@
       "dateReceived": "2026-11-06T00:00:00.000Z",
       "createdAt": "2026-11-06 17:12:57",
       "companyName": "LDB Construction UK Ltd",
-      "value": null,
+      "value": 60568.59,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12627,7 +12627,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "31 Doors, 23 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
