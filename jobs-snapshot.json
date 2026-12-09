@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:09:20.789Z",
+  "generatedAt": "2026-12-09T08:34:20.482Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -7421,7 +7421,7 @@
             "target": null,
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-10",
+            "completeBy": "2026-12-14",
             "kind": "todo",
             "level": "green",
             "lineTag": null
@@ -7431,7 +7431,7 @@
             "action": "CRM event - Jupiter Construction",
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-12-07T16:08:45.627Z",
-            "completeBy": "2026-12-10",
+            "completeBy": "2026-12-14",
             "kind": "crm",
             "level": "green"
           }
