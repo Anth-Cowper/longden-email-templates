@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:49:20.369Z",
+  "generatedAt": "2026-12-09T09:54:20.491Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -175,91 +175,6 @@
       "stageDays": {
         "working": 9,
         "calendar": 13
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 161605,
-      "jobNumber": "117904",
-      "projectName": "9 Bentinck Street W1U 2EL",
-      "dateReceived": "2026-11-24T00:00:00.000Z",
-      "createdAt": "2026-11-24 15:32:44",
-      "companyName": "GD Construction Ltd · Whistlers Limited",
-      "value": 9400.6,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-03T07:40:47.806Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "5 Doors, 5 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "madi",
-      "schedulerName": null,
-      "estimatorFullName": "Madi Glen",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-24T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-02T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "GD Construction Ltd",
-        "Whistlers Limited"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-24T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-03T07:40:47.806Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 221965,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T08:34:30Z",
-            "completeBy": "2026-12-09",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-469687",
-            "action": "CRM Telephone Call - Whistlers Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T08:43:17.915Z",
-            "completeBy": "2026-12-09",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 4,
-        "calendar": 6
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3479,6 +3394,91 @@
       "stageDays": {
         "working": 5,
         "calendar": 7
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 161605,
+      "jobNumber": "117904",
+      "projectName": "9 Bentinck Street W1U 2EL",
+      "dateReceived": "2026-11-24T00:00:00.000Z",
+      "createdAt": "2026-11-24 15:32:44",
+      "companyName": "GD Construction Ltd · Whistlers Limited",
+      "value": 9400.6,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-03T07:40:47.806Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "5 Doors, 5 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "madi",
+      "schedulerName": null,
+      "estimatorFullName": "Madi Glen",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-24T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-02T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "GD Construction Ltd",
+        "Whistlers Limited"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-24T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-03T07:40:47.806Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 221965,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T08:34:30Z",
+            "completeBy": "2027-04-21",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-469687",
+            "action": "CRM Telephone Call - Whistlers Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T08:43:17.915Z",
+            "completeBy": "2027-04-21",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 4,
+        "calendar": 6
       },
       "invoiceMarker": null,
       "paymentMarker": null
