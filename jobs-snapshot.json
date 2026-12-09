@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:44:19.948Z",
+  "generatedAt": "2026-12-09T08:54:19.972Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1708,90 +1708,6 @@
       "stageDays": {
         "working": 2,
         "calendar": 2
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1966,
-      "jobNumber": "117764",
-      "projectName": "Harley House",
-      "dateReceived": "2026-06-17T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Watts Group Ltd",
-      "value": 9572.48,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-06-22T07:50:59.000Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "2 Doors, 2 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-06-17T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-05-28T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Watts Group Ltd"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-06-17T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-06-22T07:50:59.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169106,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-11-25",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8653",
-            "action": "CRM Telephone Call - Watts Group Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-08-03T08:08:15.358Z",
-            "completeBy": "2026-12-16",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 121,
-        "calendar": 170
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8544,6 +8460,90 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1966,
+      "jobNumber": "117764",
+      "projectName": "Harley House",
+      "dateReceived": "2026-06-17T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Watts Group Ltd",
+      "value": 9572.48,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-06-22T07:50:59.000Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "2 Doors, 2 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-06-17T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-05-28T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Watts Group Ltd"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-06-17T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-06-22T07:50:59.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169106,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-02-03",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8653",
+            "action": "CRM Telephone Call - Watts Group Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-08-03T08:08:15.358Z",
+            "completeBy": "2027-03-03",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 121,
+        "calendar": 170
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1959,
       "jobNumber": "117757",
       "projectName": "Tylorstown Welfare Hall",
@@ -12319,17 +12319,6 @@
         "statusFlag": null,
         "statusSince": null,
         "openNotes": [
-          {
-            "id": 209044,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T12:35:37Z",
-            "completeBy": "2027-01-13",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
           {
             "id": 245261,
             "action": "Requested confirmation ",
