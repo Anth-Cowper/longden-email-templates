@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:30:19.332Z",
+  "generatedAt": "2026-12-10T12:50:19.194Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12706,7 +12706,7 @@
       "dateReceived": "2026-12-04T00:00:00.000Z",
       "createdAt": "2026-12-04 12:13:45",
       "companyName": "TMJ Interiors",
-      "value": null,
+      "value": 309811.76,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12724,7 +12724,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "304 Doors, 265 Frames",
       "materialSummaryText": null,
       "estimatorName": "madi",
       "schedulerName": null,
