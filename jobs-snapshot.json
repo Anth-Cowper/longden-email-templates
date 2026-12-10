@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:10:19.334Z",
+  "generatedAt": "2026-12-10T11:20:19.756Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1443,90 +1443,6 @@
       "stageDays": {
         "working": 250,
         "calendar": 360
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1507,
-      "jobNumber": "117305",
-      "projectName": "63-81 Pelham Street",
-      "dateReceived": "2025-03-07T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "McAleer & Rushe Contracts UK Ltd",
-      "value": 333625.14,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2025-03-10T14:46:28.020Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "493 Doors, 265 Frames, 6 Screens, 40 Miscellaneous",
-      "materialSummaryText": null,
-      "estimatorName": "Beef",
-      "schedulerName": null,
-      "estimatorFullName": "Beth Oliver-Williams",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2025-03-07T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "McAleer & Rushe Contracts UK Ltd"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2025-03-07T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2025-03-10T14:46:28.020Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169074,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-09",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-144005",
-            "action": "CRM event - McAleer & Rushe Contracts UK Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-10T11:59:08.381Z",
-            "completeBy": "2026-12-09",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 445,
-        "calendar": 640
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11911,6 +11827,90 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1507,
+      "jobNumber": "117305",
+      "projectName": "63-81 Pelham Street",
+      "dateReceived": "2025-03-07T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "McAleer & Rushe Contracts UK Ltd",
+      "value": 333625.14,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2025-03-10T14:46:28.020Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "493 Doors, 265 Frames, 6 Screens, 40 Miscellaneous",
+      "materialSummaryText": null,
+      "estimatorName": "Beef",
+      "schedulerName": null,
+      "estimatorFullName": "Beth Oliver-Williams",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2025-03-07T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "McAleer & Rushe Contracts UK Ltd"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2025-03-07T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2025-03-10T14:46:28.020Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169074,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-01-12",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-144005",
+            "action": "CRM event - McAleer & Rushe Contracts UK Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-10T11:59:08.381Z",
+            "completeBy": "2027-01-12",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 445,
+        "calendar": 640
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1466,
       "jobNumber": "117263",
       "projectName": "Kennet House",
@@ -13620,237 +13620,6 @@
         "calendar": 3
       },
       "invoiceMarker": "Overdue",
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1448,
-      "jobNumber": "117245",
-      "projectName": "71 Gloucester Place",
-      "dateReceived": "2024-12-12T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "GD Construction Ltd",
-      "value": 15422.19,
-      "phaseStatus": "On Amend",
-      "drawingRevision": "D",
-      "remake": false,
-      "orderDate": "2026-07-06T00:00:00.000Z",
-      "orderTriggeredAt": "2026-07-06T16:26:55.777Z",
-      "releasedAt": "2026-12-03T10:53:03.227Z",
-      "deliveryDate": "2027-01-25T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-07-07T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-14T00:00:00.000Z",
-      "jobSummaryText": "7 Leaves, 7 Frames, 6 Miscellaneous",
-      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "George",
-      "schedulerName": "Beef",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": "Production ticket check complete",
-      "schedulingPosition": "U",
-      "percentComplete": 100,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 1006,
-      "phaseNumber": "3",
-      "sortDate": "2026-07-07T00:00:00.000Z",
-      "stageEnteredAt": "2026-09-07",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 227146,
-            "action": "Send delivery arrangements",
-            "target": null,
-            "assignedTo": "Daniella Jackson",
-            "createdAt": "2026-12-03T10:56:59Z",
-            "completeBy": "2026-12-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": {
-        "projectId": 1448,
-        "job": "117245",
-        "project": "71 Gloucester Place",
-        "phase": "3",
-        "value": 15422.19,
-        "start": "2026-09-07",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": "2026-12-03",
-          "running": false,
-          "totalDays": 63,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 63,
-          "totalCalDays": 87,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 87,
-          "waitingOnUsDays": 21,
-          "waitingOnClientDays": 42,
-          "holdsKnown": true
-        },
-        "currentStatus": null,
-        "stays": [
-          {
-            "status": "Waiting for Structural Openings",
-            "position": "T",
-            "from": "2026-09-07",
-            "to": "2026-10-29",
-            "days": 38,
-            "calDays": 52
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-10-29",
-            "to": "2026-11-03",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-03",
-            "to": "2026-11-04",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-11-04",
-            "to": "2026-11-09",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-09",
-            "to": "2026-11-12",
-            "days": 3,
-            "calDays": 3
-          },
-          {
-            "status": "First Off Drawing Check",
-            "position": "U",
-            "from": "2026-11-12",
-            "to": "2026-11-12",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Rev A Drawing sent",
-            "position": "T",
-            "from": "2026-11-12",
-            "to": "2026-11-12",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-11-12",
-            "to": "2026-11-17",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-11-17",
-            "to": "2026-11-17",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-11-17",
-            "to": "2026-11-17",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-11-17",
-            "to": "2026-11-18",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Pre-release handover meeting",
-            "position": "U",
-            "from": "2026-11-18",
-            "to": "2026-11-18",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-11-18",
-            "to": "2026-12-01",
-            "days": 9,
-            "calDays": 13
-          },
-          {
-            "status": "Production Ticket Check",
-            "position": "U",
-            "from": "2026-12-01",
-            "to": "2026-12-02",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Production ticket check complete",
-            "position": "U",
-            "from": "2026-12-02",
-            "to": "2026-12-03",
-            "days": 1,
-            "calDays": 1
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 68,
-          "calDays": 94
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-07-07",
-        "until": null,
-        "days": 111,
-        "calDays": 156
-      },
-      "stageDays": {
-        "working": 68,
-        "calendar": 94
-      },
-      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
@@ -18608,6 +18377,105 @@
       }
     },
     {
+      "projectId": 1448,
+      "jobNumber": "117245",
+      "projectName": "71 Gloucester Place",
+      "dateReceived": "2024-12-12T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "GD Construction Ltd",
+      "value": 15422.19,
+      "phaseStatus": "Planning Pool",
+      "drawingRevision": "D",
+      "remake": false,
+      "orderDate": "2026-07-06T00:00:00.000Z",
+      "orderTriggeredAt": "2026-07-06T16:26:55.777Z",
+      "releasedAt": "2026-12-03T10:53:03.227Z",
+      "deliveryDate": "2027-01-25T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-07-07T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-14T00:00:00.000Z",
+      "jobSummaryText": "7 Leaves, 7 Frames, 6 Miscellaneous",
+      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "George",
+      "schedulerName": "Beef",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Beth Oliver-Williams",
+      "schedulingStatusName": "Production ticket check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Production",
+      "phaseId": 1006,
+      "phaseNumber": "3",
+      "sortDate": "2026-12-03T10:53:03.227Z",
+      "stageEnteredAt": "2026-12-03T10:53:03.227Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 227146,
+            "action": "Send delivery arrangements",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-03T10:56:59Z",
+            "completeBy": "2026-12-10",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 5,
+        "calendar": 7
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null,
+      "cnc": {
+        "status": "todo",
+        "statusLabel": "To do",
+        "waitingOn": null,
+        "waitingOnLabel": null,
+        "note": "",
+        "keeps": null,
+        "keepsLabel": null,
+        "frames": null,
+        "doors": null,
+        "curves": null,
+        "templates": null,
+        "ironmongery": "",
+        "actionId": null,
+        "waitingBy": null,
+        "waitingSince": null,
+        "doneAt": null,
+        "doneBy": null,
+        "updatedAt": null,
+        "updatedBy": null,
+        "samples": null,
+        "samplesLabel": null,
+        "samplesNote": "",
+        "samplesAt": null,
+        "samplesBy": null,
+        "early": false,
+        "cutters": null
+      }
+    },
+    {
       "projectId": 2035,
       "jobNumber": "117833",
       "projectName": "Dumfries House",
@@ -18902,9 +18770,20 @@
             "kind": "todo",
             "level": "green",
             "lineTag": null
+          },
+          {
+            "id": 265966,
+            "action": "Pallet 1 ready for delivery (Phs1) - 58 items, sent by Peter Morton, SAF",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-10T11:18:34Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
           }
         ],
-        "level": "green"
+        "level": "amber"
       },
       "stageDays": {
         "working": 58,
