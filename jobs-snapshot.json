@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:20:20.079Z",
+  "generatedAt": "2026-12-10T16:35:19.792Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -168,6 +168,81 @@
             "completeBy": "2027-02-10",
             "kind": "crm",
             "level": "green"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 182942,
+      "jobNumber": "117909",
+      "projectName": "36 St Johns Wood Road",
+      "dateReceived": "2026-12-02T00:00:00.000Z",
+      "createdAt": "2026-12-02 16:54:36",
+      "companyName": "Mivan",
+      "value": 120518.51,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 1,
+      "quoteDateSent": "2026-12-10T16:34:09Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "62 Doors, 47 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Mivan"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-02T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-10T16:34:09Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 265977,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "George",
+            "createdAt": "2026-12-10T16:34:23Z",
+            "completeBy": "2026-12-10",
+            "kind": "todo",
+            "level": "red",
+            "lineTag": null
           }
         ],
         "level": "red"
@@ -12507,69 +12582,6 @@
       "stageDays": {
         "working": 2,
         "calendar": 2
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 182942,
-      "jobNumber": "117909",
-      "projectName": "36 St Johns Wood Road",
-      "dateReceived": "2026-12-02T00:00:00.000Z",
-      "createdAt": "2026-12-02 16:54:36",
-      "companyName": "Mivan",
-      "value": 120518.51,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 1,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "62 Doors, 47 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-09T00:00:00.000Z",
-      "quotedCompanies": [
-        "Mivan"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-02T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 6,
-        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
