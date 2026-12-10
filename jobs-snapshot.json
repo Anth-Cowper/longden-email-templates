@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:15:19.636Z",
+  "generatedAt": "2026-12-10T13:20:19.307Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12542,6 +12542,112 @@
       "paymentMarker": null
     },
     {
+      "projectId": 1152,
+      "jobNumber": "116948",
+      "projectName": "The George Hotel",
+      "dateReceived": "2024-02-01T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "West End Joiners & Builders Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": 3,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-17T00:00:00.000Z",
+      "quotedCompanies": [
+        "West End Joiners & Builders Ltd"
+      ],
+      "quoteRevision": 10,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-11T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-10T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 120790,
+            "action": "Chase",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-11-11T02:34:25Z",
+            "completeBy": "2026-11-10",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 120800,
+            "action": "Chase",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-11-11T02:34:25Z",
+            "completeBy": "2026-11-10",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 169082,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-15",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-424335",
+            "action": "CRM event - West End Joiners & Builders Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T12:22:23.374Z",
+            "completeBy": "2026-12-15",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 214846,
       "jobNumber": "117915",
       "projectName": "Brunei Hall",
@@ -12562,7 +12668,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 3,
+      "quoteQueue": 4,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12610,69 +12716,6 @@
       "stageDays": {
         "working": 2,
         "calendar": 2
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2064,
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
-      "dateReceived": "2026-10-09T00:00:00.000Z",
-      "createdAt": "2026-10-09 11:18:20",
-      "companyName": "Messenger Construction Limited",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 4,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-10-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-10-16T00:00:00.000Z",
-      "quotedCompanies": [
-        "Messenger Construction Limited"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-11T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-10-09T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 44,
-        "calendar": 62
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12804,6 +12847,132 @@
       "paymentMarker": null
     },
     {
+      "projectId": 219148,
+      "jobNumber": "117919",
+      "projectName": "Field House Farm",
+      "dateReceived": "2026-12-10T00:00:00.000Z",
+      "createdAt": "2026-12-10 10:00:06",
+      "companyName": "Hardwick Construction (Midlands) Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 7,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-17T00:00:00.000Z",
+      "quotedCompanies": [
+        "Hardwick Construction (Midlands) Ltd"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-15T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-10T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2064,
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
+      "dateReceived": "2026-10-09T00:00:00.000Z",
+      "createdAt": "2026-10-09 11:18:20",
+      "companyName": "Messenger Construction Limited",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 8,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-10-09T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-10-16T00:00:00.000Z",
+      "quotedCompanies": [
+        "Messenger Construction Limited"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-16T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-10-09T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 44,
+        "calendar": 62
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 133952,
       "jobNumber": "117897",
       "projectName": "Allt-Na-Giubhsaich",
@@ -12824,7 +12993,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 7,
+      "quoteQueue": 9,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12887,7 +13056,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 8,
+      "quoteQueue": 10,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12971,7 +13140,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 9,
+      "quoteQueue": 11,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13044,7 +13213,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 10,
+      "quoteQueue": 12,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13107,7 +13276,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 11,
+      "quoteQueue": 13,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13145,175 +13314,6 @@
       "stageDays": {
         "working": 18,
         "calendar": 24
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1152,
-      "jobNumber": "116948",
-      "projectName": "The George Hotel",
-      "dateReceived": "2024-02-01T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "West End Joiners & Builders Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": 12,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-17T00:00:00.000Z",
-      "quotedCompanies": [
-        "West End Joiners & Builders Ltd"
-      ],
-      "quoteRevision": 10,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-11T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-10T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 120790,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 120800,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 169082,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-15",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-424335",
-            "action": "CRM event - West End Joiners & Builders Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T12:22:23.374Z",
-            "completeBy": "2026-12-15",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 219148,
-      "jobNumber": "117919",
-      "projectName": "Field House Farm",
-      "dateReceived": "2026-12-10T00:00:00.000Z",
-      "createdAt": "2026-12-10 10:00:06",
-      "companyName": "Hardwick Construction (Midlands) Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 13,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-17T00:00:00.000Z",
-      "quotedCompanies": [
-        "Hardwick Construction (Midlands) Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-15T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-10T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13546,7 +13546,7 @@
         "working": 3,
         "calendar": 3
       },
-      "invoiceMarker": "Overdue",
+      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
@@ -18800,7 +18800,7 @@
         "working": 58,
         "calendar": 80
       },
-      "invoiceMarker": "Overdue",
+      "invoiceMarker": null,
       "paymentMarker": null,
       "cnc": {
         "status": "done",
@@ -21526,13 +21526,18 @@
       "companyName": null
     },
     {
-      "jobNumber": "117906",
-      "projectName": "Mells Square",
+      "jobNumber": "117916",
+      "projectName": "Kier Hardie Health Park",
       "companyName": null
     },
     {
-      "jobNumber": "117916",
-      "projectName": "Kier Hardie Health Park",
+      "jobNumber": "117919",
+      "projectName": "Field House Farm",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117906",
+      "projectName": "Mells Square",
       "companyName": null
     },
     {
@@ -21596,18 +21601,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117886",
-      "projectName": "31 and 32 Charles II Place",
-      "companyName": null
-    },
-    {
       "jobNumber": "117865",
       "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
-      "jobNumber": "117919",
-      "projectName": "Field House Farm",
+      "jobNumber": "117886",
+      "projectName": "31 and 32 Charles II Place",
       "companyName": null
     },
     {
@@ -21691,11 +21691,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117918",
-      "projectName": "59 Petersham Road",
-      "companyName": null
-    },
-    {
       "jobNumber": "117870",
       "projectName": "Bee and Station",
       "companyName": null
@@ -21713,11 +21708,6 @@
     {
       "jobNumber": "117908",
       "projectName": "Parkhead Station House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -21746,6 +21736,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117918",
+      "projectName": "59 Petersham Road",
+      "companyName": null
+    },
+    {
       "jobNumber": "117889",
       "projectName": "Walton Park",
       "companyName": null
@@ -21758,6 +21753,11 @@
     {
       "jobNumber": "117869",
       "projectName": "Courtauld Institute of Art",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -21781,13 +21781,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117909",
-      "projectName": "36 St Johns Wood Road",
+      "jobNumber": "117874",
+      "projectName": "Flat 38, Old Court Road",
       "companyName": null
     },
     {
-      "jobNumber": "117874",
-      "projectName": "Flat 38, Old Court Road",
+      "jobNumber": "117909",
+      "projectName": "36 St Johns Wood Road",
       "companyName": null
     },
     {
@@ -21818,11 +21818,6 @@
     {
       "jobNumber": "117914",
       "projectName": "28 Grosvenor Street",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117915",
-      "projectName": "Brunei Hall",
       "companyName": null
     },
     {
@@ -21884,6 +21879,11 @@
       "jobNumber": "116089",
       "projectName": "23 Tregunter Road",
       "companyName": "Bascombe & Drew Ltd"
+    },
+    {
+      "jobNumber": "117915",
+      "projectName": "Brunei Hall",
+      "companyName": null
     },
     {
       "jobNumber": "117858",
@@ -21961,6 +21961,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117899",
+      "projectName": "Middleton Old Grammar School",
+      "companyName": null
+    },
+    {
       "jobNumber": "117895",
       "projectName": "1 Wyndham Yard",
       "companyName": null
@@ -21968,11 +21973,6 @@
     {
       "jobNumber": "117890",
       "projectName": "Kings Hall Leisure Centre",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117899",
-      "projectName": "Middleton Old Grammar School",
       "companyName": null
     },
     {
@@ -23126,11 +23126,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
-    },
-    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -23169,6 +23164,11 @@
       "jobNumber": "117785",
       "projectName": "51 Greencroft Gardens",
       "companyName": "GMM Builders Ltd"
+    },
+    {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
     },
     {
       "jobNumber": "117783",
@@ -23261,11 +23261,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
-      "companyName": null
-    },
-    {
       "jobNumber": "117417",
       "projectName": "Curved Doorset",
       "companyName": null
@@ -23308,6 +23303,11 @@
     {
       "jobNumber": "112460",
       "projectName": "49-53 Whitehall",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
