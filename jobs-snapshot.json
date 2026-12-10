@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:54:22.367Z",
+  "generatedAt": "2026-12-10T09:04:22.161Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12380,9 +12380,9 @@
             "target": null,
             "assignedTo": "George",
             "createdAt": "2026-12-08T08:19:16.251Z",
-            "completeBy": null,
-            "kind": "reminder",
-            "level": "amber",
+            "completeBy": "2027-01-12",
+            "kind": "todo",
+            "level": "green",
             "lineTag": null
           },
           {
@@ -12395,7 +12395,7 @@
             "level": "green"
           }
         ],
-        "level": "amber"
+        "level": "green"
       },
       "stageDays": {
         "working": 3,
