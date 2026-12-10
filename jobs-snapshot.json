@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:29:22.452Z",
+  "generatedAt": "2026-12-10T08:34:22.742Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13839,7 +13839,7 @@
       "dateReceived": "2026-09-08T00:00:00.000Z",
       "createdAt": "2026-09-09 09:11:44",
       "companyName": "BAM Construction Ltd - Northern (Salford)",
-      "value": 0,
+      "value": 96158.27,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": null,
       "remake": false,
@@ -13857,7 +13857,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "252 Miscellaneous",
       "materialSummaryText": null,
       "estimatorName": "George",
       "schedulerName": "Beef",
@@ -18604,7 +18604,7 @@
               "size": 483419,
               "kind": "drawing",
               "isPdf": true,
-              "hasThumb": false,
+              "hasThumb": true,
               "label": "SPBM1 (40x45x4.0mm)"
             },
             {
@@ -18613,7 +18613,7 @@
               "size": 527013,
               "kind": "drawing",
               "isPdf": true,
-              "hasThumb": false,
+              "hasThumb": true,
               "label": "SPBM2 (40x45x4.0mm)"
             },
             {
@@ -18622,7 +18622,7 @@
               "size": 492970,
               "kind": "drawing",
               "isPdf": true,
-              "hasThumb": false,
+              "hasThumb": true,
               "label": "SPBM3 (40x45x4.0mm)"
             }
           ]
@@ -19336,24 +19336,24 @@
       "invoiceMarker": "Due",
       "paymentMarker": null,
       "cnc": {
-        "status": "todo",
-        "statusLabel": "To do",
+        "status": "done",
+        "statusLabel": "CNC complete",
         "waitingOn": null,
         "waitingOnLabel": null,
-        "note": "Cutters to order, arches to do, curved panels, heads, top rails & beads to do",
-        "keeps": null,
-        "keepsLabel": null,
+        "note": "All programs done. Arched Architrave for Door 5 to CNC",
+        "keeps": "done",
+        "keepsLabel": "Done",
         "frames": 13,
         "doors": 13,
-        "curves": null,
-        "templates": null,
+        "curves": 4,
+        "templates": 2,
         "ironmongery": "Samples here",
         "actionId": null,
         "waitingBy": null,
         "waitingSince": null,
-        "doneAt": null,
-        "doneBy": null,
-        "updatedAt": "2026-11-17 08:54:41",
+        "doneAt": "2026-12-10 08:32:14",
+        "doneBy": "Duane Beagle",
+        "updatedAt": "2026-12-10 08:34:22",
         "updatedBy": "Duane Beagle",
         "samples": "all",
         "samplesLabel": "All here",
