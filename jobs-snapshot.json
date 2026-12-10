@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:34:22.742Z",
+  "generatedAt": "2026-12-10T08:39:22.497Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12327,7 +12327,7 @@
       "dateReceived": "2026-11-06T00:00:00.000Z",
       "createdAt": "2026-11-06 17:06:05",
       "companyName": "Trinity Renovations",
-      "value": null,
+      "value": 59224.27,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12345,11 +12345,11 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "40 Doors, 40 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -17655,8 +17655,8 @@
         "waitingOn": null,
         "waitingOnLabel": null,
         "note": "Programs to look at.\nPanel scribing panels to program",
-        "keeps": null,
-        "keepsLabel": null,
+        "keeps": "todo",
+        "keepsLabel": "To do",
         "frames": null,
         "doors": null,
         "curves": null,
@@ -17667,7 +17667,7 @@
         "waitingSince": null,
         "doneAt": null,
         "doneBy": null,
-        "updatedAt": "2026-11-17 08:34:18",
+        "updatedAt": "2026-12-10 08:36:52",
         "updatedBy": "Duane Beagle",
         "samples": "all",
         "samplesLabel": "All here",
@@ -21853,13 +21853,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117895",
-      "projectName": "1 Wyndham Yard",
+      "jobNumber": "117890",
+      "projectName": "Kings Hall Leisure Centre",
       "companyName": null
     },
     {
-      "jobNumber": "117890",
-      "projectName": "Kings Hall Leisure Centre",
+      "jobNumber": "117895",
+      "projectName": "1 Wyndham Yard",
       "companyName": null
     },
     {
