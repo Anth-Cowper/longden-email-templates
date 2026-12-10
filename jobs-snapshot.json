@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:35:19.492Z",
+  "generatedAt": "2026-12-10T15:00:19.283Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12654,7 +12654,7 @@
       "dateReceived": "2026-12-08T00:00:00.000Z",
       "createdAt": "2026-12-08 18:50:20",
       "companyName": "Shape London",
-      "value": null,
+      "value": 48285.56,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12672,7 +12672,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "18 Doors, 2 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
