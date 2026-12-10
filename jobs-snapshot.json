@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:05:19.135Z",
+  "generatedAt": "2026-12-10T13:10:19.405Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13184,7 +13184,7 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-10T00:00:00.000Z",
-      "quoteEstReturnDate": null,
+      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
       "quoteCustomerReturn": "2026-12-17T00:00:00.000Z",
       "quotedCompanies": [
         "West End Joiners & Builders Ltd"
@@ -13194,7 +13194,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": null,
+      "sortDate": "2026-12-11T00:00:00.000Z",
       "noQuotedCompany": false,
       "stageEnteredAt": "2026-12-10T00:00:00.000Z",
       "salesOwner": null,
@@ -18783,11 +18783,11 @@
             "lineTag": null
           },
           {
-            "id": 265966,
-            "action": "Pallet 1 ready for delivery (Phs1) - 58 items, sent by Peter Morton, SAF",
+            "id": 265969,
+            "action": "Confirm delivery cost for Delivery Nr. 1 (Phs1) once invoiced.",
             "target": null,
             "assignedTo": null,
-            "createdAt": "2026-12-10T11:18:34Z",
+            "createdAt": "2026-12-10T13:06:33Z",
             "completeBy": null,
             "kind": "task",
             "level": "amber",
