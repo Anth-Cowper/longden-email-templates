@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:45:19.954Z",
+  "generatedAt": "2026-12-10T15:50:19.734Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12518,7 +12518,7 @@
       "dateReceived": "2026-12-02T00:00:00.000Z",
       "createdAt": "2026-12-02 16:54:36",
       "companyName": "Mivan",
-      "value": 119599.27,
+      "value": 122799.27,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -13330,97 +13330,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 2063,
-      "jobNumber": "117861",
-      "projectName": "Newton House",
-      "dateReceived": "2026-10-08T00:00:00.000Z",
-      "createdAt": "2026-10-08 13:56:57",
-      "companyName": "John Weaver Contractors Ltd",
-      "value": 5739.42,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-07T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-07T15:03:50.235Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-07T14:07:46Z",
-      "depositPaidAt": "2026-12-10",
-      "estimatedSignOff": null,
-      "jobSummaryText": "2 Leaves",
-      "materialSummaryText": "European Oak, Sapele",
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-07T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-08T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "John Weaver Contractors Ltd"
-      ],
-      "quoteRevision": 1,
-      "stage": "Scheduling",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-10",
-      "stageEnteredAt": "2026-12-10",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 240088,
-            "action": "New PO - check the deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-07T15:05:41Z",
-            "completeBy": "2026-12-07",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 265970,
-            "action": "RFI required",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-10T13:25:14Z",
-            "completeBy": "2026-12-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": null,
-      "jobTimes": {
-        "depositPaid": "2026-12-10",
-        "until": null,
-        "days": 0,
-        "calDays": 0
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1578,
       "jobNumber": "117376",
       "projectName": "The Worshipfull Company of Dyers",
@@ -13712,6 +13621,81 @@
         "working": 12,
         "calendar": 16
       },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2063,
+      "jobNumber": "117861",
+      "projectName": "Newton House",
+      "dateReceived": "2026-10-08T00:00:00.000Z",
+      "createdAt": "2026-10-08 13:56:57",
+      "companyName": "John Weaver Contractors Ltd",
+      "value": 0,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-07T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-07T15:03:50.235Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": "madi",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Madi Glen",
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 109686,
+      "phaseNumber": "1",
+      "sortDate": null,
+      "stageEnteredAt": null,
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 265972,
+            "action": "RFI required",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-10T15:50:14Z",
+            "completeBy": "2026-12-10",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "phaseTimes": null,
+      "jobTimes": {
+        "depositPaid": "2026-12-10",
+        "until": null,
+        "days": 0,
+        "calDays": 0
+      },
+      "stageDays": null,
       "invoiceMarker": null,
       "paymentMarker": null
     },
@@ -21560,14 +21544,14 @@
       "companyName": null
     },
     {
-      "jobNumber": "117906",
-      "projectName": "Mells Square",
-      "companyName": null
-    },
-    {
       "jobNumber": "117861",
       "projectName": "Newton House",
       "companyName": "John Weaver Contractors Ltd"
+    },
+    {
+      "jobNumber": "117906",
+      "projectName": "Mells Square",
+      "companyName": null
     },
     {
       "jobNumber": "117902",
