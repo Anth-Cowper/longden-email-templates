@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:25:19.391Z",
+  "generatedAt": "2026-12-10T13:30:19.489Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12576,7 +12576,7 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-10T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-11T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
       "quoteCustomerReturn": "2026-12-17T00:00:00.000Z",
       "quotedCompanies": [
         "West End Joiners & Builders Ltd"
@@ -12586,7 +12586,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-11T00:00:00.000Z",
+      "sortDate": "2026-12-09T00:00:00.000Z",
       "noQuotedCompany": false,
       "stageEnteredAt": "2026-12-10T00:00:00.000Z",
       "salesOwner": null,
