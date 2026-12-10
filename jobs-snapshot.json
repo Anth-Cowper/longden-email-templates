@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:10:19.639Z",
+  "generatedAt": "2026-12-10T15:20:19.802Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1527,6 +1527,123 @@
       "stageDays": {
         "working": 250,
         "calendar": 360
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1152,
+      "jobNumber": "116948",
+      "projectName": "The George Hotel",
+      "dateReceived": "2024-02-01T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "West End Joiners & Builders Ltd",
+      "value": 408362.68,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": 2,
+      "quoteDateSent": "2026-12-10T15:18:03Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "428 Doors, 413 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "West End Joiners & Builders Ltd"
+      ],
+      "quoteRevision": 11,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2024-02-01T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-10T15:18:03Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 120790,
+            "action": "Chase",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-11-11T02:34:25Z",
+            "completeBy": "2026-11-10",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 120800,
+            "action": "Chase",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-11-11T02:34:25Z",
+            "completeBy": "2026-11-10",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 169082,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-15",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": 265971,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "madi",
+            "createdAt": "2026-12-10T15:18:22Z",
+            "completeBy": "2026-12-10",
+            "kind": "todo",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": "crm-424335",
+            "action": "CRM event - West End Joiners & Builders Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T12:22:23.374Z",
+            "completeBy": "2026-12-15",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12453,112 +12570,6 @@
       "stageDays": {
         "working": 6,
         "calendar": 8
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1152,
-      "jobNumber": "116948",
-      "projectName": "The George Hotel",
-      "dateReceived": "2024-02-01T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "West End Joiners & Builders Ltd",
-      "value": 408362.68,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": 2,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "428 Doors, 413 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-09T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-17T00:00:00.000Z",
-      "quotedCompanies": [
-        "West End Joiners & Builders Ltd"
-      ],
-      "quoteRevision": 10,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-10T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 120790,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 120800,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 169082,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-15",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-424335",
-            "action": "CRM event - West End Joiners & Builders Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T12:22:23.374Z",
-            "completeBy": "2026-12-15",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
