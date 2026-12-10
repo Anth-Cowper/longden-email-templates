@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:50:19.734Z",
+  "generatedAt": "2026-12-10T15:55:19.559Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13631,7 +13631,7 @@
       "dateReceived": "2026-10-08T00:00:00.000Z",
       "createdAt": "2026-10-08 13:56:57",
       "companyName": "John Weaver Contractors Ltd",
-      "value": 0,
+      "value": 5739.42,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": null,
       "remake": false,
@@ -13649,7 +13649,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "1 Miscellaneous",
       "materialSummaryText": null,
       "estimatorName": "George",
       "schedulerName": "madi",
