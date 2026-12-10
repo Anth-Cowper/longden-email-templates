@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:30:19.797Z",
+  "generatedAt": "2026-12-10T15:45:19.954Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12518,7 +12518,7 @@
       "dateReceived": "2026-12-02T00:00:00.000Z",
       "createdAt": "2026-12-02 16:54:36",
       "companyName": "Mivan",
-      "value": null,
+      "value": 119599.27,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12536,7 +12536,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "62 Doors, 47 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
