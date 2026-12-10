@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:24:23.044Z",
+  "generatedAt": "2026-12-10T09:29:22.784Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1538,90 +1538,6 @@
       "stageDays": {
         "working": 7,
         "calendar": 9
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 216994,
-      "jobNumber": "117917",
-      "projectName": "Tillypronie House",
-      "dateReceived": "2026-12-09T00:00:00.000Z",
-      "createdAt": "2026-12-09 12:38:36",
-      "companyName": "Chap Group Limited",
-      "value": 117777.72,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-09T15:47:26Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "41 Doors, 40 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Chap Group Limited"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-09T15:47:26Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 263373,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-09T15:48:22Z",
-            "completeBy": "2026-12-16",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-615490",
-            "action": "CRM Telephone Call - Chap Group Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-16",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12468,6 +12384,91 @@
       "paymentMarker": null
     },
     {
+      "projectId": 216994,
+      "jobNumber": "117917",
+      "projectName": "Tillypronie House",
+      "dateReceived": "2026-12-09T00:00:00.000Z",
+      "createdAt": "2026-12-09 12:38:36",
+      "companyName": "Chap Group Limited · GM Timber Systems",
+      "value": 117777.72,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 3,
+      "quoteDateSent": "2026-12-09T15:47:26.000Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "41 Doors, 40 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-10T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-17T00:00:00.000Z",
+      "quotedCompanies": [
+        "Chap Group Limited",
+        "GM Timber Systems"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-10T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-10T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 263373,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-09T15:48:22Z",
+            "completeBy": "2026-12-16",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-615490",
+            "action": "CRM Telephone Call - Chap Group Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-16",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 2064,
       "jobNumber": "117862",
       "projectName": "Birmingham Botanical Gardens",
@@ -12488,7 +12489,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 3,
+      "quoteQueue": 4,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12551,7 +12552,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 4,
+      "quoteQueue": 5,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12614,7 +12615,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 5,
+      "quoteQueue": 6,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12698,7 +12699,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 6,
+      "quoteQueue": 7,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12771,7 +12772,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 7,
+      "quoteQueue": 8,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12834,7 +12835,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 8,
+      "quoteQueue": 9,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12897,7 +12898,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 9,
+      "quoteQueue": 10,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -12960,7 +12961,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 10,
+      "quoteQueue": 11,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13044,7 +13045,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 11,
+      "quoteQueue": 12,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13117,7 +13118,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 12,
+      "quoteQueue": 13,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -13180,7 +13181,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 13,
+      "quoteQueue": 14,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -15868,7 +15869,7 @@
         "working": 7,
         "calendar": 9
       },
-      "invoiceMarker": null,
+      "invoiceMarker": "Due",
       "paymentMarker": null
     },
     {
@@ -16108,7 +16109,7 @@
         "working": 89,
         "calendar": 126
       },
-      "invoiceMarker": null,
+      "invoiceMarker": "Due",
       "paymentMarker": null
     },
     {
@@ -21459,6 +21460,11 @@
       "companyName": "John Weaver Contractors Ltd"
     },
     {
+      "jobNumber": "117916",
+      "projectName": "Kier Hardie Health Park",
+      "companyName": null
+    },
+    {
       "jobNumber": "117891",
       "projectName": "5 Pembroke Villas",
       "companyName": null
@@ -21484,8 +21490,8 @@
       "companyName": null
     },
     {
-      "jobNumber": "117916",
-      "projectName": "Kier Hardie Health Park",
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
@@ -21494,8 +21500,8 @@
       "companyName": null
     },
     {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
       "companyName": null
     },
     {
@@ -21534,11 +21540,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117917",
-      "projectName": "Tillypronie House",
-      "companyName": null
-    },
-    {
       "jobNumber": "117884",
       "projectName": "Oriel College",
       "companyName": null
@@ -21559,11 +21560,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
-      "companyName": null
-    },
-    {
       "jobNumber": "117599",
       "projectName": "60-68 Ledbury Road",
       "companyName": null
@@ -21574,8 +21570,18 @@
       "companyName": null
     },
     {
+      "jobNumber": "117917",
+      "projectName": "Tillypronie House",
+      "companyName": null
+    },
+    {
       "jobNumber": "117687",
       "projectName": "Abingdon Abbey Buildings",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117918",
+      "projectName": "59 Petersham Road",
       "companyName": null
     },
     {
@@ -21596,6 +21602,11 @@
     {
       "jobNumber": "117908",
       "projectName": "Parkhead Station House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -21621,16 +21632,6 @@
     {
       "jobNumber": "117568",
       "projectName": "Ireland House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117918",
-      "projectName": "59 Petersham Road",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -21679,11 +21680,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117909",
-      "projectName": "36 St Johns Wood Road",
-      "companyName": null
-    },
-    {
       "jobNumber": "112074",
       "projectName": "Spring Elms Lane",
       "companyName": "Essex Heritage Properties Limited"
@@ -21706,6 +21702,11 @@
     {
       "jobNumber": "117914",
       "projectName": "28 Grosvenor Street",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117909",
+      "projectName": "36 St Johns Wood Road",
       "companyName": null
     },
     {
@@ -23154,6 +23155,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
+      "companyName": null
+    },
+    {
       "jobNumber": "112400",
       "projectName": "31 Wilton Crescent",
       "companyName": null
@@ -23191,11 +23197,6 @@
     {
       "jobNumber": "112460",
       "projectName": "49-53 Whitehall",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
