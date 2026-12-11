@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:00:19.693Z",
+  "generatedAt": "2026-12-11T02:40:20.329Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17472,6 +17472,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -17571,6 +17573,8 @@
         "note": "Waiting: Some samples here - Wait on some Ironmongery samples & flush pull positions, double action pivot set & projection hinge intumescent pads",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 22,
         "doors": 27,
         "curves": 0,
@@ -17675,6 +17679,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 3,
         "doors": 2,
         "curves": 0,
@@ -17774,6 +17780,8 @@
         "note": "Programs to look at.\nPanel scribing panels to program",
         "keeps": "todo",
         "keepsLabel": "To do",
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -17847,7 +17855,8 @@
               "hasThumb": true,
               "label": "B12 Glazing Bar Scribes (55x45x4.0mm)"
             }
-          ]
+          ],
+          "onOrder": 6
         }
       },
       "finishSample": {
@@ -17934,6 +17943,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -18007,7 +18018,8 @@
               "hasThumb": true,
               "label": "B12 Glazing Bar Scribes (55x45x4.0mm)"
             }
-          ]
+          ],
+          "onOrder": 6
         }
       },
       "finishSample": {
@@ -18094,6 +18106,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -18193,6 +18207,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -18292,6 +18308,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -18391,6 +18409,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -18490,6 +18510,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -18589,6 +18611,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -18699,6 +18723,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -18798,6 +18824,8 @@
         "note": "Cutters here. 26/08, Arch door / frame",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 12,
         "doors": 13,
         "curves": 0,
@@ -18852,7 +18880,8 @@
               "hasThumb": true,
               "label": "SPBM3 (40x45x4.0mm)"
             }
-          ]
+          ],
+          "onOrder": 0
         }
       }
     },
@@ -18945,6 +18974,8 @@
         "note": "FRAME PGMS DONE\nArched head & bead pgms complete.",
         "keeps": "done",
         "keepsLabel": "Done",
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 19,
         "doors": 19,
         "curves": 0,
@@ -19037,6 +19068,8 @@
         "note": "From the CNC sheet - waiting: Wait on some Ironmongery samples",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 2,
         "doors": 0,
         "curves": 0,
@@ -19124,6 +19157,8 @@
         "note": "On amend",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 15,
         "doors": 15,
         "curves": 0,
@@ -19223,6 +19258,8 @@
         "note": "Door pocket pgms DONE",
         "keeps": "done",
         "keepsLabel": "Done",
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 11,
         "doors": 11,
         "curves": 0,
@@ -19310,6 +19347,8 @@
         "note": "All Ironmongery here.",
         "keeps": "done",
         "keepsLabel": "Done",
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 5,
         "doors": 11,
         "curves": 0,
@@ -19397,6 +19436,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 0,
         "doors": 2,
         "curves": 0,
@@ -19489,6 +19530,8 @@
         "note": "All programs done. Arched Architrave for Door 5 to CNC",
         "keeps": "done",
         "keepsLabel": "Done",
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 13,
         "doors": 13,
         "curves": 4,
@@ -19562,7 +19605,8 @@
               "hasThumb": true,
               "label": "B12 Glazing Bar Scribes (55x45x4.0mm)"
             }
-          ]
+          ],
+          "onOrder": 6
         }
       },
       "finishSample": {
@@ -19637,6 +19681,8 @@
         "note": "KEEP PGMS DONE",
         "keeps": "done",
         "keepsLabel": "Done",
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": 7,
         "doors": 7,
         "curves": null,
@@ -19736,6 +19782,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -19835,6 +19883,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -20556,6 +20606,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -20643,6 +20695,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
@@ -20742,6 +20796,8 @@
         "note": "",
         "keeps": null,
         "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
         "frames": null,
         "doors": null,
         "curves": null,
