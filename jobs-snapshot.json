@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:05:24.573Z",
+  "generatedAt": "2026-12-11T08:10:24.563Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -321,10 +321,10 @@
             "id": 265977,
             "action": "Quote follow-up",
             "target": null,
-            "assignedTo": "George",
+            "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-12-10T16:34:23Z",
             "completeBy": "2026-12-10",
-            "kind": "todo",
+            "kind": "task",
             "level": "red",
             "lineTag": null
           }
@@ -396,10 +396,10 @@
             "id": 245261,
             "action": "Requested confirmation ",
             "target": null,
-            "assignedTo": "George",
+            "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-12-08T08:19:16.251Z",
             "completeBy": "2027-01-12",
-            "kind": "todo",
+            "kind": "task",
             "level": "green",
             "lineTag": null
           },
@@ -407,10 +407,10 @@
             "id": 265965,
             "action": "Quote follow-up",
             "target": null,
-            "assignedTo": "George",
+            "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-12-10T09:41:25Z",
             "completeBy": "2026-12-10",
-            "kind": "todo",
+            "kind": "task",
             "level": "red",
             "lineTag": null
           },
@@ -17120,9 +17120,9 @@
       "schedulerName": "Beef",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
+      "schedulingStatusName": "Initial RFI Sent",
+      "schedulingPosition": "T",
+      "percentComplete": 4.3,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
