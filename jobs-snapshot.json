@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:44:02.409Z",
+  "generatedAt": "2026-12-11T11:54:02.419Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -416,102 +416,6 @@
             "kind": "task",
             "level": "red",
             "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 98109,
-      "jobNumber": "117890",
-      "projectName": "Kings Hall Leisure Centre",
-      "dateReceived": "2026-11-06T00:00:00.000Z",
-      "createdAt": "2026-11-06 17:06:05",
-      "companyName": "Trinity Renovations",
-      "value": 57838.01,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-10T09:40:41Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "40 Doors, 40 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-07T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-08T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Trinity Renovations"
-      ],
-      "quoteRevision": 3,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-06T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-10T09:40:41Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 245261,
-            "action": "Requested confirmation ",
-            "target": null,
-            "assignedTo": "George",
-            "createdAt": "2026-12-08T08:19:16.251Z",
-            "completeBy": "2027-01-12",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 265965,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-10T09:41:25Z",
-            "completeBy": "2026-12-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-469713",
-            "action": "CRM Telephone Call - Trinity Renovations",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T16:02:35.919Z",
-            "completeBy": "2027-01-13",
-            "kind": "crm",
-            "level": "green"
           }
         ],
         "level": "red"
@@ -3598,6 +3502,91 @@
       "stageDays": {
         "working": 21,
         "calendar": 29
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 98109,
+      "jobNumber": "117890",
+      "projectName": "Kings Hall Leisure Centre",
+      "dateReceived": "2026-11-06T00:00:00.000Z",
+      "createdAt": "2026-11-06 17:06:05",
+      "companyName": "Trinity Renovations",
+      "value": 57838.01,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-10T09:40:41Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "40 Doors, 40 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-07T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-08T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Trinity Renovations"
+      ],
+      "quoteRevision": 3,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-06T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-10T09:40:41Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 265965,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-10T09:41:25Z",
+            "completeBy": "2027-01-13",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-469713",
+            "action": "CRM Telephone Call - Trinity Renovations",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T16:02:35.919Z",
+            "completeBy": "2027-01-13",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -17207,7 +17196,7 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-11T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
       "quoteCustomerReturn": "2026-12-18T00:00:00.000Z",
       "quotedCompanies": [
         "Dobuild Ltd"
@@ -17217,7 +17206,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-15T00:00:00.000Z",
+      "sortDate": "2026-12-16T00:00:00.000Z",
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-11T00:00:00.000Z",
