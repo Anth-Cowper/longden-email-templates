@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:40:20.329Z",
+  "generatedAt": "2026-12-11T02:45:24.362Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1801,9 +1801,9 @@
       "estimatedSignOff": null,
       "jobSummaryText": "428 Doors, 413 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "madi",
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "Madi Glen",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -15222,7 +15222,7 @@
         "working": 113,
         "calendar": 158
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": null,
       "paymentMarker": null,
       "finishSample": {
         "state": "none",
@@ -15672,7 +15672,7 @@
         "working": 8,
         "calendar": 10
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
@@ -15912,7 +15912,7 @@
         "working": 90,
         "calendar": 127
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
@@ -16913,8 +16913,8 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": "1 Miscellaneous",
-      "materialSummaryText": null,
+      "jobSummaryText": "2 Leaves, 1 Miscellaneous",
+      "materialSummaryText": "European Oak, Sapele",
       "estimatorName": "George",
       "schedulerName": "madi",
       "estimatorFullName": "George Bramley",
@@ -17023,7 +17023,7 @@
         "calDays": 8
       },
       "stageDays": null,
-      "invoiceMarker": "Due",
+      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
@@ -17114,8 +17114,8 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": "252 Miscellaneous",
-      "materialSummaryText": null,
+      "jobSummaryText": "46 Leaves, 26 Frames, 252 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
       "estimatorName": "George",
       "schedulerName": "Beef",
       "estimatorFullName": "George Bramley",
@@ -17770,7 +17770,7 @@
         "working": 25,
         "calendar": 35
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": null,
       "paymentMarker": null,
       "cnc": {
         "status": "todo",
@@ -17933,7 +17933,7 @@
         "working": 14,
         "calendar": 18
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": null,
       "paymentMarker": null,
       "cnc": {
         "status": "todo",
@@ -20438,7 +20438,7 @@
         "working": 0,
         "calendar": 0
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": null,
       "paymentMarker": null,
       "finishSample": {
         "state": "none",
@@ -21509,7 +21509,7 @@
         "working": 11,
         "calendar": 15
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
