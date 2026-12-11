@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:40:24.589Z",
+  "generatedAt": "2026-12-11T08:50:24.634Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -12750,7 +12750,7 @@
       "dateReceived": "2026-12-09T00:00:00.000Z",
       "createdAt": "2026-12-09 12:22:06",
       "companyName": "John Weaver Contractors Ltd",
-      "value": null,
+      "value": 23547.92,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -12768,7 +12768,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "24 Doors, 18 Frames",
       "materialSummaryText": null,
       "estimatorName": "George",
       "schedulerName": null,
@@ -12796,8 +12796,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-633743",
+            "action": "CRM Telephone Call - John Weaver Contractors Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-18",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 2,
