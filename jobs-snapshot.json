@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:35:19.792Z",
+  "generatedAt": "2026-12-11T00:00:19.693Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -89,8 +89,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 3,
-        "calendar": 3
+        "working": 4,
+        "calendar": 4
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -173,8 +173,92 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 0,
-        "calendar": 0
+        "working": 1,
+        "calendar": 1
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 182926,
+      "jobNumber": "117908",
+      "projectName": "Parkhead Station House",
+      "dateReceived": "2026-12-02T00:00:00.000Z",
+      "createdAt": "2026-12-02 13:51:29",
+      "companyName": "Manners Specialist Joinery",
+      "value": 35771.93,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-04T11:42:29Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "14 Doors, 9 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Manners Specialist Joinery"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-02T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-04T11:42:29Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 232329,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T11:43:22Z",
+            "completeBy": "2026-12-11",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": "crm-506112",
+            "action": "CRM Telephone Call - Manners Specialist Joinery",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-11",
+            "kind": "crm",
+            "level": "red"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 5,
+        "calendar": 7
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -248,8 +332,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 0,
-        "calendar": 0
+        "working": 1,
+        "calendar": 1
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -343,8 +427,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 0,
-        "calendar": 0
+        "working": 1,
+        "calendar": 1
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -416,8 +500,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 28,
-        "calendar": 38
+        "working": 29,
+        "calendar": 39
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -489,8 +573,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 35,
-        "calendar": 49
+        "working": 36,
+        "calendar": 50
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -575,8 +659,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 37,
-        "calendar": 51
+        "working": 38,
+        "calendar": 52
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -648,8 +732,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 60,
-        "calendar": 84
+        "working": 61,
+        "calendar": 85
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -732,8 +816,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 69,
-        "calendar": 97
+        "working": 70,
+        "calendar": 98
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -838,8 +922,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 57,
-        "calendar": 79
+        "working": 58,
+        "calendar": 80
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -922,8 +1006,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 88,
-        "calendar": 125
+        "working": 89,
+        "calendar": 126
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1028,8 +1112,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 74,
-        "calendar": 105
+        "working": 75,
+        "calendar": 106
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1113,8 +1197,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 94,
-        "calendar": 133
+        "working": 95,
+        "calendar": 134
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1219,8 +1303,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 24,
-        "calendar": 34
+        "working": 25,
+        "calendar": 35
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1303,8 +1387,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 153,
-        "calendar": 217
+        "working": 154,
+        "calendar": 218
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1410,8 +1494,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 162,
-        "calendar": 231
+        "working": 163,
+        "calendar": 232
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1494,8 +1578,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 54,
-        "calendar": 76
+        "working": 55,
+        "calendar": 77
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1600,8 +1684,92 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 250,
-        "calendar": 360
+        "working": 251,
+        "calendar": 361
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1696,
+      "jobNumber": "117494",
+      "projectName": "31 Wilton Place",
+      "dateReceived": "2025-09-02T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "InteriorLAB",
+      "value": 28755.91,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-04T08:34:49Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "19 Doors, 17 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "InteriorLAB"
+      ],
+      "quoteRevision": 6,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2025-09-02T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "stageEnteredAt": "2026-12-04T08:34:49Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 232324,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T08:35:22Z",
+            "completeBy": "2026-12-11",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": "crm-424331",
+            "action": "CRM event - InteriorLAB",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T11:55:38.407Z",
+            "completeBy": "2026-12-15",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 5,
+        "calendar": 7
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1717,8 +1885,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 0,
-        "calendar": 0
+        "working": 1,
+        "calendar": 1
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1802,8 +1970,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 0,
-        "calendar": 0
+        "working": 1,
+        "calendar": 1
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1877,8 +2045,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 1,
-        "calendar": 1
+        "working": 2,
+        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -1952,8 +2120,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 1,
-        "calendar": 1
+        "working": 2,
+        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2036,8 +2204,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 2,
-        "calendar": 2
+        "working": 3,
+        "calendar": 3
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2120,92 +2288,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 2,
-        "calendar": 2
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 182926,
-      "jobNumber": "117908",
-      "projectName": "Parkhead Station House",
-      "dateReceived": "2026-12-02T00:00:00.000Z",
-      "createdAt": "2026-12-02 13:51:29",
-      "companyName": "Manners Specialist Joinery",
-      "value": 35771.93,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-04T11:42:29Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "14 Doors, 9 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Manners Specialist Joinery"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-02T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-04T11:42:29Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 232329,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T11:43:22Z",
-            "completeBy": "2026-12-11",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-506112",
-            "action": "CRM Telephone Call - Manners Specialist Joinery",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-11",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 4,
-        "calendar": 6
+        "working": 3,
+        "calendar": 3
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2288,8 +2372,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 6,
-        "calendar": 8
+        "working": 7,
+        "calendar": 9
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2372,8 +2456,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 10,
-        "calendar": 14
+        "working": 11,
+        "calendar": 15
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2457,8 +2541,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 5,
-        "calendar": 7
+        "working": 6,
+        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2541,8 +2625,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 10,
-        "calendar": 14
+        "working": 11,
+        "calendar": 15
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2625,8 +2709,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 2,
-        "calendar": 2
+        "working": 3,
+        "calendar": 3
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2709,8 +2793,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 20,
-        "calendar": 28
+        "working": 21,
+        "calendar": 29
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2793,8 +2877,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 13,
-        "calendar": 17
+        "working": 14,
+        "calendar": 18
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2877,8 +2961,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 3,
-        "calendar": 3
+        "working": 4,
+        "calendar": 4
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2961,8 +3045,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 8,
-        "calendar": 10
+        "working": 9,
+        "calendar": 11
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3036,8 +3120,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 1,
-        "calendar": 1
+        "working": 2,
+        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3120,8 +3204,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 8,
-        "calendar": 10
+        "working": 9,
+        "calendar": 11
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3208,8 +3292,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 5,
-        "calendar": 7
+        "working": 6,
+        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3292,8 +3376,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 20,
-        "calendar": 28
+        "working": 21,
+        "calendar": 29
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3355,8 +3439,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 24,
-        "calendar": 34
+        "working": 25,
+        "calendar": 35
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3439,8 +3523,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 20,
-        "calendar": 28
+        "working": 21,
+        "calendar": 29
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3523,8 +3607,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 25,
-        "calendar": 35
+        "working": 26,
+        "calendar": 36
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3586,8 +3670,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 26,
-        "calendar": 36
+        "working": 27,
+        "calendar": 37
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3670,8 +3754,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 26,
-        "calendar": 36
+        "working": 27,
+        "calendar": 37
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3743,8 +3827,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 28,
-        "calendar": 38
+        "working": 29,
+        "calendar": 39
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3806,8 +3890,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 28,
-        "calendar": 38
+        "working": 29,
+        "calendar": 39
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3890,8 +3974,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 17,
-        "calendar": 23
+        "working": 18,
+        "calendar": 24
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -3974,8 +4058,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 18,
-        "calendar": 24
+        "working": 19,
+        "calendar": 25
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4037,8 +4121,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 33,
-        "calendar": 45
+        "working": 34,
+        "calendar": 46
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4121,8 +4205,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 33,
-        "calendar": 45
+        "working": 34,
+        "calendar": 46
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4205,8 +4289,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 35,
-        "calendar": 49
+        "working": 36,
+        "calendar": 50
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4289,8 +4373,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 33,
-        "calendar": 45
+        "working": 34,
+        "calendar": 46
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4375,8 +4459,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 5,
-        "calendar": 7
+        "working": 6,
+        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4448,8 +4532,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 15,
-        "calendar": 21
+        "working": 16,
+        "calendar": 22
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4511,8 +4595,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 35,
-        "calendar": 49
+        "working": 36,
+        "calendar": 50
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4595,8 +4679,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 34,
-        "calendar": 48
+        "working": 35,
+        "calendar": 49
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4658,8 +4742,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 35,
-        "calendar": 49
+        "working": 36,
+        "calendar": 50
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4742,8 +4826,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 38,
-        "calendar": 52
+        "working": 39,
+        "calendar": 53
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4828,8 +4912,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 5,
-        "calendar": 7
+        "working": 6,
+        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4912,8 +4996,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 48,
-        "calendar": 66
+        "working": 49,
+        "calendar": 67
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -4996,8 +5080,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 43,
-        "calendar": 59
+        "working": 44,
+        "calendar": 60
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5080,8 +5164,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 52,
-        "calendar": 72
+        "working": 53,
+        "calendar": 73
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5164,8 +5248,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 45,
-        "calendar": 63
+        "working": 46,
+        "calendar": 64
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5248,8 +5332,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 45,
-        "calendar": 63
+        "working": 46,
+        "calendar": 64
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5311,8 +5395,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 49,
-        "calendar": 69
+        "working": 50,
+        "calendar": 70
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5396,8 +5480,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 48,
-        "calendar": 66
+        "working": 49,
+        "calendar": 67
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5480,8 +5564,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 61,
-        "calendar": 85
+        "working": 62,
+        "calendar": 86
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5564,8 +5648,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 28,
-        "calendar": 38
+        "working": 29,
+        "calendar": 39
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5648,8 +5732,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 55,
-        "calendar": 77
+        "working": 56,
+        "calendar": 78
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5732,8 +5816,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 58,
-        "calendar": 80
+        "working": 59,
+        "calendar": 81
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5816,8 +5900,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 61,
-        "calendar": 85
+        "working": 62,
+        "calendar": 86
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5900,8 +5984,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 66,
-        "calendar": 92
+        "working": 67,
+        "calendar": 93
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5984,8 +6068,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 59,
-        "calendar": 83
+        "working": 60,
+        "calendar": 84
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6073,8 +6157,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 67,
-        "calendar": 93
+        "working": 68,
+        "calendar": 94
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6157,8 +6241,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 69,
-        "calendar": 97
+        "working": 70,
+        "calendar": 98
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6241,8 +6325,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 69,
-        "calendar": 97
+        "working": 70,
+        "calendar": 98
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6326,8 +6410,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 71,
-        "calendar": 99
+        "working": 72,
+        "calendar": 100
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6410,8 +6494,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 61,
-        "calendar": 85
+        "working": 62,
+        "calendar": 86
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6494,8 +6578,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 68,
-        "calendar": 94
+        "working": 69,
+        "calendar": 95
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6579,8 +6663,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 68,
-        "calendar": 94
+        "working": 69,
+        "calendar": 95
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6663,8 +6747,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 77,
-        "calendar": 108
+        "working": 78,
+        "calendar": 109
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6747,8 +6831,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 62,
-        "calendar": 86
+        "working": 63,
+        "calendar": 87
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6831,8 +6915,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 79,
-        "calendar": 112
+        "working": 80,
+        "calendar": 113
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6915,8 +6999,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 84,
-        "calendar": 119
+        "working": 85,
+        "calendar": 120
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -6999,8 +7083,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 62,
-        "calendar": 86
+        "working": 63,
+        "calendar": 87
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7083,8 +7167,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 87,
-        "calendar": 122
+        "working": 88,
+        "calendar": 123
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7168,8 +7252,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 91,
-        "calendar": 128
+        "working": 92,
+        "calendar": 129
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7253,8 +7337,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 43,
-        "calendar": 59
+        "working": 44,
+        "calendar": 60
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7339,8 +7423,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 5,
-        "calendar": 7
+        "working": 6,
+        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7424,8 +7508,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 92,
-        "calendar": 129
+        "working": 93,
+        "calendar": 130
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7508,8 +7592,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 97,
-        "calendar": 136
+        "working": 98,
+        "calendar": 137
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7593,8 +7677,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 101,
-        "calendar": 142
+        "working": 102,
+        "calendar": 143
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7677,8 +7761,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 107,
-        "calendar": 150
+        "working": 108,
+        "calendar": 151
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7761,8 +7845,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 85,
-        "calendar": 120
+        "working": 86,
+        "calendar": 121
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7845,8 +7929,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 112,
-        "calendar": 157
+        "working": 113,
+        "calendar": 158
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7929,8 +8013,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 3,
-        "calendar": 3
+        "working": 4,
+        "calendar": 4
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8013,8 +8097,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 107,
-        "calendar": 150
+        "working": 108,
+        "calendar": 151
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8097,8 +8181,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 122,
-        "calendar": 171
+        "working": 123,
+        "calendar": 172
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8182,8 +8266,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 122,
-        "calendar": 171
+        "working": 123,
+        "calendar": 172
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8266,8 +8350,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 139,
-        "calendar": 196
+        "working": 140,
+        "calendar": 197
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8350,8 +8434,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 143,
-        "calendar": 203
+        "working": 144,
+        "calendar": 204
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8434,8 +8518,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 145,
-        "calendar": 205
+        "working": 146,
+        "calendar": 206
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8519,8 +8603,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 142,
-        "calendar": 202
+        "working": 143,
+        "calendar": 203
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8603,8 +8687,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 87,
-        "calendar": 122
+        "working": 88,
+        "calendar": 123
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8688,8 +8772,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 160,
-        "calendar": 227
+        "working": 161,
+        "calendar": 228
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8772,8 +8856,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 54,
-        "calendar": 76
+        "working": 55,
+        "calendar": 77
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8856,8 +8940,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 159,
-        "calendar": 226
+        "working": 160,
+        "calendar": 227
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -8941,8 +9025,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 169,
-        "calendar": 240
+        "working": 170,
+        "calendar": 241
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9036,8 +9120,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 12,
-        "calendar": 16
+        "working": 13,
+        "calendar": 17
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9120,8 +9204,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 175,
-        "calendar": 252
+        "working": 176,
+        "calendar": 253
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9206,8 +9290,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 42,
-        "calendar": 58
+        "working": 43,
+        "calendar": 59
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9290,8 +9374,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 179,
-        "calendar": 258
+        "working": 180,
+        "calendar": 259
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9374,8 +9458,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 81,
-        "calendar": 114
+        "working": 82,
+        "calendar": 115
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9461,8 +9545,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 91,
-        "calendar": 128
+        "working": 92,
+        "calendar": 129
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9545,8 +9629,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 103,
-        "calendar": 146
+        "working": 104,
+        "calendar": 147
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9629,8 +9713,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 12,
-        "calendar": 16
+        "working": 13,
+        "calendar": 17
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9713,8 +9797,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 9,
-        "calendar": 13
+        "working": 10,
+        "calendar": 14
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9797,8 +9881,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 146,
-        "calendar": 206
+        "working": 147,
+        "calendar": 207
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9881,8 +9965,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 199,
-        "calendar": 286
+        "working": 200,
+        "calendar": 287
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -9966,8 +10050,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 165,
-        "calendar": 234
+        "working": 166,
+        "calendar": 235
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10051,8 +10135,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 198,
-        "calendar": 283
+        "working": 199,
+        "calendar": 284
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10135,8 +10219,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 203,
-        "calendar": 290
+        "working": 204,
+        "calendar": 291
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10219,8 +10303,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 205,
-        "calendar": 294
+        "working": 206,
+        "calendar": 295
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10303,8 +10387,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 147,
-        "calendar": 209
+        "working": 148,
+        "calendar": 210
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10387,8 +10471,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 195,
-        "calendar": 280
+        "working": 196,
+        "calendar": 281
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10471,8 +10555,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 192,
-        "calendar": 275
+        "working": 193,
+        "calendar": 276
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10555,8 +10639,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 213,
-        "calendar": 304
+        "working": 214,
+        "calendar": 305
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10639,8 +10723,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 217,
-        "calendar": 310
+        "working": 218,
+        "calendar": 311
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10728,8 +10812,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 29,
-        "calendar": 41
+        "working": 30,
+        "calendar": 42
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10812,8 +10896,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 165,
-        "calendar": 234
+        "working": 166,
+        "calendar": 235
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10896,8 +10980,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 237,
-        "calendar": 338
+        "working": 238,
+        "calendar": 339
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -10980,8 +11064,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 260,
-        "calendar": 374
+        "working": 261,
+        "calendar": 375
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11064,8 +11148,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 58,
-        "calendar": 80
+        "working": 59,
+        "calendar": 81
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11148,8 +11232,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 272,
-        "calendar": 392
+        "working": 273,
+        "calendar": 393
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11232,8 +11316,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 285,
-        "calendar": 409
+        "working": 286,
+        "calendar": 410
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11316,92 +11400,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 323,
-        "calendar": 463
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1696,
-      "jobNumber": "117494",
-      "projectName": "31 Wilton Place",
-      "dateReceived": "2025-09-02T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "InteriorLAB",
-      "value": 28755.91,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-04T08:34:49Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "19 Doors, 17 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "InteriorLAB"
-      ],
-      "quoteRevision": 6,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2025-09-02T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "stageEnteredAt": "2026-12-04T08:34:49Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 232324,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T08:35:22Z",
-            "completeBy": "2026-12-11",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-424331",
-            "action": "CRM event - InteriorLAB",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T11:55:38.407Z",
-            "completeBy": "2026-12-15",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 4,
-        "calendar": 6
+        "working": 324,
+        "calendar": 464
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11484,8 +11484,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 333,
-        "calendar": 478
+        "working": 334,
+        "calendar": 479
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11568,8 +11568,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 336,
-        "calendar": 483
+        "working": 337,
+        "calendar": 484
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11653,8 +11653,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 195,
-        "calendar": 280
+        "working": 196,
+        "calendar": 281
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11738,8 +11738,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 323,
-        "calendar": 463
+        "working": 324,
+        "calendar": 464
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11822,8 +11822,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 390,
-        "calendar": 559
+        "working": 391,
+        "calendar": 560
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11906,8 +11906,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 62,
-        "calendar": 86
+        "working": 63,
+        "calendar": 87
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -11990,8 +11990,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 411,
-        "calendar": 590
+        "working": 412,
+        "calendar": 591
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12075,8 +12075,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 421,
-        "calendar": 608
+        "working": 422,
+        "calendar": 609
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12159,8 +12159,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 445,
-        "calendar": 640
+        "working": 446,
+        "calendar": 641
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12243,8 +12243,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 270,
-        "calendar": 388
+        "working": 271,
+        "calendar": 389
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12327,8 +12327,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 26,
-        "calendar": 36
+        "working": 27,
+        "calendar": 37
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12412,8 +12412,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 160,
-        "calendar": 227
+        "working": 161,
+        "calendar": 228
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12496,8 +12496,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 548,
-        "calendar": 790
+        "working": 549,
+        "calendar": 791
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12580,8 +12580,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 2,
-        "calendar": 2
+        "working": 3,
+        "calendar": 3
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12664,8 +12664,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 1,
-        "calendar": 1
+        "working": 2,
+        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12737,8 +12737,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 2,
-        "calendar": 2
+        "working": 3,
+        "calendar": 3
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12800,8 +12800,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 1,
-        "calendar": 1
+        "working": 2,
+        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12863,8 +12863,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 1,
-        "calendar": 1
+        "working": 2,
+        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12926,8 +12926,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 0,
-        "calendar": 0
+        "working": 1,
+        "calendar": 1
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12989,8 +12989,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 44,
-        "calendar": 62
+        "working": 45,
+        "calendar": 63
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13052,8 +13052,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 19,
-        "calendar": 27
+        "working": 20,
+        "calendar": 28
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13136,8 +13136,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 42,
-        "calendar": 58
+        "working": 43,
+        "calendar": 59
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13209,8 +13209,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 20,
-        "calendar": 28
+        "working": 21,
+        "calendar": 29
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13272,8 +13272,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 85,
-        "calendar": 120
+        "working": 86,
+        "calendar": 121
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13335,8 +13335,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 18,
-        "calendar": 24
+        "working": 19,
+        "calendar": 25
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13405,23 +13405,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 60,
+          "totalDays": 61,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 60,
-          "totalCalDays": 84,
+          "activeDays": 61,
+          "totalCalDays": 85,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 84,
+          "activeCalDays": 85,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 56,
+          "waitingOnClientDays": 57,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Waiting Client Response",
           "since": "2026-10-14",
-          "days": 41,
-          "calDays": 57
+          "days": 42,
+          "calDays": 58
         },
         "stays": [
           {
@@ -13437,26 +13437,26 @@
             "position": "T",
             "from": "2026-10-14",
             "to": null,
-            "days": 41,
-            "calDays": 57
+            "days": 42,
+            "calDays": 58
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 60,
-          "calDays": 84
+          "days": 61,
+          "calDays": 85
         }
       },
       "jobTimes": {
         "depositPaid": "2025-10-03",
         "until": null,
-        "days": 301,
-        "calDays": 433
+        "days": 302,
+        "calDays": 434
       },
       "stageDays": {
-        "working": 60,
-        "calendar": 84
+        "working": 61,
+        "calendar": 85
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13548,23 +13548,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 12,
+          "totalDays": 13,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 12,
-          "totalCalDays": 16,
+          "activeDays": 13,
+          "totalCalDays": 17,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 16,
-          "waitingOnUsDays": 8,
+          "activeCalDays": 17,
+          "waitingOnUsDays": 9,
           "waitingOnClientDays": 4,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Signed off into Production",
           "since": "2026-12-07",
-          "days": 3,
-          "calDays": 3
+          "days": 4,
+          "calDays": 4
         },
         "stays": [
           {
@@ -13612,26 +13612,26 @@
             "position": "U",
             "from": "2026-12-07",
             "to": null,
-            "days": 3,
-            "calDays": 3
+            "days": 4,
+            "calDays": 4
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 12,
-          "calDays": 16
+          "days": 13,
+          "calDays": 17
         }
       },
       "jobTimes": {
         "depositPaid": "2024-10-29",
         "until": null,
-        "days": 536,
-        "calDays": 772
+        "days": 537,
+        "calDays": 773
       },
       "stageDays": {
-        "working": 12,
-        "calendar": 16
+        "working": 13,
+        "calendar": 17
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13700,23 +13700,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 252,
+          "totalDays": 253,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 252,
-          "totalCalDays": 364,
+          "activeDays": 253,
+          "totalCalDays": 365,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 364,
+          "activeCalDays": 365,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 184,
+          "waitingOnClientDays": 185,
           "holdsKnown": false
         },
         "currentStatus": {
           "name": "Revised drawings sent [1]",
           "since": "2026-03-20",
-          "days": 184,
-          "calDays": 265
+          "days": 185,
+          "calDays": 266
         },
         "stays": [
           {
@@ -13724,26 +13724,26 @@
             "position": "T",
             "from": "2026-03-20",
             "to": null,
-            "days": 184,
-            "calDays": 265
+            "days": 185,
+            "calDays": 266
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 252,
-          "calDays": 364
+          "days": 253,
+          "calDays": 365
         }
       },
       "jobTimes": {
         "depositPaid": "2024-02-29",
         "until": null,
-        "days": 704,
-        "calDays": 1015
+        "days": 705,
+        "calDays": 1016
       },
       "stageDays": {
-        "working": 252,
-        "calendar": 364
+        "working": 253,
+        "calendar": 365
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13812,23 +13812,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 264,
+          "totalDays": 265,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 264,
-          "totalCalDays": 380,
+          "activeDays": 265,
+          "totalCalDays": 381,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 380,
+          "activeCalDays": 381,
           "waitingOnUsDays": 6,
-          "waitingOnClientDays": 126,
+          "waitingOnClientDays": 127,
           "holdsKnown": false
         },
         "currentStatus": {
           "name": "Revised drawings sent [5]",
           "since": "2026-11-23",
-          "days": 13,
-          "calDays": 17
+          "days": 14,
+          "calDays": 18
         },
         "stays": [
           {
@@ -13908,26 +13908,26 @@
             "position": "T",
             "from": "2026-11-23",
             "to": null,
-            "days": 13,
-            "calDays": 17
+            "days": 14,
+            "calDays": 18
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 264,
-          "calDays": 380
+          "days": 265,
+          "calDays": 381
         }
       },
       "jobTimes": {
         "depositPaid": "2024-02-29",
         "until": null,
-        "days": 704,
-        "calDays": 1015
+        "days": 705,
+        "calDays": 1016
       },
       "stageDays": {
-        "working": 264,
-        "calendar": 380
+        "working": 265,
+        "calendar": 381
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -13996,23 +13996,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 100,
-          "onHoldClientDays": 87,
+          "totalDays": 101,
+          "onHoldClientDays": 88,
           "onHoldLongdenDays": 0,
           "activeDays": 13,
-          "totalCalDays": 141,
-          "onHoldClientCalDays": 122,
+          "totalCalDays": 142,
+          "onHoldClientCalDays": 123,
           "onHoldLongdenCalDays": 0,
           "activeCalDays": 19,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 87,
+          "waitingOnClientDays": 88,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "On Hold Client",
           "since": "2026-08-10",
-          "days": 87,
-          "calDays": 122
+          "days": 88,
+          "calDays": 123
         },
         "stays": [
           {
@@ -14020,26 +14020,26 @@
             "position": "T",
             "from": "2026-08-10",
             "to": null,
-            "days": 87,
-            "calDays": 122
+            "days": 88,
+            "calDays": 123
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 100,
-          "calDays": 141
+          "days": 101,
+          "calDays": 142
         }
       },
       "jobTimes": {
         "depositPaid": "2025-02-14",
         "until": null,
-        "days": 461,
-        "calDays": 664
+        "days": 462,
+        "calDays": 665
       },
       "stageDays": {
-        "working": 100,
-        "calendar": 141
+        "working": 101,
+        "calendar": 142
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -14108,23 +14108,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 10,
+          "totalDays": 11,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 10,
-          "totalCalDays": 14,
+          "activeDays": 11,
+          "totalCalDays": 15,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 14,
+          "activeCalDays": 15,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 8,
+          "waitingOnClientDays": 9,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Initial RFI Sent",
           "since": "2026-11-30",
-          "days": 8,
-          "calDays": 10
+          "days": 9,
+          "calDays": 11
         },
         "stays": [
           {
@@ -14132,26 +14132,26 @@
             "position": "T",
             "from": "2026-11-30",
             "to": null,
-            "days": 8,
-            "calDays": 10
+            "days": 9,
+            "calDays": 11
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 10,
-          "calDays": 14
+          "days": 11,
+          "calDays": 15
         }
       },
       "jobTimes": {
         "depositPaid": "2025-03-17",
         "until": null,
-        "days": 440,
-        "calDays": 633
+        "days": 441,
+        "calDays": 634
       },
       "stageDays": {
-        "working": 10,
-        "calendar": 14
+        "working": 11,
+        "calendar": 15
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -14220,23 +14220,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 250,
-          "onHoldClientDays": 218,
+          "totalDays": 251,
+          "onHoldClientDays": 219,
           "onHoldLongdenDays": 0,
           "activeDays": 32,
-          "totalCalDays": 360,
-          "onHoldClientCalDays": 311,
+          "totalCalDays": 361,
+          "onHoldClientCalDays": 312,
           "onHoldLongdenCalDays": 0,
           "activeCalDays": 49,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 218,
+          "waitingOnClientDays": 219,
           "holdsKnown": false
         },
         "currentStatus": {
           "name": "On Hold Client",
           "since": "2026-02-02",
-          "days": 218,
-          "calDays": 311
+          "days": 219,
+          "calDays": 312
         },
         "stays": [
           {
@@ -14244,26 +14244,26 @@
             "position": "T",
             "from": "2026-02-02",
             "to": null,
-            "days": 218,
-            "calDays": 311
+            "days": 219,
+            "calDays": 312
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 250,
-          "calDays": 360
+          "days": 251,
+          "calDays": 361
         }
       },
       "jobTimes": {
         "depositPaid": "2025-06-05",
         "until": null,
-        "days": 386,
-        "calDays": 553
+        "days": 387,
+        "calDays": 554
       },
       "stageDays": {
-        "working": 250,
-        "calendar": 360
+        "working": 251,
+        "calendar": 361
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -14332,23 +14332,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 50,
+          "totalDays": 51,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 50,
-          "totalCalDays": 70,
+          "activeDays": 51,
+          "totalCalDays": 71,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 70,
+          "activeCalDays": 71,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 49,
+          "waitingOnClientDays": 50,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Pricing sent",
           "since": "2026-10-02",
-          "days": 49,
-          "calDays": 69
+          "days": 50,
+          "calDays": 70
         },
         "stays": [
           {
@@ -14356,26 +14356,26 @@
             "position": "T",
             "from": "2026-10-02",
             "to": null,
-            "days": 49,
-            "calDays": 69
+            "days": 50,
+            "calDays": 70
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 50,
-          "calDays": 70
+          "days": 51,
+          "calDays": 71
         }
       },
       "jobTimes": {
         "depositPaid": "2025-07-07",
         "until": null,
-        "days": 364,
-        "calDays": 521
+        "days": 365,
+        "calDays": 522
       },
       "stageDays": {
-        "working": 50,
-        "calendar": 70
+        "working": 51,
+        "calendar": 71
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -14444,23 +14444,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 352,
-          "onHoldClientDays": 6,
+          "totalDays": 353,
+          "onHoldClientDays": 7,
           "onHoldLongdenDays": 0,
           "activeDays": 346,
-          "totalCalDays": 505,
-          "onHoldClientCalDays": 8,
+          "totalCalDays": 506,
+          "onHoldClientCalDays": 9,
           "onHoldLongdenCalDays": 0,
           "activeCalDays": 497,
           "waitingOnUsDays": 30,
-          "waitingOnClientDays": 167,
+          "waitingOnClientDays": 168,
           "holdsKnown": false
         },
         "currentStatus": {
           "name": "Waiting Client Response",
           "since": "2026-12-08",
-          "days": 2,
-          "calDays": 2
+          "days": 3,
+          "calDays": 3
         },
         "stays": [
           {
@@ -14572,26 +14572,26 @@
             "position": "T",
             "from": "2026-12-08",
             "to": null,
-            "days": 2,
-            "calDays": 2
+            "days": 3,
+            "calDays": 3
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 352,
-          "calDays": 505
+          "days": 353,
+          "calDays": 506
         }
       },
       "jobTimes": {
         "depositPaid": "2025-07-11",
         "until": null,
-        "days": 360,
-        "calDays": 517
+        "days": 361,
+        "calDays": 518
       },
       "stageDays": {
-        "working": 352,
-        "calendar": 505
+        "working": 353,
+        "calendar": 506
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -14660,14 +14660,14 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 92,
+          "totalDays": 93,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 92,
-          "totalCalDays": 129,
+          "activeDays": 93,
+          "totalCalDays": 130,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 129,
+          "activeCalDays": 130,
           "waitingOnUsDays": 0,
           "waitingOnClientDays": 0,
           "holdsKnown": true
@@ -14677,19 +14677,19 @@
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 92,
-          "calDays": 129
+          "days": 93,
+          "calDays": 130
         }
       },
       "jobTimes": {
         "depositPaid": "2025-08-21",
         "until": null,
-        "days": 331,
-        "calDays": 476
+        "days": 332,
+        "calDays": 477
       },
       "stageDays": {
-        "working": 92,
-        "calendar": 129
+        "working": 93,
+        "calendar": 130
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -14770,14 +14770,14 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 42,
+          "totalDays": 43,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 42,
-          "totalCalDays": 58,
+          "activeDays": 43,
+          "totalCalDays": 59,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 58,
+          "activeCalDays": 59,
           "waitingOnUsDays": 0,
           "waitingOnClientDays": 0,
           "holdsKnown": true
@@ -14787,19 +14787,19 @@
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 42,
-          "calDays": 58
+          "days": 43,
+          "calDays": 59
         }
       },
       "jobTimes": {
         "depositPaid": "2025-08-21",
         "until": null,
-        "days": 331,
-        "calDays": 476
+        "days": 332,
+        "calDays": 477
       },
       "stageDays": {
-        "working": 42,
-        "calendar": 58
+        "working": 43,
+        "calendar": 59
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -14868,23 +14868,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 249,
+          "totalDays": 250,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 249,
-          "totalCalDays": 359,
+          "activeDays": 250,
+          "totalCalDays": 360,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 359,
-          "waitingOnUsDays": 102,
+          "activeCalDays": 360,
+          "waitingOnUsDays": 103,
           "waitingOnClientDays": 115,
           "holdsKnown": false
         },
         "currentStatus": {
           "name": "Pre-release handover meeting",
           "since": "2026-12-09",
-          "days": 1,
-          "calDays": 1
+          "days": 2,
+          "calDays": 2
         },
         "stays": [
           {
@@ -14940,26 +14940,26 @@
             "position": "U",
             "from": "2026-12-09",
             "to": null,
-            "days": 1,
-            "calDays": 1
+            "days": 2,
+            "calDays": 2
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 249,
-          "calDays": 359
+          "days": 250,
+          "calDays": 360
         }
       },
       "jobTimes": {
         "depositPaid": "2025-12-04",
         "until": null,
-        "days": 257,
-        "calDays": 371
+        "days": 258,
+        "calDays": 372
       },
       "stageDays": {
-        "working": 249,
-        "calendar": 359
+        "working": 250,
+        "calendar": 360
       },
       "invoiceMarker": "Due",
       "paymentMarker": null,
@@ -15033,23 +15033,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 75,
-          "onHoldClientDays": 75,
+          "totalDays": 76,
+          "onHoldClientDays": 76,
           "onHoldLongdenDays": 0,
           "activeDays": 0,
-          "totalCalDays": 106,
-          "onHoldClientCalDays": 106,
+          "totalCalDays": 107,
+          "onHoldClientCalDays": 107,
           "onHoldLongdenCalDays": 0,
           "activeCalDays": 0,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 75,
+          "waitingOnClientDays": 76,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "On Hold Client",
           "since": "2026-08-26",
-          "days": 75,
-          "calDays": 106
+          "days": 76,
+          "calDays": 107
         },
         "stays": [
           {
@@ -15057,26 +15057,26 @@
             "position": "T",
             "from": "2026-08-26",
             "to": null,
-            "days": 75,
-            "calDays": 106
+            "days": 76,
+            "calDays": 107
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 75,
-          "calDays": 106
+          "days": 76,
+          "calDays": 107
         }
       },
       "jobTimes": {
         "depositPaid": "2026-01-29",
         "until": null,
-        "days": 220,
-        "calDays": 315
+        "days": 221,
+        "calDays": 316
       },
       "stageDays": {
-        "working": 75,
-        "calendar": 106
+        "working": 76,
+        "calendar": 107
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -15145,23 +15145,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 112,
+          "totalDays": 113,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 32,
-          "activeDays": 80,
-          "totalCalDays": 157,
+          "activeDays": 81,
+          "totalCalDays": 158,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 44,
-          "activeCalDays": 113,
+          "activeCalDays": 114,
           "waitingOnUsDays": 42,
-          "waitingOnClientDays": 64,
+          "waitingOnClientDays": 65,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Design Query Client",
           "since": "2026-11-30",
-          "days": 8,
-          "calDays": 10
+          "days": 9,
+          "calDays": 11
         },
         "stays": [
           {
@@ -15201,26 +15201,26 @@
             "position": "T",
             "from": "2026-11-30",
             "to": null,
-            "days": 8,
-            "calDays": 10
+            "days": 9,
+            "calDays": 11
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 112,
-          "calDays": 157
+          "days": 113,
+          "calDays": 158
         }
       },
       "jobTimes": {
         "depositPaid": "2026-03-03",
         "until": null,
-        "days": 197,
-        "calDays": 282
+        "days": 198,
+        "calDays": 283
       },
       "stageDays": {
-        "working": 112,
-        "calendar": 157
+        "working": 113,
+        "calendar": 158
       },
       "invoiceMarker": "Due",
       "paymentMarker": null,
@@ -15294,23 +15294,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 128,
+          "totalDays": 129,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 128,
-          "totalCalDays": 181,
+          "activeDays": 129,
+          "totalCalDays": 182,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 181,
+          "activeCalDays": 182,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 127,
+          "waitingOnClientDays": 128,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Waiting Client Response",
           "since": "2026-11-10",
-          "days": 22,
-          "calDays": 30
+          "days": 23,
+          "calDays": 31
         },
         "stays": [
           {
@@ -15358,26 +15358,26 @@
             "position": "T",
             "from": "2026-11-10",
             "to": null,
-            "days": 22,
-            "calDays": 30
+            "days": 23,
+            "calDays": 31
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 128,
-          "calDays": 181
+          "days": 129,
+          "calDays": 182
         }
       },
       "jobTimes": {
         "depositPaid": "2026-06-12",
         "until": null,
-        "days": 128,
-        "calDays": 181
+        "days": 129,
+        "calDays": 182
       },
       "stageDays": {
-        "working": 128,
-        "calendar": 181
+        "working": 129,
+        "calendar": 182
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -15451,23 +15451,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 120,
+          "totalDays": 121,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 120,
-          "totalCalDays": 169,
+          "activeDays": 121,
+          "totalCalDays": 170,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 169,
+          "activeCalDays": 170,
           "waitingOnUsDays": 2,
-          "waitingOnClientDays": 115,
+          "waitingOnClientDays": 116,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Revised drawings sent [1]",
           "since": "2026-11-03",
-          "days": 27,
-          "calDays": 37
+          "days": 28,
+          "calDays": 38
         },
         "stays": [
           {
@@ -15539,26 +15539,26 @@
             "position": "T",
             "from": "2026-11-03",
             "to": null,
-            "days": 27,
-            "calDays": 37
+            "days": 28,
+            "calDays": 38
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 120,
-          "calDays": 169
+          "days": 121,
+          "calDays": 170
         }
       },
       "jobTimes": {
         "depositPaid": "2026-06-25",
         "until": null,
-        "days": 119,
-        "calDays": 168
+        "days": 120,
+        "calDays": 169
       },
       "stageDays": {
-        "working": 120,
-        "calendar": 169
+        "working": 121,
+        "calendar": 170
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -15627,23 +15627,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 7,
+          "totalDays": 8,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 7,
-          "totalCalDays": 9,
+          "activeDays": 8,
+          "totalCalDays": 10,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 9,
+          "activeCalDays": 10,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 7,
+          "waitingOnClientDays": 8,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Design Query Client",
           "since": "2026-12-01",
-          "days": 7,
-          "calDays": 9
+          "days": 8,
+          "calDays": 10
         },
         "stays": [
           {
@@ -15651,26 +15651,26 @@
             "position": "T",
             "from": "2026-12-01",
             "to": null,
-            "days": 7,
-            "calDays": 9
+            "days": 8,
+            "calDays": 10
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 7,
-          "calDays": 9
+          "days": 8,
+          "calDays": 10
         }
       },
       "jobTimes": {
         "depositPaid": "2026-08-06",
         "until": null,
-        "days": 89,
-        "calDays": 126
+        "days": 90,
+        "calDays": 127
       },
       "stageDays": {
-        "working": 7,
-        "calendar": 9
+        "working": 8,
+        "calendar": 10
       },
       "invoiceMarker": "Due",
       "paymentMarker": null
@@ -15739,23 +15739,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 89,
+          "totalDays": 90,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 89,
-          "totalCalDays": 126,
+          "activeDays": 90,
+          "totalCalDays": 127,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 126,
-          "waitingOnUsDays": 17,
+          "activeCalDays": 127,
+          "waitingOnUsDays": 18,
           "waitingOnClientDays": 68,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Signed off into Production",
           "since": "2026-12-01",
-          "days": 7,
-          "calDays": 9
+          "days": 8,
+          "calDays": 10
         },
         "stays": [
           {
@@ -15891,26 +15891,26 @@
             "position": "U",
             "from": "2026-12-01",
             "to": null,
-            "days": 7,
-            "calDays": 9
+            "days": 8,
+            "calDays": 10
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 89,
-          "calDays": 126
+          "days": 90,
+          "calDays": 127
         }
       },
       "jobTimes": {
         "depositPaid": "2026-08-06",
         "until": null,
-        "days": 89,
-        "calDays": 126
+        "days": 90,
+        "calDays": 127
       },
       "stageDays": {
-        "working": 89,
-        "calendar": 126
+        "working": 90,
+        "calendar": 127
       },
       "invoiceMarker": "Due",
       "paymentMarker": null
@@ -15979,23 +15979,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 23,
+          "totalDays": 24,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 23,
-          "totalCalDays": 31,
+          "activeDays": 24,
+          "totalCalDays": 32,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 31,
+          "activeCalDays": 32,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 23,
+          "waitingOnClientDays": 24,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Waiting Client Response",
           "since": "2026-11-09",
-          "days": 23,
-          "calDays": 31
+          "days": 24,
+          "calDays": 32
         },
         "stays": [
           {
@@ -16003,26 +16003,26 @@
             "position": "T",
             "from": "2026-11-09",
             "to": null,
-            "days": 23,
-            "calDays": 31
+            "days": 24,
+            "calDays": 32
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 23,
-          "calDays": 31
+          "days": 24,
+          "calDays": 32
         }
       },
       "jobTimes": {
         "depositPaid": "2026-09-07",
         "until": null,
-        "days": 68,
-        "calDays": 94
+        "days": 69,
+        "calDays": 95
       },
       "stageDays": {
-        "working": 23,
-        "calendar": 31
+        "working": 24,
+        "calendar": 32
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -16091,23 +16091,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 56,
+          "totalDays": 57,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 56,
-          "totalCalDays": 78,
+          "activeDays": 57,
+          "totalCalDays": 79,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 78,
+          "activeCalDays": 79,
           "waitingOnUsDays": 5,
-          "waitingOnClientDays": 51,
+          "waitingOnClientDays": 52,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Design Query Client",
           "since": "2026-12-10",
-          "days": 0,
-          "calDays": 0
+          "days": 1,
+          "calDays": 1
         },
         "stays": [
           {
@@ -16219,26 +16219,26 @@
             "position": "T",
             "from": "2026-12-10",
             "to": null,
-            "days": 0,
-            "calDays": 0
+            "days": 1,
+            "calDays": 1
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 56,
-          "calDays": 78
+          "days": 57,
+          "calDays": 79
         }
       },
       "jobTimes": {
         "depositPaid": "2026-09-22",
         "until": null,
-        "days": 57,
-        "calDays": 79
+        "days": 58,
+        "calDays": 80
       },
       "stageDays": {
-        "working": 56,
-        "calendar": 78
+        "working": 57,
+        "calendar": 79
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -16307,23 +16307,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 51,
+          "totalDays": 52,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 51,
-          "totalCalDays": 71,
+          "activeDays": 52,
+          "totalCalDays": 72,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 71,
+          "activeCalDays": 72,
           "waitingOnUsDays": 8,
-          "waitingOnClientDays": 43,
+          "waitingOnClientDays": 44,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Rev A Drawing sent",
           "since": "2026-11-17",
-          "days": 17,
-          "calDays": 23
+          "days": 18,
+          "calDays": 24
         },
         "stays": [
           {
@@ -16419,26 +16419,26 @@
             "position": "T",
             "from": "2026-11-17",
             "to": null,
-            "days": 17,
-            "calDays": 23
+            "days": 18,
+            "calDays": 24
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 51,
-          "calDays": 71
+          "days": 52,
+          "calDays": 72
         }
       },
       "jobTimes": {
         "depositPaid": "2026-09-25",
         "until": null,
-        "days": 54,
-        "calDays": 76
+        "days": 55,
+        "calDays": 77
       },
       "stageDays": {
-        "working": 51,
-        "calendar": 71
+        "working": 52,
+        "calendar": 72
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -16512,23 +16512,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 35,
+          "totalDays": 36,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 35,
-          "totalCalDays": 49,
+          "activeDays": 36,
+          "totalCalDays": 50,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 49,
+          "activeCalDays": 50,
           "waitingOnUsDays": 0,
-          "waitingOnClientDays": 35,
+          "waitingOnClientDays": 36,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Rev A Drawing sent",
           "since": "2026-10-29",
-          "days": 30,
-          "calDays": 42
+          "days": 31,
+          "calDays": 43
         },
         "stays": [
           {
@@ -16552,26 +16552,26 @@
             "position": "T",
             "from": "2026-10-29",
             "to": null,
-            "days": 30,
-            "calDays": 42
+            "days": 31,
+            "calDays": 43
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 35,
-          "calDays": 49
+          "days": 36,
+          "calDays": 50
         }
       },
       "jobTimes": {
         "depositPaid": "2026-10-19",
         "until": null,
-        "days": 38,
-        "calDays": 52
+        "days": 39,
+        "calDays": 53
       },
       "stageDays": {
-        "working": 35,
-        "calendar": 49
+        "working": 36,
+        "calendar": 50
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -16640,23 +16640,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 25,
+          "totalDays": 26,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 25,
-          "totalCalDays": 35,
+          "activeDays": 26,
+          "totalCalDays": 36,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 35,
+          "activeCalDays": 36,
           "waitingOnUsDays": 5,
-          "waitingOnClientDays": 20,
+          "waitingOnClientDays": 21,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Rev A Drawing sent",
           "since": "2026-11-19",
-          "days": 15,
-          "calDays": 21
+          "days": 16,
+          "calDays": 22
         },
         "stays": [
           {
@@ -16696,26 +16696,26 @@
             "position": "T",
             "from": "2026-11-19",
             "to": null,
-            "days": 15,
-            "calDays": 21
+            "days": 16,
+            "calDays": 22
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 25,
-          "calDays": 35
+          "days": 26,
+          "calDays": 36
         }
       },
       "jobTimes": {
         "depositPaid": "2026-10-30",
         "until": null,
-        "days": 29,
-        "calDays": 41
+        "days": 30,
+        "calDays": 42
       },
       "stageDays": {
-        "working": 25,
-        "calendar": 35
+        "working": 26,
+        "calendar": 36
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -16784,23 +16784,23 @@
         "scheduling": {
           "released": null,
           "running": true,
-          "totalDays": 26,
+          "totalDays": 27,
           "onHoldClientDays": 0,
           "onHoldLongdenDays": 0,
-          "activeDays": 26,
-          "totalCalDays": 36,
+          "activeDays": 27,
+          "totalCalDays": 37,
           "onHoldClientCalDays": 0,
           "onHoldLongdenCalDays": 0,
-          "activeCalDays": 36,
+          "activeCalDays": 37,
           "waitingOnUsDays": 9,
-          "waitingOnClientDays": 17,
+          "waitingOnClientDays": 18,
           "holdsKnown": true
         },
         "currentStatus": {
           "name": "Rev A Drawing sent",
           "since": "2026-12-08",
-          "days": 2,
-          "calDays": 2
+          "days": 3,
+          "calDays": 3
         },
         "stays": [
           {
@@ -16864,26 +16864,26 @@
             "position": "T",
             "from": "2026-12-08",
             "to": null,
-            "days": 2,
-            "calDays": 2
+            "days": 3,
+            "calDays": 3
           }
         ],
         "withUs": {
           "until": null,
           "how": "running",
-          "days": 26,
-          "calDays": 36
+          "days": 27,
+          "calDays": 37
         }
       },
       "jobTimes": {
         "depositPaid": "2026-10-30",
         "until": null,
-        "days": 29,
-        "calDays": 41
+        "days": 30,
+        "calDays": 42
       },
       "stageDays": {
-        "working": 26,
-        "calendar": 36
+        "working": 27,
+        "calendar": 37
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -16956,8 +16956,8 @@
       "jobTimes": {
         "depositPaid": "2026-12-10",
         "until": null,
-        "days": 0,
-        "calDays": 0
+        "days": 1,
+        "calDays": 1
       },
       "stageDays": null,
       "invoiceMarker": null,
@@ -17019,8 +17019,8 @@
       "jobTimes": {
         "depositPaid": "2026-12-03",
         "until": null,
-        "days": 5,
-        "calDays": 7
+        "days": 6,
+        "calDays": 8
       },
       "stageDays": null,
       "invoiceMarker": "Due",
@@ -17082,8 +17082,8 @@
       "jobTimes": {
         "depositPaid": "2026-12-04",
         "until": null,
-        "days": 4,
-        "calDays": 6
+        "days": 5,
+        "calDays": 7
       },
       "stageDays": null,
       "invoiceMarker": null,
@@ -17145,8 +17145,8 @@
       "jobTimes": {
         "depositPaid": "2026-12-08",
         "until": null,
-        "days": 2,
-        "calDays": 2
+        "days": 3,
+        "calDays": 3
       },
       "stageDays": null,
       "invoiceMarker": null,
@@ -17230,8 +17230,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 1,
-        "calendar": 1
+        "working": 2,
+        "calendar": 2
       },
       "invoiceMarker": "Overdue",
       "paymentMarker": null
@@ -17304,8 +17304,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 2,
-        "calendar": 2
+        "working": 3,
+        "calendar": 3
       },
       "invoiceMarker": "Overdue",
       "paymentMarker": null
@@ -17388,8 +17388,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 3,
-        "calendar": 3
+        "working": 4,
+        "calendar": 4
       },
       "invoiceMarker": "Overdue",
       "paymentMarker": null
@@ -17459,8 +17459,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 84,
-        "calendar": 119
+        "working": 85,
+        "calendar": 120
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -17558,8 +17558,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 75,
-        "calendar": 106
+        "working": 76,
+        "calendar": 107
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -17662,8 +17662,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 36,
-        "calendar": 50
+        "working": 37,
+        "calendar": 51
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -17761,8 +17761,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 24,
-        "calendar": 34
+        "working": 25,
+        "calendar": 35
       },
       "invoiceMarker": "Due",
       "paymentMarker": null,
@@ -17921,8 +17921,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 13,
-        "calendar": 17
+        "working": 14,
+        "calendar": 18
       },
       "invoiceMarker": "Due",
       "paymentMarker": null,
@@ -18081,8 +18081,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 11,
-        "calendar": 15
+        "working": 12,
+        "calendar": 16
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -18180,8 +18180,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 10,
-        "calendar": 14
+        "working": 11,
+        "calendar": 15
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -18279,8 +18279,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 9,
-        "calendar": 13
+        "working": 10,
+        "calendar": 14
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -18378,8 +18378,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 7,
-        "calendar": 9
+        "working": 8,
+        "calendar": 10
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -18477,8 +18477,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 5,
-        "calendar": 7
+        "working": 6,
+        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -18570,6 +18570,116 @@
             "completeBy": "2026-12-10",
             "kind": "task",
             "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 6,
+        "calendar": 8
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null,
+      "cnc": {
+        "status": "todo",
+        "statusLabel": "To do",
+        "waitingOn": null,
+        "waitingOnLabel": null,
+        "note": "",
+        "keeps": null,
+        "keepsLabel": null,
+        "frames": null,
+        "doors": null,
+        "curves": null,
+        "templates": null,
+        "ironmongery": "",
+        "actionId": null,
+        "waitingBy": null,
+        "waitingSince": null,
+        "doneAt": null,
+        "doneBy": null,
+        "updatedAt": null,
+        "updatedBy": null,
+        "samples": null,
+        "samplesLabel": null,
+        "samplesNote": "",
+        "samplesAt": null,
+        "samplesBy": null,
+        "early": false,
+        "cutters": null
+      }
+    },
+    {
+      "projectId": 1932,
+      "jobNumber": "117730",
+      "projectName": "12A St Vincent Street",
+      "dateReceived": "2026-05-17T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Invicta Construction Ltd",
+      "value": 12200.31,
+      "phaseStatus": "Planning Pool",
+      "drawingRevision": "D",
+      "remake": false,
+      "orderDate": "2026-08-28T00:00:00.000Z",
+      "orderTriggeredAt": "2026-08-28T10:28:27.349Z",
+      "releasedAt": "2026-12-04T10:47:47.000Z",
+      "deliveryDate": "2027-02-12T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-09-09T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
+      "jobSummaryText": "4 Leaves, 4 Frames, 3 Miscellaneous",
+      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "George",
+      "schedulerName": "madi",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Madi Glen",
+      "schedulingStatusName": "Production ticket check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Production",
+      "phaseId": 1008,
+      "phaseNumber": "1",
+      "sortDate": "2026-12-04T10:47:47.000Z",
+      "stageEnteredAt": "2026-12-04T10:47:47.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 232328,
+            "action": "Send delivery arrangements",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-04T10:48:18Z",
+            "completeBy": "2026-12-11",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 209042,
+            "action": "final ticket checks sent to anth ",
+            "target": null,
+            "assignedTo": "Anth",
+            "createdAt": "2026-11-27T12:25:13Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
             "lineTag": null
           }
         ],
@@ -18675,8 +18785,8 @@
         "level": "amber"
       },
       "stageDays": {
-        "working": 71,
-        "calendar": 99
+        "working": 72,
+        "calendar": 100
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -18822,8 +18932,8 @@
         "level": "amber"
       },
       "stageDays": {
-        "working": 58,
-        "calendar": 80
+        "working": 59,
+        "calendar": 81
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -18914,8 +19024,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 52,
-        "calendar": 72
+        "working": 53,
+        "calendar": 73
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -19001,8 +19111,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 51,
-        "calendar": 71
+        "working": 52,
+        "calendar": 72
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -19100,8 +19210,8 @@
         "level": "amber"
       },
       "stageDays": {
-        "working": 47,
-        "calendar": 65
+        "working": 48,
+        "calendar": 66
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -19187,10 +19297,10 @@
         "level": null
       },
       "stageDays": {
-        "working": 45,
-        "calendar": 63
+        "working": 46,
+        "calendar": 64
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": "Overdue",
       "paymentMarker": null,
       "cnc": {
         "status": "done",
@@ -19274,8 +19384,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 36,
-        "calendar": 50
+        "working": 37,
+        "calendar": 51
       },
       "invoiceMarker": "Overdue",
       "paymentMarker": null,
@@ -19366,10 +19476,10 @@
         "level": null
       },
       "stageDays": {
-        "working": 32,
-        "calendar": 44
+        "working": 33,
+        "calendar": 45
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": "Overdue",
       "paymentMarker": null,
       "cnc": {
         "status": "done",
@@ -19514,8 +19624,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 31,
-        "calendar": 43
+        "working": 32,
+        "calendar": 44
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -19543,116 +19653,6 @@
         "samplesLabel": "All here",
         "samplesNote": "",
         "samplesAt": "2026-11-17 08:12:35",
-        "samplesBy": null,
-        "early": false,
-        "cutters": null
-      }
-    },
-    {
-      "projectId": 1932,
-      "jobNumber": "117730",
-      "projectName": "12A St Vincent Street",
-      "dateReceived": "2026-05-17T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Invicta Construction Ltd",
-      "value": 12200.31,
-      "phaseStatus": "Planning Pool",
-      "drawingRevision": "D",
-      "remake": false,
-      "orderDate": "2026-08-28T00:00:00.000Z",
-      "orderTriggeredAt": "2026-08-28T10:28:27.349Z",
-      "releasedAt": "2026-12-04T10:47:47.000Z",
-      "deliveryDate": "2027-02-12T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-09-09T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-04T00:00:00.000Z",
-      "jobSummaryText": "4 Leaves, 4 Frames, 3 Miscellaneous",
-      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "George",
-      "schedulerName": "madi",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Production ticket check complete",
-      "schedulingPosition": "U",
-      "percentComplete": 100,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Production",
-      "phaseId": 1008,
-      "phaseNumber": "1",
-      "sortDate": "2026-12-04T10:47:47.000Z",
-      "stageEnteredAt": "2026-12-04T10:47:47.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 232328,
-            "action": "Send delivery arrangements",
-            "target": null,
-            "assignedTo": "Daniella Jackson",
-            "createdAt": "2026-12-04T10:48:18Z",
-            "completeBy": "2026-12-11",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 209042,
-            "action": "final ticket checks sent to anth ",
-            "target": null,
-            "assignedTo": "Anth",
-            "createdAt": "2026-11-27T12:25:13Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          }
-        ],
-        "level": "amber"
-      },
-      "stageDays": {
-        "working": 4,
-        "calendar": 6
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null,
-      "cnc": {
-        "status": "todo",
-        "statusLabel": "To do",
-        "waitingOn": null,
-        "waitingOnLabel": null,
-        "note": "",
-        "keeps": null,
-        "keepsLabel": null,
-        "frames": null,
-        "doors": null,
-        "curves": null,
-        "templates": null,
-        "ironmongery": "",
-        "actionId": null,
-        "waitingBy": null,
-        "waitingSince": null,
-        "doneAt": null,
-        "doneBy": null,
-        "updatedAt": null,
-        "updatedBy": null,
-        "samples": null,
-        "samplesLabel": null,
-        "samplesNote": "",
-        "samplesAt": null,
         "samplesBy": null,
         "early": false,
         "cutters": null
@@ -19723,8 +19723,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 3,
-        "calendar": 3
+        "working": 4,
+        "calendar": 4
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -19822,8 +19822,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 3,
-        "calendar": 3
+        "working": 4,
+        "calendar": 4
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -19855,6 +19855,88 @@
         "early": false,
         "cutters": null
       }
+    },
+    {
+      "projectId": 1760,
+      "jobNumber": "117558",
+      "projectName": "33a Pembroke Square",
+      "dateReceived": "2025-11-21T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Invicta Construction Ltd",
+      "value": 7719.92,
+      "phaseStatus": "Manufacture",
+      "drawingRevision": "e",
+      "remake": false,
+      "orderDate": "2026-05-27T00:00:00.000Z",
+      "orderTriggeredAt": "2026-05-27T19:33:46.426Z",
+      "releasedAt": "2026-10-07T11:15:12.517Z",
+      "deliveryDate": "2026-12-14T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": "2026-11-25T00:00:00.000Z",
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-06-15T00:00:00.000Z",
+      "estimatedSignOff": "2026-09-25T00:00:00.000Z",
+      "jobSummaryText": "4 Leaves, 3 Frames, 1 Miscellaneous",
+      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele",
+      "estimatorName": "Toe-knee",
+      "schedulerName": "Toe-knee",
+      "estimatorFullName": "Tony Oliver",
+      "schedulerFullName": "Tony Oliver",
+      "schedulingStatusName": "Production ticket check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Post production/delivery",
+      "phaseId": 967,
+      "phaseNumber": "1",
+      "sortDate": "2026-06-15T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-14T00:00:00.000Z",
+      "salesOwner": null,
+      "salesOwnerCode": null,
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 232323,
+            "action": "Send courtesy check",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-04T08:23:17Z",
+            "completeBy": "2026-12-11",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 224557,
+            "action": "Confirm delivery cost for Delivery Nr. 1 (Phs1) once invoiced.",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-03T08:14:21Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
     },
     {
       "projectId": 1912,
@@ -19932,90 +20014,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 9,
-        "calendar": 13
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1760,
-      "jobNumber": "117558",
-      "projectName": "33a Pembroke Square",
-      "dateReceived": "2025-11-21T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Invicta Construction Ltd",
-      "value": 7719.92,
-      "phaseStatus": "Manufacture",
-      "drawingRevision": "e",
-      "remake": false,
-      "orderDate": "2026-05-27T00:00:00.000Z",
-      "orderTriggeredAt": "2026-05-27T19:33:46.426Z",
-      "releasedAt": "2026-10-07T11:15:12.517Z",
-      "deliveryDate": "2026-12-14T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": "2026-11-25T00:00:00.000Z",
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-06-15T00:00:00.000Z",
-      "estimatedSignOff": "2026-09-25T00:00:00.000Z",
-      "jobSummaryText": "4 Leaves, 3 Frames, 1 Miscellaneous",
-      "materialSummaryText": "Accoya, Poplar (Tulipwood), Sapele",
-      "estimatorName": "Toe-knee",
-      "schedulerName": "Toe-knee",
-      "estimatorFullName": "Tony Oliver",
-      "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Production ticket check complete",
-      "schedulingPosition": "U",
-      "percentComplete": 100,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Post production/delivery",
-      "phaseId": 967,
-      "phaseNumber": "1",
-      "sortDate": "2026-06-15T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-14T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 232323,
-            "action": "Send courtesy check",
-            "target": null,
-            "assignedTo": "Daniella Jackson",
-            "createdAt": "2026-12-04T08:23:17Z",
-            "completeBy": "2026-12-11",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 224557,
-            "action": "Confirm delivery cost for Delivery Nr. 1 (Phs1) once invoiced.",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-03T08:14:21Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          }
-        ],
-        "level": "amber"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
+        "working": 10,
+        "calendar": 14
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20156,8 +20156,8 @@
         "level": "amber"
       },
       "stageDays": {
-        "working": 8,
-        "calendar": 10
+        "working": 9,
+        "calendar": 11
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20238,8 +20238,8 @@
         "level": "amber"
       },
       "stageDays": {
-        "working": 21,
-        "calendar": 29
+        "working": 22,
+        "calendar": 30
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -20314,8 +20314,8 @@
         "level": "amber"
       },
       "stageDays": {
-        "working": 33,
-        "calendar": 45
+        "working": 34,
+        "calendar": 46
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20472,8 +20472,8 @@
         "level": "amber"
       },
       "stageDays": {
-        "working": 8,
-        "calendar": 10
+        "working": 9,
+        "calendar": 11
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20543,8 +20543,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 10,
-        "calendar": 14
+        "working": 11,
+        "calendar": 15
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -20630,8 +20630,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 9,
-        "calendar": 13
+        "working": 10,
+        "calendar": 14
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -20729,8 +20729,8 @@
         "level": "amber"
       },
       "stageDays": {
-        "working": 6,
-        "calendar": 8
+        "working": 7,
+        "calendar": 9
       },
       "invoiceMarker": null,
       "paymentMarker": null,
@@ -20833,8 +20833,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 218,
-        "calendar": 311
+        "working": 219,
+        "calendar": 312
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -20904,8 +20904,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 87,
-        "calendar": 122
+        "working": 88,
+        "calendar": 123
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21000,8 +21000,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 75,
-        "calendar": 106
+        "working": 76,
+        "calendar": 107
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21070,8 +21070,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 43,
-        "calendar": 59
+        "working": 44,
+        "calendar": 60
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21158,8 +21158,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 28,
-        "calendar": 38
+        "working": 29,
+        "calendar": 39
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21234,8 +21234,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 24,
-        "calendar": 34
+        "working": 25,
+        "calendar": 35
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21310,8 +21310,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 19,
-        "calendar": 27
+        "working": 20,
+        "calendar": 28
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21380,8 +21380,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 12,
-        "calendar": 16
+        "working": 13,
+        "calendar": 17
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21450,8 +21450,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 10,
-        "calendar": 14
+        "working": 11,
+        "calendar": 15
       },
       "invoiceMarker": "Due",
       "paymentMarker": null
@@ -21521,8 +21521,8 @@
         "level": null
       },
       "stageDays": {
-        "working": 6,
-        "calendar": 8
+        "working": 7,
+        "calendar": 9
       },
       "invoiceMarker": null,
       "paymentMarker": null
