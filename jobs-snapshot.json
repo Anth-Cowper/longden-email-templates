@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:09:02.669Z",
+  "generatedAt": "2026-12-11T12:24:02.456Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -21379,17 +21379,6 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": 219372,
-            "action": "Courtesy Call",
-            "target": null,
-            "assignedTo": "Daniella Jackson",
-            "createdAt": "2026-12-01T13:56:18.614Z",
-            "completeBy": "2026-12-09T00:00:00.000Z",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
             "id": 206461,
             "action": "Confirm delivery cost for Delivery Nr. 1 (Phs1) once invoiced.",
             "target": null,
@@ -21398,6 +21387,17 @@
             "completeBy": null,
             "kind": "task",
             "level": "amber",
+            "lineTag": null
+          },
+          {
+            "id": 219372,
+            "action": "Courtesy Call",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-01T13:56:18.614Z",
+            "completeBy": "2026-12-09T00:00:00.000Z",
+            "kind": "todo",
+            "level": "red",
             "lineTag": null
           }
         ],
