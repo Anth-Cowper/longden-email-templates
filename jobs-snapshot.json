@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:54:02.419Z",
+  "generatedAt": "2026-12-11T11:59:02.445Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -60,8 +60,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-11T10:49:30Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -145,8 +150,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-07T16:25:15Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -230,8 +240,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-10T13:04:12Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -262,91 +277,6 @@
       "stageDays": {
         "working": 1,
         "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 182926,
-      "jobNumber": "117908",
-      "projectName": "Parkhead Station House",
-      "dateReceived": "2026-12-02T00:00:00.000Z",
-      "createdAt": "2026-12-02 13:51:29",
-      "companyName": "Manners Specialist Joinery",
-      "value": 35771.93,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-04T11:42:29Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "14 Doors, 9 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Manners Specialist Joinery"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-02T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-04T11:42:29Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 232329,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T11:43:22Z",
-            "completeBy": "2026-12-11",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-506112",
-            "action": "CRM Telephone Call - Manners Specialist Joinery",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-11",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 5,
-        "calendar": 7
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -400,8 +330,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-10T16:34:09Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -476,8 +411,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-02T14:12:27.853Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -550,8 +490,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-22T15:07:40.953Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -624,8 +569,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-20T16:26:57.363Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -711,8 +661,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-17T08:37:36.910Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -785,8 +740,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-04T10:12:37.987Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -870,8 +830,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-22T12:45:27.110Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -977,8 +942,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-07T08:56:55.310Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1062,8 +1032,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-27T15:15:59.383Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1169,8 +1144,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-11T11:40:56Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1266,8 +1246,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-07-30T09:05:40.190Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1351,8 +1336,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-06T12:03:21.953Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1458,8 +1448,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-05-07T08:37:29.710Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1544,8 +1539,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-04-23T16:06:25.970Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1651,8 +1651,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-25T08:22:45.687Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1736,8 +1741,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-12-15T10:24:20.073Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1843,8 +1853,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-04T08:34:49Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -1928,8 +1943,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-10T15:18:03Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2047,8 +2067,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-10T11:28:50.209Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2132,8 +2157,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-09T09:41:34Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2208,8 +2238,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-09T12:17:46Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2284,8 +2319,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-08T16:26:10Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2369,8 +2409,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-08T10:27:30Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2401,6 +2446,96 @@
       "stageDays": {
         "working": 3,
         "calendar": 3
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 182926,
+      "jobNumber": "117908",
+      "projectName": "Parkhead Station House",
+      "dateReceived": "2026-12-02T00:00:00.000Z",
+      "createdAt": "2026-12-02 13:51:29",
+      "companyName": "Manners Specialist Joinery",
+      "value": 35771.93,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-04T11:42:29Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "14 Doors, 9 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-02T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Manners Specialist Joinery"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-02T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-04T11:42:29Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 232329,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T11:43:22Z",
+            "completeBy": "2027-01-13",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-506112",
+            "action": "CRM Telephone Call - Manners Specialist Joinery",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2027-01-13",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 5,
+        "calendar": 7
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2454,8 +2589,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-02T12:12:39Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2539,8 +2679,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-26T08:34:00Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2625,8 +2770,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-03T07:40:47.806Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2710,8 +2860,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-26T08:13:12Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2795,8 +2950,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-08T10:55:41Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2880,8 +3040,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-12T16:15:54.247Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -2965,8 +3130,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-23T15:36:27Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3050,8 +3220,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-07T10:40:22Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3135,8 +3310,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-30T13:23:24Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3220,8 +3400,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-09T14:13:37Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3296,8 +3481,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-30T15:22:04Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3385,8 +3575,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-03T07:49:36.080Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3470,8 +3665,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-12T11:32:42.323Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3555,8 +3755,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-10T09:40:41Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3640,8 +3845,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-06T08:50:03.907Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3704,8 +3914,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-12T08:35:23.027Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3789,8 +4004,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-05T10:32:01.077Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3874,8 +4094,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-04T15:55:11.347Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -3938,8 +4163,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-04T14:13:17.863Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4023,8 +4253,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-02T14:55:45.887Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4097,8 +4332,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-02T11:10:50.243Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4161,8 +4401,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-17T16:23:49Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4246,8 +4491,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-16T14:05:28Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4331,8 +4581,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-26T13:52:00.070Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4395,8 +4650,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-26T15:42:12.850Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4480,8 +4740,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-22T13:28:04.077Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4565,8 +4830,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-26T09:35:52.930Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4652,8 +4922,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-03T07:45:27.330Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4737,8 +5012,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-19T10:57:28Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4811,8 +5091,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-22T14:38:03.890Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4875,8 +5160,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-23T08:13:00.370Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -4960,8 +5250,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-22T10:38:34.467Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5024,8 +5319,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-19T08:41:13.603Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5111,8 +5411,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-03T07:45:54.042Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5196,8 +5501,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-05T08:31:54.430Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5281,8 +5591,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-12T15:56:30.580Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5366,8 +5681,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-29T13:48:35.600Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5451,8 +5771,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-08T11:34:08.390Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5536,8 +5861,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-08T16:10:11.420Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5621,8 +5951,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-02T08:19:21.610Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5686,8 +6021,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-05T10:04:29.820Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5771,8 +6111,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-16T12:24:40.203Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5856,8 +6201,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-02T14:05:50.590Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -5941,8 +6291,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-24T08:32:36.933Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6026,8 +6381,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-21T07:53:01.507Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6111,8 +6471,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-16T12:55:54.093Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6281,8 +6646,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-18T08:27:54.870Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6371,8 +6741,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-08T15:55:11.273Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6456,8 +6831,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-04T12:40:53.500Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6541,8 +6921,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-04T12:09:53.140Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6627,8 +7012,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-02T11:58:32.437Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6712,8 +7102,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-16T11:11:05.673Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6797,8 +7192,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-07T15:05:07.727Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6883,8 +7283,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-07T11:14:11.180Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -6968,8 +7373,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-24T14:15:24.533Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7053,8 +7463,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-15T13:33:57.620Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7138,8 +7553,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-20T08:32:46.197Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7223,8 +7643,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-13T15:11:32.900Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7308,8 +7733,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-15T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7393,8 +7823,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-10T10:03:29.003Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7479,8 +7914,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-04T13:46:29.867Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7565,8 +8005,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-12T08:34:42.253Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7652,8 +8097,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-03T07:40:16.655Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7738,8 +8188,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-03T16:08:48.710Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7823,8 +8278,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-07-27T08:20:37.180Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7909,8 +8369,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-07-21T08:31:19.753Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -7994,8 +8459,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-07-13T15:00:08.323Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8079,8 +8549,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-12T15:38:46.100Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8164,8 +8639,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-07-06T14:01:10.020Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8249,8 +8729,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-07T14:15:02Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8334,8 +8819,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-07-13T15:19:02.430Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8419,8 +8909,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-06-22T07:50:59.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8505,8 +9000,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-06-22T15:43:29.580Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8590,8 +9090,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-05-28T11:02:56.443Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8675,8 +9180,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-05-21T11:44:58.067Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8760,8 +9270,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-05-19T10:53:47.363Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8846,8 +9361,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-05-22T11:39:50.953Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -8931,8 +9451,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-10T15:57:42.050Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9017,8 +9542,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-04-27T09:07:50.220Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9102,8 +9632,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-25T08:49:21.127Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9187,8 +9722,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-04-28T15:08:47.180Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9273,8 +9813,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-04-14T13:57:45.080Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9358,8 +9903,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-24T09:51:06Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9454,8 +10004,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-04-02T13:44:37.943Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9541,8 +10096,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-13T12:53:53.663Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9626,8 +10186,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-03-27T09:51:21.890Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9711,8 +10276,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-18T10:53:30.337Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9799,8 +10369,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-04T15:33:01.400Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9884,8 +10459,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-07-17T09:46:13.520Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -9969,8 +10549,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-24T08:36:46Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10054,8 +10639,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-27T12:33:23Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10139,8 +10729,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-05-18T13:14:53.713Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10224,8 +10819,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-02-27T09:24:59.403Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10310,8 +10910,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-04-20T16:01:05.317Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10396,8 +11001,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-03-02T14:53:49.597Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10481,8 +11091,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-02-23T11:08:53.717Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10566,8 +11181,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-02-19T15:17:39.047Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10651,8 +11271,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-05-15T08:20:19.737Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10736,8 +11361,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-03-05T09:02:34.940Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10821,8 +11451,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-03-10T11:29:06.687Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10906,8 +11541,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-02-09T10:19:49.910Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -10991,8 +11631,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-02-03T11:11:30.757Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11081,8 +11726,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-30T10:21:51.797Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11166,8 +11816,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-04-20T14:04:41.847Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11251,8 +11906,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-01-06T11:36:57.430Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11336,8 +11996,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-12-01T15:23:17.243Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11421,8 +12086,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-21T15:24:32.740Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11506,8 +12176,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-11-13T14:12:25.980Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11591,8 +12266,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-10-27T10:25:10.290Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11676,8 +12356,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-09-03T10:08:49.480Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11761,8 +12446,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-08-19T12:39:38.823Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11846,8 +12536,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-08-14T11:12:12.037Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -11932,8 +12627,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-03-05T11:42:46.550Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12018,8 +12718,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-09-03T10:46:44.793Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12103,8 +12808,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-05-30T13:23:38.457Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12188,8 +12898,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-09-15T15:06:54.163Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12273,8 +12988,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-04-29T09:49:43.787Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12359,8 +13079,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-04-11T09:34:57.317Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12444,8 +13169,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-03-10T14:46:28.020Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12529,8 +13259,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2025-11-17T13:28:22.200Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12614,8 +13349,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-04T10:26:04.220Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12700,8 +13440,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-04-27T10:58:10.343Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12785,8 +13530,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2024-10-11T11:06:45.593Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12870,8 +13620,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-08T16:20:53Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -12950,8 +13705,13 @@
       "phaseNumber": "4",
       "sortDate": "2025-10-03T00:00:00.000Z",
       "stageEnteredAt": "2026-09-17",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -13070,8 +13830,13 @@
       "phaseNumber": "3",
       "sortDate": "2024-10-29T00:00:00.000Z",
       "stageEnteredAt": "2026-11-24",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -13245,8 +14010,13 @@
       "phaseNumber": "3",
       "sortDate": "2024-02-29T00:00:00.000Z",
       "stageEnteredAt": "2025-12-11",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -13357,8 +14127,13 @@
       "phaseNumber": "2",
       "sortDate": "2024-02-29T00:00:00.000Z",
       "stageEnteredAt": "2025-11-25",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -13541,8 +14316,13 @@
       "phaseNumber": "4",
       "sortDate": "2025-02-14T00:00:00.000Z",
       "stageEnteredAt": "2026-07-22",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -13653,8 +14433,13 @@
       "phaseNumber": "8",
       "sortDate": "2025-03-17T00:00:00.000Z",
       "stageEnteredAt": "2026-11-26",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -13765,8 +14550,13 @@
       "phaseNumber": "2",
       "sortDate": "2025-06-05T00:00:00.000Z",
       "stageEnteredAt": "2025-12-15",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -13877,8 +14667,13 @@
       "phaseNumber": "4",
       "sortDate": "2025-07-07T00:00:00.000Z",
       "stageEnteredAt": "2026-10-01",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -13989,8 +14784,13 @@
       "phaseNumber": "1",
       "sortDate": "2025-07-11T00:00:00.000Z",
       "stageEnteredAt": "2025-07-23",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -14205,8 +15005,13 @@
       "phaseNumber": "2",
       "sortDate": "2025-08-21T00:00:00.000Z",
       "stageEnteredAt": "2026-08-03",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -14303,8 +15108,13 @@
       "phaseNumber": "3",
       "sortDate": "2025-08-21T00:00:00.000Z",
       "stageEnteredAt": "2026-10-13",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -14413,8 +15223,13 @@
       "phaseNumber": "1",
       "sortDate": "2025-12-04T00:00:00.000Z",
       "stageEnteredAt": "2025-12-16",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -14578,8 +15393,13 @@
       "phaseNumber": "6",
       "sortDate": "2026-01-29T00:00:00.000Z",
       "stageEnteredAt": "2026-08-26",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -14690,8 +15510,13 @@
       "phaseNumber": "5",
       "sortDate": "2026-03-03T00:00:00.000Z",
       "stageEnteredAt": "2026-07-06",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -14839,8 +15664,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-06-12T00:00:00.000Z",
       "stageEnteredAt": "2026-06-12",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -14996,8 +15826,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-06-24T00:00:00.000Z",
       "stageEnteredAt": "2026-06-24",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -15172,8 +16007,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-08-06T00:00:00.000Z",
       "stageEnteredAt": "2026-12-01",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -15284,8 +16124,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-08-06T00:00:00.000Z",
       "stageEnteredAt": "2026-08-06",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -15524,8 +16369,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-09-07T00:00:00.000Z",
       "stageEnteredAt": "2026-11-09",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -15636,8 +16486,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-09-22T00:00:00.000Z",
       "stageEnteredAt": "2026-09-23",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -15852,8 +16707,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-09-25T00:00:00.000Z",
       "stageEnteredAt": "2026-09-30",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16057,8 +16917,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-10-19T00:00:00.000Z",
       "stageEnteredAt": "2026-10-22",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16185,8 +17050,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-10-30T00:00:00.000Z",
       "stageEnteredAt": "2026-11-05",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16329,8 +17199,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-10-30T00:00:00.000Z",
       "stageEnteredAt": "2026-11-04",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16497,8 +17372,13 @@
       "phaseNumber": "1",
       "sortDate": null,
       "stageEnteredAt": null,
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16572,8 +17452,13 @@
       "phaseNumber": "1",
       "sortDate": null,
       "stageEnteredAt": null,
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16635,8 +17520,13 @@
       "phaseNumber": "1",
       "sortDate": null,
       "stageEnteredAt": null,
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16698,8 +17588,13 @@
       "phaseNumber": "1",
       "sortDate": null,
       "stageEnteredAt": null,
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16763,8 +17658,13 @@
       "phaseNumber": null,
       "sortDate": "2026-12-09T00:00:00.000Z",
       "stageEnteredAt": "2026-12-09T11:39:56.895Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16848,8 +17748,13 @@
       "phaseNumber": null,
       "sortDate": "2026-12-08T00:00:00.000Z",
       "stageEnteredAt": "2026-12-08T14:35:28.206Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -16921,8 +17826,13 @@
       "phaseNumber": null,
       "sortDate": "2026-12-07T00:00:00.000Z",
       "stageEnteredAt": "2026-12-07T10:25:26.004Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17008,8 +17918,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-08T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17082,8 +17997,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-09T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17146,8 +18066,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-10T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17210,8 +18135,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-11T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17274,8 +18204,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-09T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17338,8 +18273,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-13T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17402,8 +18342,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-10-13T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17487,8 +18432,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-12T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17561,8 +18511,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-08-12T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17625,8 +18580,13 @@
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-11-16T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17684,8 +18644,13 @@
       "phaseNumber": "22",
       "sortDate": "2026-08-13T12:52:52.750Z",
       "stageEnteredAt": "2026-08-13T12:52:52.750Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17785,8 +18750,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-08-26T10:21:43.610Z",
       "stageEnteredAt": "2026-08-26T10:21:43.610Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17891,8 +18861,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-10-21T10:48:42.003Z",
       "stageEnteredAt": "2026-10-21T10:48:42.003Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -17992,8 +18967,13 @@
       "phaseNumber": "3",
       "sortDate": "2026-11-06T11:30:47.157Z",
       "stageEnteredAt": "2026-11-06T11:30:47.157Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -18155,8 +19135,13 @@
       "phaseNumber": "4",
       "sortDate": "2026-11-23T09:48:52.607Z",
       "stageEnteredAt": "2026-11-23T09:48:52.607Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -18318,8 +19303,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-11-25T14:37:42.030Z",
       "stageEnteredAt": "2026-11-25T14:37:42.030Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -18419,8 +19409,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-11-26T14:19:48.860Z",
       "stageEnteredAt": "2026-11-26T14:19:48.860Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -18520,8 +19515,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-11-27T08:22:57.290Z",
       "stageEnteredAt": "2026-11-27T08:22:57.290Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -18621,8 +19621,13 @@
       "phaseNumber": "7",
       "sortDate": "2026-12-01T08:51:21.230Z",
       "stageEnteredAt": "2026-12-01T08:51:21.230Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -18722,8 +19727,13 @@
       "phaseNumber": "3",
       "sortDate": "2026-12-03T10:53:03.227Z",
       "stageEnteredAt": "2026-12-03T10:53:03.227Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -18823,8 +19833,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-12-03T12:28:36.210Z",
       "stageEnteredAt": "2026-12-03T12:28:36.210Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -18924,8 +19939,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-12-04T10:47:47.000Z",
       "stageEnteredAt": "2026-12-04T10:47:47.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -19036,8 +20056,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-09-02T15:08:05.203Z",
       "stageEnteredAt": "2026-09-02T15:08:05.203Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": "2026-09-02T10:18:42.546Z",
@@ -19175,8 +20200,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-09-21T09:11:07.397Z",
       "stageEnteredAt": "2026-09-21T09:11:07.397Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -19292,8 +20322,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-09-29T09:31:43.147Z",
       "stageEnteredAt": "2026-09-29T09:31:43.147Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -19381,8 +20416,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-09-30T15:52:21.470Z",
       "stageEnteredAt": "2026-09-30T15:52:21.470Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": "2026-10-23T11:08:48.265Z",
@@ -19470,8 +20510,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-10-06T08:09:30.373Z",
       "stageEnteredAt": "2026-10-06T08:09:30.373Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -19571,8 +20616,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-10-08T11:53:54.937Z",
       "stageEnteredAt": "2026-10-08T11:53:54.937Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -19660,8 +20710,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-10-21T08:44:50.567Z",
       "stageEnteredAt": "2026-10-21T08:44:50.567Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -19754,8 +20809,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-10-27T10:39:17.917Z",
       "stageEnteredAt": "2026-10-27T10:39:17.917Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -19905,8 +20965,13 @@
       "phaseNumber": "3",
       "sortDate": "2026-10-28T10:48:09.143Z",
       "stageEnteredAt": "2026-10-28T10:48:09.143Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": "2026-10-23T11:07:12.260Z",
@@ -19994,8 +21059,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-12-07T09:11:35.370Z",
       "stageEnteredAt": "2026-12-07T09:11:35.370Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20095,8 +21165,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-12-07T13:03:34.540Z",
       "stageEnteredAt": "2026-12-07T13:03:34.540Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20196,8 +21271,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-06-15T00:00:00.000Z",
       "stageEnteredAt": "2026-12-14T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20278,8 +21358,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-07-22T00:00:00.000Z",
       "stageEnteredAt": "2026-11-27T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20360,8 +21445,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-06-19T00:00:00.000Z",
       "stageEnteredAt": "2026-12-21T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20431,8 +21521,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-06-03T00:00:00.000Z",
       "stageEnteredAt": "2026-11-30T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20502,8 +21597,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-06-15T00:00:00.000Z",
       "stageEnteredAt": "2026-11-11T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": "2026-09-08T14:07:21.347Z",
@@ -20589,8 +21689,13 @@
       "phaseNumber": "2",
       "sortDate": "2026-05-15T00:00:00.000Z",
       "stageEnteredAt": "2026-10-26T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20660,8 +21765,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-09-28T00:00:00.000Z",
       "stageEnteredAt": "2026-12-18T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20747,8 +21857,13 @@
       "phaseNumber": "1",
       "sortDate": "2026-09-18T00:00:00.000Z",
       "stageEnteredAt": "2026-11-30T00:00:00.000Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20829,8 +21944,13 @@
       "phaseNumber": "8",
       "sortDate": "2026-11-26T13:00:26.750Z",
       "stageEnteredAt": "2026-11-26T13:00:26.750Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
@@ -20930,8 +22050,13 @@
       "phaseNumber": "5",
       "sortDate": "2026-11-27T11:09:28.573Z",
       "stageEnteredAt": "2026-11-27T11:09:28.573Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": "2026-11-27T11:03:24Z",
@@ -21019,8 +22144,13 @@
       "phaseNumber": "4",
       "sortDate": "2026-12-02T12:29:51.200Z",
       "stageEnteredAt": "2026-12-02T12:29:51.200Z",
-      "salesOwner": null,
-      "salesOwnerCode": null,
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
