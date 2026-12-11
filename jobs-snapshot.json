@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:18:58.474Z",
+  "generatedAt": "2026-12-11T10:24:02.419Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -401,10 +401,10 @@
             "id": 245261,
             "action": "Requested confirmation ",
             "target": null,
-            "assignedTo": "Saqib Sindhu",
+            "assignedTo": "George",
             "createdAt": "2026-12-08T08:19:16.251Z",
             "completeBy": "2027-01-12",
-            "kind": "task",
+            "kind": "todo",
             "level": "green",
             "lineTag": null
           },
