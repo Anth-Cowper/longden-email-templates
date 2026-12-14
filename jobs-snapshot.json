@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:04:39.869Z",
+  "generatedAt": "2026-12-14T09:14:39.874Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16120,8 +16120,8 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Alfie Price",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Signed off into Production",
-      "schedulingPosition": "U",
+      "schedulingStatusName": "Final Approval",
+      "schedulingPosition": "T",
       "percentComplete": 91.3,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
@@ -16171,10 +16171,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Signed off into Production",
-          "since": "2026-12-01",
-          "days": 9,
-          "calDays": 13
+          "name": "Final Approval",
+          "since": "2026-12-14",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -16309,9 +16309,17 @@
             "status": "Signed off into Production",
             "position": "U",
             "from": "2026-12-01",
-            "to": null,
+            "to": "2026-12-14",
             "days": 9,
             "calDays": 13
+          },
+          {
+            "status": "Final Approval",
+            "position": "T",
+            "from": "2026-12-14",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
