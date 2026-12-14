@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:49:39.652Z",
+  "generatedAt": "2026-12-14T09:04:39.869Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -19683,8 +19683,8 @@
       "invoiceMarker": null,
       "paymentMarker": null,
       "cnc": {
-        "status": "todo",
-        "statusLabel": "To do",
+        "status": "done",
+        "statusLabel": "CNC complete",
         "waitingOn": null,
         "waitingOnLabel": null,
         "note": "",
@@ -19700,10 +19700,10 @@
         "actionId": null,
         "waitingBy": null,
         "waitingSince": null,
-        "doneAt": null,
-        "doneBy": null,
-        "updatedAt": null,
-        "updatedBy": null,
+        "doneAt": "2026-12-14 09:02:23",
+        "doneBy": "Duane Beagle",
+        "updatedAt": "2026-12-14 09:02:23",
+        "updatedBy": "Duane Beagle",
         "samples": null,
         "samplesLabel": null,
         "samplesNote": "",
