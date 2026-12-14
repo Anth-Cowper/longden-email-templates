@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:29:39.929Z",
+  "generatedAt": "2026-12-14T12:34:39.922Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -7748,7 +7748,7 @@
             "target": null,
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-16",
+            "completeBy": "2026-12-23",
             "kind": "todo",
             "level": "green",
             "lineTag": null
@@ -7758,7 +7758,7 @@
             "action": "CRM Telephone Call - Tekne Shopfitting Ltd",
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-12-01T13:37:24.917Z",
-            "completeBy": "2026-12-16",
+            "completeBy": "2026-12-23",
             "kind": "crm",
             "level": "green"
           }
@@ -14252,7 +14252,7 @@
       "dateReceived": "2026-06-23T00:00:00.000Z",
       "createdAt": "2026-08-28 12:16:09",
       "companyName": "Knox & Wells",
-      "value": 27401.59,
+      "value": 28121.57,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": null,
       "remake": false,
