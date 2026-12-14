@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:09:39.892Z",
+  "generatedAt": "2026-12-14T10:14:39.908Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13729,6 +13729,17 @@
         "statusSince": null,
         "openNotes": [
           {
+            "id": 278909,
+            "action": "RFI required",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-14T10:14:33Z",
+            "completeBy": "2026-12-14",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
             "id": 260775,
             "action": "New PO - check the deposit invoice",
             "target": null,
@@ -17870,7 +17881,7 @@
       "dateReceived": "2026-12-11T00:00:00.000Z",
       "createdAt": "2026-12-11 09:23:30",
       "companyName": "Dobuild Ltd",
-      "value": 12982.09,
+      "value": 13078.87,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
