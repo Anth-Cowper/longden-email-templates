@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:11:16.210Z",
+  "generatedAt": "2026-12-14T15:21:16.147Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16182,9 +16182,9 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Alfie Price",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Waiting Client Response",
-      "schedulingPosition": "T",
-      "percentComplete": 39.1,
+      "schedulingStatusName": "Redrawing with Ironmongery [5]",
+      "schedulingPosition": "U",
+      "percentComplete": 71.7,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -16233,10 +16233,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Revised drawings sent [1]",
-          "since": "2026-11-03",
-          "days": 29,
-          "calDays": 41
+          "name": "Redrawing with Ironmongery [5]",
+          "since": "2026-12-14",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -16307,9 +16307,17 @@
             "status": "Revised drawings sent [1]",
             "position": "T",
             "from": "2026-11-03",
-            "to": null,
+            "to": "2026-12-14",
             "days": 29,
             "calDays": 41
+          },
+          {
+            "status": "Redrawing with Ironmongery [5]",
+            "position": "U",
+            "from": "2026-12-14",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
