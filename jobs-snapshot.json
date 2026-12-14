@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:26:11.770Z",
+  "generatedAt": "2026-12-14T15:11:16.210Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16158,7 +16158,7 @@
       "dateReceived": "2026-04-29T00:00:00.000Z",
       "createdAt": "2026-08-28 12:16:09",
       "companyName": "Mayron Ltd",
-      "value": 29333.97,
+      "value": 29209.96,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": "C",
       "remake": false,
@@ -16213,7 +16213,7 @@
         "job": "117709",
         "project": "Building B5",
         "phase": "1",
-        "value": 29333.97,
+        "value": 29209.96,
         "start": "2026-06-24",
         "startedBy": "deposit",
         "cancelled": false,
