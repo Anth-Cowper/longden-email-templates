@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:00:33.233Z",
+  "generatedAt": "2026-12-14T08:14:40.029Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17964,7 +17964,7 @@
       "dateReceived": "2026-12-09T00:00:00.000Z",
       "createdAt": "2026-12-09 15:50:40",
       "companyName": "Place Architecture + Design",
-      "value": null,
+      "value": 10469.84,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -17982,7 +17982,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "9 Doors, 2 Frames",
       "materialSummaryText": null,
       "estimatorName": "George",
       "schedulerName": null,
@@ -18016,8 +18016,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-670241",
+            "action": "CRM Telephone Call - Place Architecture + Design",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-21",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 3,
