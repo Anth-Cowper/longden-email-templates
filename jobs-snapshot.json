@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:29:39.694Z",
+  "generatedAt": "2026-12-14T10:44:39.903Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17902,7 +17902,7 @@
       "dateReceived": "2026-12-10T00:00:00.000Z",
       "createdAt": "2026-12-10 10:00:06",
       "companyName": "Hardwick Construction (Midlands) Ltd",
-      "value": null,
+      "value": 34563.72,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -17920,11 +17920,11 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "21 Doors, 21 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -17954,8 +17954,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-670243",
+            "action": "CRM Telephone Call - Hardwick Construction (Midlands) Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-21",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 2,
