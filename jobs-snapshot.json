@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:34:39.922Z",
+  "generatedAt": "2026-12-14T12:39:39.703Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -175,96 +175,6 @@
           {
             "id": "crm-670243",
             "action": "CRM Telephone Call - Hardwick Construction (Midlands) Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-21",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 217008,
-      "jobNumber": "117918",
-      "projectName": "59 Petersham Road",
-      "dateReceived": "2026-12-09T00:00:00.000Z",
-      "createdAt": "2026-12-09 15:50:40",
-      "companyName": "Place Architecture + Design",
-      "value": 11195.94,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 2,
-      "quoteDateSent": "2026-12-14T08:45:13Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "9 Doors, 2 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Place Architecture + Design"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-14T08:45:13Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 278908,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-14T08:45:45Z",
-            "completeBy": "2026-12-14",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-670241",
-            "action": "CRM Telephone Call - Place Architecture + Design",
             "assignedTo": "Saqib Sindhu",
             "createdAt": null,
             "completeBy": "2026-12-21",
@@ -2172,7 +2082,7 @@
             "target": null,
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-12-09T15:48:22Z",
-            "completeBy": "2026-12-16",
+            "completeBy": "2027-03-24",
             "kind": "task",
             "level": "green",
             "lineTag": null
@@ -2182,7 +2092,7 @@
             "action": "CRM Telephone Call - Chap Group Limited",
             "assignedTo": "Saqib Sindhu",
             "createdAt": null,
-            "completeBy": "2026-12-16",
+            "completeBy": "2027-03-24",
             "kind": "crm",
             "level": "green"
           }
@@ -2192,6 +2102,96 @@
       "stageDays": {
         "working": 2,
         "calendar": 4
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 217008,
+      "jobNumber": "117918",
+      "projectName": "59 Petersham Road",
+      "dateReceived": "2026-12-09T00:00:00.000Z",
+      "createdAt": "2026-12-09 15:50:40",
+      "companyName": "Place Architecture + Design",
+      "value": 11195.94,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 2,
+      "quoteDateSent": "2026-12-14T08:45:13Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "9 Doors, 2 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Place Architecture + Design"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-09T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-14T08:45:13Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 278908,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-14T08:45:45Z",
+            "completeBy": "2027-03-03",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-670241",
+            "action": "CRM Telephone Call - Place Architecture + Design",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2027-03-03",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -14252,7 +14252,7 @@
       "dateReceived": "2026-06-23T00:00:00.000Z",
       "createdAt": "2026-08-28 12:16:09",
       "companyName": "Knox & Wells",
-      "value": 28121.57,
+      "value": 28201.6,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": null,
       "remake": false,
