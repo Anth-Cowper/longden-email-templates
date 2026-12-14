@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:54:39.903Z",
+  "generatedAt": "2026-12-14T10:04:39.707Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17784,7 +17784,7 @@
       "dateReceived": "2026-12-11T00:00:00.000Z",
       "createdAt": "2026-12-11 09:23:30",
       "companyName": "Dobuild Ltd",
-      "value": null,
+      "value": 12982.09,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -17802,7 +17802,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "7 Doors, 7 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
@@ -17836,8 +17836,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-670242",
+            "action": "CRM Telephone Call - Dobuild Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-21",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 1,
