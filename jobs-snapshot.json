@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:04:40.022Z",
+  "generatedAt": "2026-12-14T14:09:39.949Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -32,7 +32,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 4,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-14T10:27:45Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -122,7 +122,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 3,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-14T10:52:52Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -212,7 +212,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 1,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-14T13:00:51Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -2126,7 +2126,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 2,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-14T08:45:13Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -2738,7 +2738,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 5,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-14T11:07:40Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -17953,6 +17953,520 @@
       "paymentMarker": null
     },
     {
+      "projectId": 230214,
+      "jobNumber": "117921",
+      "projectName": "Albany",
+      "dateReceived": "2026-12-14T00:00:00.000Z",
+      "createdAt": "2026-12-14 14:06:39",
+      "companyName": "Adam Architecture (London)",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 1,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-14T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-21T00:00:00.000Z",
+      "quotedCompanies": [
+        "Adam Architecture (London)"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-16T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-14T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2064,
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
+      "dateReceived": "2026-10-09T00:00:00.000Z",
+      "createdAt": "2026-10-09 11:18:20",
+      "companyName": "Messenger Construction Limited",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 2,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-10-09T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-10-16T00:00:00.000Z",
+      "quotedCompanies": [
+        "Messenger Construction Limited"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-16T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-10-09T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 46,
+        "calendar": 66
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 133952,
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
+      "dateReceived": "2026-11-13T00:00:00.000Z",
+      "createdAt": "2026-11-13 13:55:46",
+      "companyName": "Gordon Mitchell Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 3,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-13T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-17T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-11-20T00:00:00.000Z",
+      "quotedCompanies": [
+        "Gordon Mitchell Ltd"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-17T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-11-13T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 21,
+        "calendar": 31
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2067,
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
+      "dateReceived": "2026-10-13T00:00:00.000Z",
+      "createdAt": "2026-10-13 14:36:06",
+      "companyName": "Aureum Interiors",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": 4,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-10-13T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-13T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-10-20T00:00:00.000Z",
+      "quotedCompanies": [
+        "Aureum Interiors"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2027-01-13T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-10-13T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169190,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-02-03",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8921",
+            "action": "CRM event - Aureum Interiors",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-10-13T14:41:31.254Z",
+            "completeBy": "2027-02-03",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 44,
+        "calendar": 62
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 129698,
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
+      "dateReceived": "2026-11-12T00:00:00.000Z",
+      "createdAt": "2026-11-12 11:07:07",
+      "companyName": "DC Roofing Limited",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 5,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "Beef",
+      "schedulerName": null,
+      "estimatorFullName": "Beth Oliver-Williams",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-12T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-14T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-11-19T00:00:00.000Z",
+      "quotedCompanies": [
+        "DC Roofing Limited"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2027-01-14T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-11-12T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": "crm-469702",
+            "action": "CRM event - DC Roofing Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T15:19:31.877Z",
+            "completeBy": "2027-02-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 22,
+        "calendar": 32
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2013,
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "dateReceived": "2026-08-12T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Purcell (Manchester)",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 6,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-08-12T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-18T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-08-19T00:00:00.000Z",
+      "quotedCompanies": [
+        "Purcell (Manchester)"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2027-01-18T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-08-12T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 87,
+        "calendar": 124
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 144509,
+      "jobNumber": "117899",
+      "projectName": "Middleton Old Grammar School",
+      "dateReceived": "2026-11-16T00:00:00.000Z",
+      "createdAt": "2026-11-16 15:35:29",
+      "companyName": "Mosedale Gillatt Architects Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 7,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-16T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-27T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-11-23T00:00:00.000Z",
+      "quotedCompanies": [
+        "Mosedale Gillatt Architects Ltd"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2027-01-27T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-11-16T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 20,
+        "calendar": 28
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1957,
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
@@ -18128,451 +18642,6 @@
         "calendar": 7
       },
       "invoiceMarker": "Overdue",
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2064,
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
-      "dateReceived": "2026-10-09T00:00:00.000Z",
-      "createdAt": "2026-10-09 11:18:20",
-      "companyName": "Messenger Construction Limited",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 6,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-10-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-10-16T00:00:00.000Z",
-      "quotedCompanies": [
-        "Messenger Construction Limited"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-16T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-10-09T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 46,
-        "calendar": 66
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 133952,
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
-      "dateReceived": "2026-11-13T00:00:00.000Z",
-      "createdAt": "2026-11-13 13:55:46",
-      "companyName": "Gordon Mitchell Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 7,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-13T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-17T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-11-20T00:00:00.000Z",
-      "quotedCompanies": [
-        "Gordon Mitchell Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-17T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-11-13T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 21,
-        "calendar": 31
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2067,
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
-      "dateReceived": "2026-10-13T00:00:00.000Z",
-      "createdAt": "2026-10-13 14:36:06",
-      "companyName": "Aureum Interiors",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": 8,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-10-13T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-13T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-10-20T00:00:00.000Z",
-      "quotedCompanies": [
-        "Aureum Interiors"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2027-01-13T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-10-13T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169190,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-02-03",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8921",
-            "action": "CRM event - Aureum Interiors",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-10-13T14:41:31.254Z",
-            "completeBy": "2027-02-03",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 44,
-        "calendar": 62
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 129698,
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
-      "dateReceived": "2026-11-12T00:00:00.000Z",
-      "createdAt": "2026-11-12 11:07:07",
-      "companyName": "DC Roofing Limited",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 9,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": "Beef",
-      "schedulerName": null,
-      "estimatorFullName": "Beth Oliver-Williams",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-12T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-14T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-11-19T00:00:00.000Z",
-      "quotedCompanies": [
-        "DC Roofing Limited"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2027-01-14T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-11-12T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": "crm-469702",
-            "action": "CRM event - DC Roofing Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T15:19:31.877Z",
-            "completeBy": "2027-02-10",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 22,
-        "calendar": 32
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2013,
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "dateReceived": "2026-08-12T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Purcell (Manchester)",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 10,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-08-12T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-18T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-08-19T00:00:00.000Z",
-      "quotedCompanies": [
-        "Purcell (Manchester)"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2027-01-18T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-08-12T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 87,
-        "calendar": 124
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 144509,
-      "jobNumber": "117899",
-      "projectName": "Middleton Old Grammar School",
-      "dateReceived": "2026-11-16T00:00:00.000Z",
-      "createdAt": "2026-11-16 15:35:29",
-      "companyName": "Mosedale Gillatt Architects Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 11,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-16T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-27T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-11-23T00:00:00.000Z",
-      "quotedCompanies": [
-        "Mosedale Gillatt Architects Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2027-01-27T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-11-16T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 20,
-        "calendar": 28
-      },
-      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
@@ -22961,6 +23030,11 @@
       "companyName": "Griggs Homes"
     },
     {
+      "jobNumber": "117921",
+      "projectName": "Albany",
+      "companyName": null
+    },
+    {
       "jobNumber": "117905",
       "projectName": "2 Fitzhardinge Street",
       "companyName": null
@@ -22973,16 +23047,6 @@
     {
       "jobNumber": "117898",
       "projectName": "Stockhill Lane Fire Station",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117919",
-      "projectName": "Field House Farm",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117920",
-      "projectName": "15 Elm Avenue",
       "companyName": null
     },
     {
@@ -23021,13 +23085,18 @@
       "companyName": null
     },
     {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
+      "jobNumber": "117919",
+      "projectName": "Field House Farm",
       "companyName": null
     },
     {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
+      "jobNumber": "117920",
+      "projectName": "15 Elm Avenue",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
@@ -23048,6 +23117,11 @@
     {
       "jobNumber": "117917",
       "projectName": "Tillypronie House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -23111,11 +23185,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117918",
-      "projectName": "59 Petersham Road",
-      "companyName": null
-    },
-    {
       "jobNumber": "117870",
       "projectName": "Bee and Station",
       "companyName": null
@@ -23128,16 +23197,6 @@
     {
       "jobNumber": "117877",
       "projectName": "George and Dragon Hall",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117908",
-      "projectName": "Parkhead Station House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -23166,6 +23225,16 @@
       "companyName": null
     },
     {
+      "jobNumber": "117918",
+      "projectName": "59 Petersham Road",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117908",
+      "projectName": "Parkhead Station House",
+      "companyName": null
+    },
+    {
       "jobNumber": "117889",
       "projectName": "Walton Park",
       "companyName": null
@@ -23178,6 +23247,11 @@
     {
       "jobNumber": "117869",
       "projectName": "Courtauld Institute of Art",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -23241,11 +23315,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117915",
-      "projectName": "Brunei Hall",
-      "companyName": null
-    },
-    {
       "jobNumber": "117876",
       "projectName": "Flat 33",
       "companyName": null
@@ -23304,6 +23373,11 @@
       "jobNumber": "116089",
       "projectName": "23 Tregunter Road",
       "companyName": "Bascombe & Drew Ltd"
+    },
+    {
+      "jobNumber": "117915",
+      "projectName": "Brunei Hall",
+      "companyName": null
     },
     {
       "jobNumber": "117858",
@@ -23381,6 +23455,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117899",
+      "projectName": "Middleton Old Grammar School",
+      "companyName": null
+    },
+    {
       "jobNumber": "117895",
       "projectName": "1 Wyndham Yard",
       "companyName": null
@@ -23388,11 +23467,6 @@
     {
       "jobNumber": "117890",
       "projectName": "Kings Hall Leisure Centre",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117899",
-      "projectName": "Middleton Old Grammar School",
       "companyName": null
     },
     {
@@ -24546,11 +24620,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
-    },
-    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -24589,6 +24658,11 @@
       "jobNumber": "117785",
       "projectName": "51 Greencroft Gardens",
       "companyName": "GMM Builders Ltd"
+    },
+    {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
     },
     {
       "jobNumber": "117783",
@@ -24681,6 +24755,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
+      "companyName": null
+    },
+    {
       "jobNumber": "117417",
       "projectName": "Curved Doorset",
       "companyName": null
@@ -24723,11 +24802,6 @@
     {
       "jobNumber": "112460",
       "projectName": "49-53 Whitehall",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
