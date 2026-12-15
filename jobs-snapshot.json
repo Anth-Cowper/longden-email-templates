@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:20:05.977Z",
+  "generatedAt": "2026-12-15T13:25:05.983Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17667,8 +17667,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 284091,
+            "action": "No useful info provided ",
+            "target": null,
+            "assignedTo": "George",
+            "createdAt": "2026-12-15T13:21:17Z",
+            "completeBy": null,
+            "kind": "reminder",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
       },
       "stageDays": {
         "working": 0,
@@ -17794,9 +17806,9 @@
       "estimatedSignOff": null,
       "jobSummaryText": null,
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -23174,11 +23186,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117923",
-      "projectName": "25 Ecclestone Square",
-      "companyName": null
-    },
-    {
       "jobNumber": "117865",
       "projectName": "The Kensington Hotel",
       "companyName": null
@@ -23221,6 +23228,11 @@
     {
       "jobNumber": "117881",
       "projectName": "4 Clifton Hill",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117923",
+      "projectName": "25 Ecclestone Square",
       "companyName": null
     },
     {
