@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:55:05.975Z",
+  "generatedAt": "2026-12-15T10:00:06.201Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1448,96 +1448,6 @@
       "stageDays": {
         "working": 253,
         "calendar": 365
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1696,
-      "jobNumber": "117494",
-      "projectName": "31 Wilton Place",
-      "dateReceived": "2025-09-02T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "InteriorLAB",
-      "value": 28755.91,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-04T08:34:49Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "19 Doors, 17 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "InteriorLAB"
-      ],
-      "quoteRevision": 6,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2025-09-02T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-04T08:34:49Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 232324,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T08:35:22Z",
-            "completeBy": "2026-12-11",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-424331",
-            "action": "CRM event - InteriorLAB",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-27T11:55:38.407Z",
-            "completeBy": "2026-12-15",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 7,
-        "calendar": 11
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12852,6 +12762,96 @@
       "stageDays": {
         "working": 326,
         "calendar": 468
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1696,
+      "jobNumber": "117494",
+      "projectName": "31 Wilton Place",
+      "dateReceived": "2025-09-02T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "InteriorLAB",
+      "value": 28755.91,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-04T08:34:49Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "19 Doors, 17 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-07T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "InteriorLAB"
+      ],
+      "quoteRevision": 6,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2025-09-02T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-04T08:34:49Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 232324,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T08:35:22Z",
+            "completeBy": "2027-01-13",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-424331",
+            "action": "CRM event - InteriorLAB",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-27T11:55:38.407Z",
+            "completeBy": "2027-01-13",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 7,
+        "calendar": 11
       },
       "invoiceMarker": null,
       "paymentMarker": null
