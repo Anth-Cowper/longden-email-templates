@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:05:06.042Z",
+  "generatedAt": "2026-12-15T14:30:06.101Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17696,7 +17696,7 @@
       "dateReceived": "2026-08-11T00:00:00.000Z",
       "createdAt": "2026-08-28 12:16:09",
       "companyName": "Jupiter Construction",
-      "value": null,
+      "value": 18790.48,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -17714,7 +17714,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "9 Doors",
       "materialSummaryText": null,
       "estimatorName": "Toe-knee",
       "schedulerName": null,
