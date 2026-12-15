@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:05:06.182Z",
+  "generatedAt": "2026-12-15T13:20:05.977Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17667,20 +17667,8 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [
-          {
-            "id": 284090,
-            "action": "WeTransfer",
-            "target": null,
-            "assignedTo": "George",
-            "createdAt": "2026-12-15T10:30:30Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          }
-        ],
-        "level": "amber"
+        "openNotes": [],
+        "level": null
       },
       "stageDays": {
         "working": 0,
