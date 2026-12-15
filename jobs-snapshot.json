@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:00:06.795Z",
+  "generatedAt": "2026-12-15T15:50:06.063Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17797,7 +17797,7 @@
       "dateReceived": "2026-12-15T00:00:00.000Z",
       "createdAt": "2026-12-15 12:02:24",
       "companyName": "Superyacht Interiors (UK) Ltd",
-      "value": null,
+      "value": 36409.18,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -17815,7 +17815,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "16 Doors, 10 Frames",
       "materialSummaryText": null,
       "estimatorName": "George",
       "schedulerName": null,
@@ -17849,8 +17849,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-688532",
+            "action": "CRM Telephone Call - Superyacht Interiors (UK) Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-22",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 0,
