@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:00:05.942Z",
+  "generatedAt": "2026-12-15T09:05:06.142Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14492,9 +14492,9 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Matthew Thomas",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Signed off into Production",
+      "schedulingStatusName": "Pre-release handover meeting",
       "schedulingPosition": "U",
-      "percentComplete": 91.3,
+      "percentComplete": 93.5,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -14543,10 +14543,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Signed off into Production",
-          "since": "2026-12-07",
-          "days": 6,
-          "calDays": 8
+          "name": "Pre-release handover meeting",
+          "since": "2026-12-15",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -14593,9 +14593,17 @@
             "status": "Signed off into Production",
             "position": "U",
             "from": "2026-12-07",
-            "to": null,
+            "to": "2026-12-15",
             "days": 6,
             "calDays": 8
+          },
+          {
+            "status": "Pre-release handover meeting",
+            "position": "U",
+            "from": "2026-12-15",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
