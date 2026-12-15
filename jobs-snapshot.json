@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:25:06.300Z",
+  "generatedAt": "2026-12-15T08:30:05.941Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17885,7 +17885,7 @@
       "dateReceived": "2026-12-14T00:00:00.000Z",
       "createdAt": "2026-12-14 14:06:39",
       "companyName": "Adam Architecture (London)",
-      "value": null,
+      "value": 10668.42,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -17903,11 +17903,11 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "5 Doors",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -17937,8 +17937,18 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": "crm-688518",
+            "action": "CRM Telephone Call - Adam Architecture (London)",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-22",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 1,
@@ -23034,11 +23044,6 @@
       "companyName": "Griggs Homes"
     },
     {
-      "jobNumber": "117921",
-      "projectName": "Albany",
-      "companyName": null
-    },
-    {
       "jobNumber": "117905",
       "projectName": "2 Fitzhardinge Street",
       "companyName": null
@@ -23051,6 +23056,11 @@
     {
       "jobNumber": "117898",
       "projectName": "Stockhill Lane Fire Station",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117921",
+      "projectName": "Albany",
       "companyName": null
     },
     {
