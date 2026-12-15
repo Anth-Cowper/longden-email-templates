@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:20:06.157Z",
+  "generatedAt": "2026-12-15T09:40:06.183Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -435,96 +435,6 @@
       "stageDays": {
         "working": 38,
         "calendar": 54
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 26934,
-      "jobNumber": "117871",
-      "projectName": "Radlett House",
-      "dateReceived": "2026-10-21T00:00:00.000Z",
-      "createdAt": "2026-10-21 15:59:48",
-      "companyName": "800 Group",
-      "value": 41707.45,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-10-26T09:35:52.930Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "23 Doors, 23 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "Alfie Price",
-      "schedulerName": null,
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-10-21T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-10-22T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "800 Group"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-10-21T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-10-26T09:35:52.930Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169132,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-15",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-342749",
-            "action": "CRM Telephone Call - 800 Group",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-20T10:24:27.755Z",
-            "completeBy": "2026-12-14",
-            "kind": "crm",
-            "level": "red"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 36,
-        "calendar": 50
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -5325,6 +5235,96 @@
       "stageDays": {
         "working": 38,
         "calendar": 54
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 26934,
+      "jobNumber": "117871",
+      "projectName": "Radlett House",
+      "dateReceived": "2026-10-21T00:00:00.000Z",
+      "createdAt": "2026-10-21 15:59:48",
+      "companyName": "800 Group",
+      "value": 41707.45,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-10-26T09:35:52.930Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "23 Doors, 23 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "Alfie Price",
+      "schedulerName": null,
+      "estimatorFullName": "Alfie Price",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-10-21T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-10-22T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "800 Group"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-10-21T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-10-26T09:35:52.930Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169132,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-01-06",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-342749",
+            "action": "CRM Telephone Call - 800 Group",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-20T10:24:27.755Z",
+            "completeBy": "2027-01-06",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 36,
+        "calendar": 50
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -12652,7 +12652,7 @@
             "target": null,
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-16",
+            "completeBy": "2027-01-06",
             "kind": "todo",
             "level": "green",
             "lineTag": null
@@ -12662,7 +12662,7 @@
             "action": "CRM event - Capstone London Limited",
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-09-02T08:47:43.074Z",
-            "completeBy": "2026-12-16",
+            "completeBy": "2027-01-06",
             "kind": "crm",
             "level": "green"
           }
@@ -22949,6 +22949,76 @@
       "stageDays": {
         "working": 9,
         "calendar": 13
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1441,
+      "jobNumber": "117238",
+      "projectName": "RAF Digby",
+      "dateReceived": "2024-12-05T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Apest Refurbishments",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2025-02-10T00:00:00.000Z",
+      "orderTriggeredAt": "2025-02-10T10:00:19.222Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2025-02-10T00:00:00.000Z",
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "Matthew Thomas",
+      "schedulerName": null,
+      "estimatorFullName": "Matthew Thomas",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Disputed",
+      "phaseId": null,
+      "phaseNumber": null,
+      "issues": {
+        "disputed": false,
+        "complaints": [
+          {
+            "ref": "CC-2026-020",
+            "status": "Open",
+            "receivedOn": "2026-12-14",
+            "phaseNumber": null
+          }
+        ],
+        "holds": []
+      },
+      "issueSince": "2026-12-14",
+      "sortDate": "2026-12-14",
+      "stageEnteredAt": "2026-12-14",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
       },
       "invoiceMarker": null,
       "paymentMarker": null
