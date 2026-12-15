@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:55:05.940Z",
+  "generatedAt": "2026-12-15T09:00:05.942Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -11,6 +11,96 @@
     "Disputed"
   ],
   "boardRows": [
+    {
+      "projectId": 230214,
+      "jobNumber": "117921",
+      "projectName": "Albany",
+      "dateReceived": "2026-12-14T00:00:00.000Z",
+      "createdAt": "2026-12-14 14:06:39",
+      "companyName": "Adam Architecture (London)",
+      "value": 11083.57,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 1,
+      "quoteDateSent": "2026-12-15T08:55:23Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "5 Doors",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-14T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Adam Architecture (London)"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-14T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-15T08:55:23Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 284088,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-15T08:56:04Z",
+            "completeBy": "2026-12-15",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": "crm-688518",
+            "action": "CRM Telephone Call - Adam Architecture (London)",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2026-12-22",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
     {
       "projectId": 191483,
       "jobNumber": "117910",
@@ -14066,186 +14156,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1400,
-      "jobNumber": "117197",
-      "projectName": "28 Bruton Street",
-      "dateReceived": "2024-10-22T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Contrakt Limited",
-      "value": 2109,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "A",
-      "remake": false,
-      "orderDate": "2024-10-24T00:00:00.000Z",
-      "orderTriggeredAt": "2024-10-24T15:23:21.124Z",
-      "releasedAt": null,
-      "deliveryDate": "2027-02-15T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2024-10-29T00:00:00.000Z",
-      "estimatedSignOff": null,
-      "jobSummaryText": "1 Leaf, 1 Miscellaneous",
-      "materialSummaryText": "Sapele",
-      "estimatorName": "Matthew Thomas",
-      "schedulerName": "Toe-knee",
-      "estimatorFullName": "Matthew Thomas",
-      "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Signed off into Production",
-      "schedulingPosition": "U",
-      "percentComplete": 91.3,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 81213,
-      "phaseNumber": "3",
-      "sortDate": "2024-10-29T00:00:00.000Z",
-      "stageEnteredAt": "2026-11-24",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 240079,
-            "action": "Pre-release meeting required",
-            "target": null,
-            "assignedTo": "Daniella Jackson",
-            "createdAt": "2026-12-07T08:43:30Z",
-            "completeBy": "2026-12-08",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 240081,
-            "action": "Pre-production checks and release",
-            "target": null,
-            "assignedTo": "Toe-knee",
-            "createdAt": "2026-12-07T08:55:30Z",
-            "completeBy": "2026-12-12",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": {
-        "projectId": 1400,
-        "job": "117197",
-        "project": "28 Bruton Street",
-        "phase": "3",
-        "value": 2109,
-        "start": "2026-11-24",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 15,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 15,
-          "totalCalDays": 21,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 21,
-          "waitingOnUsDays": 11,
-          "waitingOnClientDays": 4,
-          "holdsKnown": true
-        },
-        "currentStatus": {
-          "name": "Signed off into Production",
-          "since": "2026-12-07",
-          "days": 6,
-          "calDays": 8
-        },
-        "stays": [
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-11-24",
-            "to": "2026-11-30",
-            "days": 4,
-            "calDays": 6
-          },
-          {
-            "status": "Design Query Client",
-            "position": "T",
-            "from": "2026-11-30",
-            "to": "2026-12-01",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-12-01",
-            "to": "2026-12-02",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Rev A Drawing sent",
-            "position": "T",
-            "from": "2026-12-02",
-            "to": "2026-12-02",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Pricing sent",
-            "position": "T",
-            "from": "2026-12-02",
-            "to": "2026-12-07",
-            "days": 3,
-            "calDays": 5
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-12-07",
-            "to": null,
-            "days": 6,
-            "calDays": 8
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 15,
-          "calDays": 21
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2024-10-29",
-        "until": null,
-        "days": 539,
-        "calDays": 777
-      },
-      "stageDays": {
-        "working": 15,
-        "calendar": 21
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 486,
       "jobNumber": "116273",
       "projectName": "26 Gilston Road",
@@ -14547,6 +14457,163 @@
       "stageDays": {
         "working": 267,
         "calendar": 385
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1400,
+      "jobNumber": "117197",
+      "projectName": "28 Bruton Street",
+      "dateReceived": "2024-10-22T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Contrakt Limited",
+      "value": 2109,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": "A",
+      "remake": false,
+      "orderDate": "2024-10-24T00:00:00.000Z",
+      "orderTriggeredAt": "2024-10-24T15:23:21.124Z",
+      "releasedAt": null,
+      "deliveryDate": "2027-02-15T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2024-10-29T00:00:00.000Z",
+      "estimatedSignOff": null,
+      "jobSummaryText": "1 Leaf, 1 Miscellaneous",
+      "materialSummaryText": "Sapele",
+      "estimatorName": "Matthew Thomas",
+      "schedulerName": "Toe-knee",
+      "estimatorFullName": "Matthew Thomas",
+      "schedulerFullName": "Tony Oliver",
+      "schedulingStatusName": "Signed off into Production",
+      "schedulingPosition": "U",
+      "percentComplete": 91.3,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 81213,
+      "phaseNumber": "3",
+      "sortDate": "2024-10-29T00:00:00.000Z",
+      "stageEnteredAt": "2026-11-24",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "phaseTimes": {
+        "projectId": 1400,
+        "job": "117197",
+        "project": "28 Bruton Street",
+        "phase": "3",
+        "value": 2109,
+        "start": "2026-11-24",
+        "startedBy": "added",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 15,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 15,
+          "totalCalDays": 21,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 21,
+          "waitingOnUsDays": 11,
+          "waitingOnClientDays": 4,
+          "holdsKnown": true
+        },
+        "currentStatus": {
+          "name": "Signed off into Production",
+          "since": "2026-12-07",
+          "days": 6,
+          "calDays": 8
+        },
+        "stays": [
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-11-24",
+            "to": "2026-11-30",
+            "days": 4,
+            "calDays": 6
+          },
+          {
+            "status": "Design Query Client",
+            "position": "T",
+            "from": "2026-11-30",
+            "to": "2026-12-01",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Rev A Drawing in Process",
+            "position": "U",
+            "from": "2026-12-01",
+            "to": "2026-12-02",
+            "days": 1,
+            "calDays": 1
+          },
+          {
+            "status": "Rev A Drawing sent",
+            "position": "T",
+            "from": "2026-12-02",
+            "to": "2026-12-02",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Pricing sent",
+            "position": "T",
+            "from": "2026-12-02",
+            "to": "2026-12-07",
+            "days": 3,
+            "calDays": 5
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-12-07",
+            "to": null,
+            "days": 6,
+            "calDays": 8
+          }
+        ],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 15,
+          "calDays": 21
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2024-10-29",
+        "until": null,
+        "days": 539,
+        "calDays": 777
+      },
+      "stageDays": {
+        "working": 15,
+        "calendar": 21
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -17879,18 +17946,18 @@
       "paymentMarker": null
     },
     {
-      "projectId": 230214,
-      "jobNumber": "117921",
-      "projectName": "Albany",
-      "dateReceived": "2026-12-14T00:00:00.000Z",
-      "createdAt": "2026-12-14 14:06:39",
-      "companyName": "Adam Architecture (London)",
-      "value": 11083.57,
+      "projectId": 1957,
+      "jobNumber": "117755",
+      "projectName": "1 Cheyne Gardens",
+      "dateReceived": "2026-06-11T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "LDB Construction UK Ltd",
+      "value": 53137.55,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
+      "orderDate": "2026-12-09T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-09T11:39:56.895Z",
       "releasedAt": null,
       "deliveryDate": null,
       "deliveryDateConfirmed": false,
@@ -17899,34 +17966,31 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 1,
-      "quoteDateSent": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-09T10:43:36Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": "5 Doors",
-      "materialSummaryText": null,
-      "estimatorName": "George",
+      "jobSummaryText": "28 Leaves, 27 Frames, 31 Miscellaneous",
+      "materialSummaryText": "European Oak, Poplar (Tulipwood), Sapele, Flush",
+      "estimatorName": "Alfie Price",
       "schedulerName": null,
-      "estimatorFullName": "George Bramley",
+      "estimatorFullName": "Alfie Price",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
       "percentComplete": null,
-      "quoteDateReceived": "2026-12-14T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-21T00:00:00.000Z",
+      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
       "quotedCompanies": [
-        "Adam Architecture (London)"
+        "LDB Construction UK Ltd"
       ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
+      "quoteRevision": 2,
+      "stage": "Orders",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-16T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-14T00:00:00.000Z",
+      "sortDate": "2026-12-09T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-09T11:39:56.895Z",
       "salesOwner": {
         "id": 44,
         "name": "Saqib Sindhu",
@@ -17939,13 +18003,193 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": "crm-688518",
-            "action": "CRM Telephone Call - Adam Architecture (London)",
+            "id": 169085,
+            "action": "Telephone Call",
+            "target": null,
             "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2026-12-22",
-            "kind": "crm",
-            "level": "green"
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-16",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": 263370,
+            "action": "New PO - check the deposit invoice",
+            "target": null,
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-09T11:41:57Z",
+            "completeBy": "2026-12-09",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 4,
+        "calendar": 6
+      },
+      "invoiceMarker": "Overdue",
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1902,
+      "jobNumber": "117700",
+      "projectName": "Highlands College",
+      "dateReceived": "2026-04-20T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Government of Jersey",
+      "value": 17032.54,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-07T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-07T10:25:26.004Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-04-24T10:50:12.647Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "7 Leaves, 2 Overpanels, 6 Frames, 49 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood), Sapele",
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-04-20T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-04-28T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Government of Jersey"
+      ],
+      "quoteRevision": 0,
+      "stage": "Orders",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-07T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-07T10:25:26.004Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169091,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2026-12-14",
+            "kind": "todo",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 240084,
+            "action": "New PO - check the deposit invoice",
+            "target": null,
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-07T10:52:06Z",
+            "completeBy": "2026-12-07",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 6,
+        "calendar": 8
+      },
+      "invoiceMarker": "Overdue",
+      "paymentMarker": null
+    },
+    {
+      "projectId": 85443,
+      "jobNumber": "117882",
+      "projectName": "Flat 2",
+      "dateReceived": "2026-11-03T00:00:00.000Z",
+      "createdAt": "2026-11-03 15:52:15",
+      "companyName": "Dray Building Ltd",
+      "value": 3981.58,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2026-12-14T00:00:00.000Z",
+      "orderTriggeredAt": "2026-12-14T15:53:49.191Z",
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-11-04T14:13:17.863Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "1 Leaf, 1 Frame, 5 Miscellaneous",
+      "materialSummaryText": "Sapele",
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-11-04T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-11-05T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Dray Building Ltd"
+      ],
+      "quoteRevision": 1,
+      "stage": "Orders",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-14T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-14T15:53:49.191Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169114,
+            "action": "Telephone Call",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-01-21",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
           }
         ],
         "level": "green"
@@ -17954,7 +18198,7 @@
         "working": 1,
         "calendar": 1
       },
-      "invoiceMarker": null,
+      "invoiceMarker": "Invoiced",
       "paymentMarker": null
     },
     {
@@ -18400,262 +18644,6 @@
         "calendar": 29
       },
       "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1957,
-      "jobNumber": "117755",
-      "projectName": "1 Cheyne Gardens",
-      "dateReceived": "2026-06-11T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "LDB Construction UK Ltd",
-      "value": 53137.55,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-09T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-09T11:39:56.895Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-09T10:43:36Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "28 Leaves, 27 Frames, 31 Miscellaneous",
-      "materialSummaryText": "European Oak, Poplar (Tulipwood), Sapele, Flush",
-      "estimatorName": "Alfie Price",
-      "schedulerName": null,
-      "estimatorFullName": "Alfie Price",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "LDB Construction UK Ltd"
-      ],
-      "quoteRevision": 2,
-      "stage": "Orders",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-09T11:39:56.895Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169085,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-16",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": 263370,
-            "action": "New PO - check the deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-09T11:41:57Z",
-            "completeBy": "2026-12-09",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 4,
-        "calendar": 6
-      },
-      "invoiceMarker": "Overdue",
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1902,
-      "jobNumber": "117700",
-      "projectName": "Highlands College",
-      "dateReceived": "2026-04-20T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Government of Jersey",
-      "value": 17032.54,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-07T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-07T10:25:26.004Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-04-24T10:50:12.647Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "7 Leaves, 2 Overpanels, 6 Frames, 49 Miscellaneous",
-      "materialSummaryText": "Poplar (Tulipwood), Sapele",
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-04-20T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-04-28T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Government of Jersey"
-      ],
-      "quoteRevision": 0,
-      "stage": "Orders",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-07T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-07T10:25:26.004Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169091,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-14",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 240084,
-            "action": "New PO - check the deposit invoice",
-            "target": null,
-            "assignedTo": "Ellie Nevison",
-            "createdAt": "2026-12-07T10:52:06Z",
-            "completeBy": "2026-12-07",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 6,
-        "calendar": 8
-      },
-      "invoiceMarker": "Overdue",
-      "paymentMarker": null
-    },
-    {
-      "projectId": 85443,
-      "jobNumber": "117882",
-      "projectName": "Flat 2",
-      "dateReceived": "2026-11-03T00:00:00.000Z",
-      "createdAt": "2026-11-03 15:52:15",
-      "companyName": "Dray Building Ltd",
-      "value": 3981.58,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": "2026-12-14T00:00:00.000Z",
-      "orderTriggeredAt": "2026-12-14T15:53:49.191Z",
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-04T14:13:17.863Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "1 Leaf, 1 Frame, 5 Miscellaneous",
-      "materialSummaryText": "Sapele",
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-04T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-05T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Dray Building Ltd"
-      ],
-      "quoteRevision": 1,
-      "stage": "Orders",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-14T00:00:00.000Z",
-      "stageEnteredAt": "2026-12-14T15:53:49.191Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169114,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-01-21",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": "Invoiced",
       "paymentMarker": null
     },
     {
