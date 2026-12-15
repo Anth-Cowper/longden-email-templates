@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:20:06.161Z",
+  "generatedAt": "2026-12-15T08:25:06.300Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17841,9 +17841,9 @@
       "schedulerName": "Beef",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": "Initial RFI Sent",
+      "schedulingStatusName": "Waiting for Structural Openings",
       "schedulingPosition": "T",
-      "percentComplete": 4.3,
+      "percentComplete": 6.5,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -18645,7 +18645,7 @@
         "working": 1,
         "calendar": 1
       },
-      "invoiceMarker": "Due",
+      "invoiceMarker": "Invoiced",
       "paymentMarker": null
     },
     {
