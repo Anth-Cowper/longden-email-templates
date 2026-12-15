@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:20:06.210Z",
+  "generatedAt": "2026-12-15T12:35:06.191Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2364,6 +2364,96 @@
       "stageDays": {
         "working": 6,
         "calendar": 8
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 191494,
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
+      "dateReceived": "2026-12-04T00:00:00.000Z",
+      "createdAt": "2026-12-04 12:13:45",
+      "companyName": "TMJ Interiors",
+      "value": 344554.26,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 1,
+      "quoteDateSent": "2026-12-15T12:30:35Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "302 Doors, 264 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-15T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "TMJ Interiors"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-04T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-15T12:30:35Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 265967,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "madi",
+            "createdAt": "2026-12-10T13:04:23Z",
+            "completeBy": "2027-02-10",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-506119",
+            "action": "CRM event - TMJ Interiors",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T12:21:41.307Z",
+            "completeBy": "2027-02-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -17772,96 +17862,6 @@
         "calendar": 1
       },
       "invoiceMarker": "Invoiced",
-      "paymentMarker": null
-    },
-    {
-      "projectId": 191494,
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
-      "dateReceived": "2026-12-04T00:00:00.000Z",
-      "createdAt": "2026-12-04 12:13:45",
-      "companyName": "TMJ Interiors",
-      "value": 344554.26,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 1,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "302 Doors, 264 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-15T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
-      "quotedCompanies": [
-        "TMJ Interiors"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": null,
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-15T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 265967,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "madi",
-            "createdAt": "2026-12-10T13:04:23Z",
-            "completeBy": "2027-02-10",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-506119",
-            "action": "CRM event - TMJ Interiors",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T12:21:41.307Z",
-            "completeBy": "2027-02-10",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
       "paymentMarker": null
     },
     {
