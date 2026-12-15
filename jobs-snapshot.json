@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:30:06.101Z",
+  "generatedAt": "2026-12-15T15:00:06.795Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -718,6 +718,107 @@
       "stageDays": {
         "working": 60,
         "calendar": 84
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 2010,
+      "jobNumber": "117808",
+      "projectName": "Cygnet Health Care",
+      "dateReceived": "2026-08-11T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Jupiter Construction",
+      "value": 18790.48,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": 2,
+      "quoteDateSent": "2026-12-15T14:58:30Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "9 Doors",
+      "materialSummaryText": null,
+      "estimatorName": "Toe-knee",
+      "schedulerName": null,
+      "estimatorFullName": "Tony Oliver",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-15T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Jupiter Construction"
+      ],
+      "quoteRevision": 2,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-08-11T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-15T14:58:30Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 169110,
+            "action": "Follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T08:14:51Z",
+            "completeBy": "2027-01-06",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": 284092,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-15T14:59:05Z",
+            "completeBy": "2026-12-15",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": "crm-533461",
+            "action": "CRM event - Jupiter Construction",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-07T16:08:45.627Z",
+            "completeBy": "2027-01-06",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -17681,96 +17782,6 @@
           }
         ],
         "level": "amber"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 2010,
-      "jobNumber": "117808",
-      "projectName": "Cygnet Health Care",
-      "dateReceived": "2026-08-11T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Jupiter Construction",
-      "value": 18790.48,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": 2,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "9 Doors",
-      "materialSummaryText": null,
-      "estimatorName": "Toe-knee",
-      "schedulerName": null,
-      "estimatorFullName": "Tony Oliver",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-15T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
-      "quotedCompanies": [
-        "Jupiter Construction"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-16T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-15T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169110,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-01-06",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-533461",
-            "action": "CRM event - Jupiter Construction",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-07T16:08:45.627Z",
-            "completeBy": "2027-01-06",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
       },
       "stageDays": {
         "working": 0,
