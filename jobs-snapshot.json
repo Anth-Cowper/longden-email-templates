@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:25:06.169Z",
+  "generatedAt": "2026-12-15T10:30:06.175Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -32,7 +32,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 1,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-15T08:55:23Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -17699,6 +17699,165 @@
       "paymentMarker": null
     },
     {
+      "projectId": 191494,
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
+      "dateReceived": "2026-12-04T00:00:00.000Z",
+      "createdAt": "2026-12-04 12:13:45",
+      "companyName": "TMJ Interiors",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 1,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-15T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
+      "quotedCompanies": [
+        "TMJ Interiors"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": null,
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-15T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 265967,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "madi",
+            "createdAt": "2026-12-10T13:04:23Z",
+            "completeBy": "2027-02-10",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-506119",
+            "action": "CRM event - TMJ Interiors",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T12:21:41.307Z",
+            "completeBy": "2027-02-10",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 234481,
+      "jobNumber": "117922",
+      "projectName": "60 Curzon Street",
+      "dateReceived": "2026-12-15T00:00:00.000Z",
+      "createdAt": "2026-12-15 10:23:04",
+      "companyName": "LDB Construction UK Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 2,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-15T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
+      "quotedCompanies": [
+        "LDB Construction UK Ltd"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-15T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-15T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 2064,
       "jobNumber": "117862",
       "projectName": "Birmingham Botanical Gardens",
@@ -17719,7 +17878,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 2,
+      "quoteQueue": 3,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -17788,7 +17947,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 3,
+      "quoteQueue": 4,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -17857,7 +18016,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 4,
+      "quoteQueue": 5,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -17947,7 +18106,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 5,
+      "quoteQueue": 6,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18026,7 +18185,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 6,
+      "quoteQueue": 7,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18095,7 +18254,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 7,
+      "quoteQueue": 8,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18139,165 +18298,6 @@
       "stageDays": {
         "working": 21,
         "calendar": 29
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 234481,
-      "jobNumber": "117922",
-      "projectName": "60 Curzon Street",
-      "dateReceived": "2026-12-15T00:00:00.000Z",
-      "createdAt": "2026-12-15 10:23:04",
-      "companyName": "LDB Construction UK Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-15T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
-      "quotedCompanies": [
-        "LDB Construction UK Ltd"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-15T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-15T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 191494,
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
-      "dateReceived": "2026-12-04T00:00:00.000Z",
-      "createdAt": "2026-12-04 12:13:45",
-      "companyName": "TMJ Interiors",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-15T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
-      "quotedCompanies": [
-        "TMJ Interiors"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": null,
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-15T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 265967,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "madi",
-            "createdAt": "2026-12-10T13:04:23Z",
-            "completeBy": "2027-02-10",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-506119",
-            "action": "CRM event - TMJ Interiors",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T12:21:41.307Z",
-            "completeBy": "2027-02-10",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -23140,8 +23140,8 @@
       "companyName": null
     },
     {
-      "jobNumber": "117921",
-      "projectName": "Albany",
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
       "companyName": null
     },
     {
@@ -23185,13 +23185,23 @@
       "companyName": null
     },
     {
+      "jobNumber": "117921",
+      "projectName": "Albany",
+      "companyName": null
+    },
+    {
       "jobNumber": "117920",
       "projectName": "15 Elm Avenue",
       "companyName": null
     },
     {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
+      "jobNumber": "117911",
+      "projectName": "BAT Globe House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -23207,11 +23217,6 @@
     {
       "jobNumber": "117917",
       "projectName": "Tillypronie House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -23237,11 +23242,6 @@
     {
       "jobNumber": "117881",
       "projectName": "4 Clifton Hill",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117911",
-      "projectName": "BAT Globe House",
       "companyName": null
     },
     {
@@ -23277,6 +23277,11 @@
     {
       "jobNumber": "117687",
       "projectName": "Abingdon Abbey Buildings",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -23342,11 +23347,6 @@
     {
       "jobNumber": "117869",
       "projectName": "Courtauld Institute of Art",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -24845,13 +24845,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
+      "jobNumber": "117417",
+      "projectName": "Curved Doorset",
       "companyName": null
     },
     {
-      "jobNumber": "117417",
-      "projectName": "Curved Doorset",
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
