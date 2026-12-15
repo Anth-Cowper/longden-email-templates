@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:50:05.996Z",
+  "generatedAt": "2026-12-15T08:55:05.940Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -11,96 +11,6 @@
     "Disputed"
   ],
   "boardRows": [
-    {
-      "projectId": 219148,
-      "jobNumber": "117919",
-      "projectName": "Field House Farm",
-      "dateReceived": "2026-12-10T00:00:00.000Z",
-      "createdAt": "2026-12-10 10:00:06",
-      "companyName": "Hardwick Construction (Midlands) Ltd",
-      "value": 34563.72,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-14T10:52:52Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "21 Doors, 21 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Hardwick Construction (Midlands) Ltd"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-10T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-14T10:52:52Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 278911,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-14T10:53:45Z",
-            "completeBy": "2026-12-14",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-688521",
-            "action": "CRM Telephone Call - Hardwick Construction (Midlands) Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-15T08:49:22.114Z",
-            "completeBy": "2027-01-05",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 1,
-        "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
     {
       "projectId": 191483,
       "jobNumber": "117910",
@@ -2192,6 +2102,96 @@
             "assignedTo": "Saqib Sindhu",
             "createdAt": null,
             "completeBy": "2026-12-23",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 1,
+        "calendar": 1
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 219148,
+      "jobNumber": "117919",
+      "projectName": "Field House Farm",
+      "dateReceived": "2026-12-10T00:00:00.000Z",
+      "createdAt": "2026-12-10 10:00:06",
+      "companyName": "Hardwick Construction (Midlands) Ltd",
+      "value": 34563.72,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-14T10:52:52Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "21 Doors, 21 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-10T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Hardwick Construction (Midlands) Ltd"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-10T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-14T10:52:52Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 278911,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-14T10:53:45Z",
+            "completeBy": "2027-01-05",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-688521",
+            "action": "CRM Telephone Call - Hardwick Construction (Midlands) Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-15T08:49:22.114Z",
+            "completeBy": "2027-01-05",
             "kind": "crm",
             "level": "green"
           }
@@ -17885,7 +17885,7 @@
       "dateReceived": "2026-12-14T00:00:00.000Z",
       "createdAt": "2026-12-14 14:06:39",
       "companyName": "Adam Architecture (London)",
-      "value": 10668.42,
+      "value": 11083.57,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
