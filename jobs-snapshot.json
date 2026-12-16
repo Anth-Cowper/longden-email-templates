@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:55:25.068Z",
+  "generatedAt": "2026-12-16T13:00:25.288Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1012,7 +1012,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 2,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-15T16:27:50Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -1437,97 +1437,6 @@
       "stageDays": {
         "working": 3,
         "calendar": 5
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 216994,
-      "jobNumber": "117917",
-      "projectName": "Tillypronie House",
-      "dateReceived": "2026-12-09T00:00:00.000Z",
-      "createdAt": "2026-12-09 12:38:36",
-      "companyName": "Chap Group Limited · GM Timber Systems",
-      "value": 117777.72,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-10T11:28:50.209Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "41 Doors, 40 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Chap Group Limited",
-        "GM Timber Systems"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-09T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-10T11:28:50.209Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 263373,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-09T15:48:22Z",
-            "completeBy": "2027-03-24",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-615490",
-            "action": "CRM Telephone Call - Chap Group Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": null,
-            "completeBy": "2027-03-24",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 4,
-        "calendar": 6
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -18534,6 +18443,98 @@
       "paymentMarker": null
     },
     {
+      "projectId": 216994,
+      "jobNumber": "117917",
+      "projectName": "Tillypronie House",
+      "dateReceived": "2026-12-09T00:00:00.000Z",
+      "createdAt": "2026-12-09 12:38:36",
+      "companyName": "Chap Group Limited · GM Timber Systems · Kishorn Heritage",
+      "value": 117777.72,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 2,
+      "quoteDateSent": "2026-12-10T11:28:50.209Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "41 Doors, 40 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-16T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-18T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-23T00:00:00.000Z",
+      "quotedCompanies": [
+        "Chap Group Limited",
+        "GM Timber Systems",
+        "Kishorn Heritage"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-18T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": true,
+      "stageEnteredAt": "2026-12-16T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 263373,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-09T15:48:22Z",
+            "completeBy": "2027-03-24",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-615490",
+            "action": "CRM Telephone Call - Chap Group Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": null,
+            "completeBy": "2027-03-24",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 234481,
       "jobNumber": "117922",
       "projectName": "60 Curzon Street",
@@ -23723,11 +23724,6 @@
       "companyName": "Griggs Homes"
     },
     {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
-      "companyName": null
-    },
-    {
       "jobNumber": "117905",
       "projectName": "2 Fitzhardinge Street",
       "companyName": null
@@ -23740,6 +23736,11 @@
     {
       "jobNumber": "117898",
       "projectName": "Stockhill Lane Fire Station",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117922",
+      "projectName": "60 Curzon Street",
       "companyName": null
     },
     {
@@ -23783,6 +23784,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
+      "companyName": null
+    },
+    {
       "jobNumber": "117921",
       "projectName": "Albany",
       "companyName": null
@@ -23793,8 +23799,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117922",
-      "projectName": "60 Curzon Street",
+      "jobNumber": "117917",
+      "projectName": "Tillypronie House",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -23805,11 +23816,6 @@
     {
       "jobNumber": "117883",
       "projectName": "Stoneleigh Abbey",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117917",
-      "projectName": "Tillypronie House",
       "companyName": null
     },
     {
@@ -23855,11 +23861,6 @@
     {
       "jobNumber": "117826",
       "projectName": "London House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -23933,11 +23934,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
-      "companyName": null
-    },
-    {
       "jobNumber": "117908",
       "projectName": "Parkhead Station House",
       "companyName": null
@@ -23945,6 +23941,11 @@
     {
       "jobNumber": "117889",
       "projectName": "Walton Park",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -24158,6 +24159,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117899",
+      "projectName": "Middleton Old Grammar School",
+      "companyName": null
+    },
+    {
       "jobNumber": "117895",
       "projectName": "1 Wyndham Yard",
       "companyName": null
@@ -24236,11 +24242,6 @@
       "jobNumber": "116270",
       "projectName": "Avonbank Building - Phase 2",
       "companyName": "Bespoke Construction Services Limited"
-    },
-    {
-      "jobNumber": "117899",
-      "projectName": "Middleton Old Grammar School",
-      "companyName": null
     },
     {
       "jobNumber": "116290",
@@ -25323,6 +25324,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
+    },
+    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -25413,11 +25419,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
-    },
-    {
       "jobNumber": "117815",
       "projectName": "Amazon Bray Studio",
       "companyName": null
@@ -25453,13 +25454,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117417",
-      "projectName": "Curved Doorset",
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
+      "jobNumber": "117417",
+      "projectName": "Curved Doorset",
       "companyName": null
     },
     {
