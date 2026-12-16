@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:05:25.787Z",
+  "generatedAt": "2026-12-16T12:10:25.288Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18244,7 +18244,12 @@
       },
       "stageDays": null,
       "invoiceMarker": null,
-      "paymentMarker": null
+      "paymentMarker": null,
+      "finishSample": {
+        "state": "none",
+        "text": "Stain sample not recorded",
+        "released": false
+      }
     },
     {
       "projectId": 2033,
