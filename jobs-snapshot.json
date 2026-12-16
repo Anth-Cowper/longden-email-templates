@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:10:25.255Z",
+  "generatedAt": "2026-12-16T08:15:25.320Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16332,6 +16332,14 @@
             "to": "2026-12-16",
             "days": 2,
             "calDays": 2
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-12-16",
+            "to": "2026-12-16",
+            "days": 0,
+            "calDays": 0
           },
           {
             "status": "Signed off into Production",
