@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:30:25.261Z",
+  "generatedAt": "2026-12-16T11:35:25.048Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -15273,176 +15273,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1276,
-      "jobNumber": "117072",
-      "projectName": "38 Chelsea Square",
-      "dateReceived": "2024-06-25T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Verve Concepts",
-      "value": 14539.3,
-      "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "I",
-      "remake": false,
-      "orderDate": "2025-11-24T00:00:00.000Z",
-      "orderTriggeredAt": "2025-11-24T17:21:01.299Z",
-      "releasedAt": null,
-      "deliveryDate": "2027-03-10T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2025-12-04T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-11T00:00:00.000Z",
-      "jobSummaryText": "8 Frames, 2 Miscellaneous",
-      "materialSummaryText": "European Oak, Poplar (Tulipwood), Flush",
-      "estimatorName": "George",
-      "schedulerName": "Anth",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Anthony Cowper",
-      "schedulingStatusName": "Pre-release handover meeting",
-      "schedulingPosition": "U",
-      "percentComplete": 93.5,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 774,
-      "phaseNumber": "1",
-      "sortDate": "2025-12-04T00:00:00.000Z",
-      "stageEnteredAt": "2025-12-16",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "phaseTimes": {
-        "projectId": 1276,
-        "job": "117072",
-        "project": "38 Chelsea Square",
-        "phase": "1",
-        "value": 14539.3,
-        "start": "2025-12-16",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": null,
-          "running": true,
-          "totalDays": 253,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 253,
-          "totalCalDays": 365,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 365,
-          "waitingOnUsDays": 106,
-          "waitingOnClientDays": 115,
-          "holdsKnown": false
-        },
-        "currentStatus": {
-          "name": "Pre-release handover meeting",
-          "since": "2026-12-09",
-          "days": 5,
-          "calDays": 7
-        },
-        "stays": [
-          {
-            "status": "Awaiting Drawing Comments",
-            "position": "T",
-            "from": "2026-02-03",
-            "to": "2026-05-20",
-            "days": 73,
-            "calDays": 106
-          },
-          {
-            "status": "Redrawing with Finishes [4]",
-            "position": "U",
-            "from": "2026-05-20",
-            "to": "2026-06-08",
-            "days": 12,
-            "calDays": 19
-          },
-          {
-            "status": "Stain Samples Longden",
-            "position": "U",
-            "from": "2026-06-08",
-            "to": "2026-10-08",
-            "days": 87,
-            "calDays": 122
-          },
-          {
-            "status": "Stain Samples Client",
-            "position": "T",
-            "from": "2026-10-08",
-            "to": "2026-11-23",
-            "days": 32,
-            "calDays": 46
-          },
-          {
-            "status": "Revised drawings sent [4]",
-            "position": "T",
-            "from": "2026-11-23",
-            "to": "2026-12-07",
-            "days": 10,
-            "calDays": 14
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-12-07",
-            "to": "2026-12-09",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Pre-release handover meeting",
-            "position": "U",
-            "from": "2026-12-09",
-            "to": null,
-            "days": 5,
-            "calDays": 7
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 253,
-          "calDays": 365
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2025-12-04",
-        "until": null,
-        "days": 261,
-        "calDays": 377
-      },
-      "stageDays": {
-        "working": 253,
-        "calendar": 365
-      },
-      "invoiceMarker": "Due",
-      "paymentMarker": null,
-      "finishSample": {
-        "state": "none",
-        "text": "Stain sample not recorded",
-        "released": false
-      }
-    },
-    {
       "projectId": 1780,
       "jobNumber": "117578",
       "projectName": "Little Blunts Farm",
@@ -21464,6 +21294,150 @@
         "samplesBy": null,
         "early": false,
         "cutters": null
+      }
+    },
+    {
+      "projectId": 1276,
+      "jobNumber": "117072",
+      "projectName": "38 Chelsea Square",
+      "dateReceived": "2024-06-25T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Verve Concepts",
+      "value": 14539.3,
+      "phaseStatus": "Planning Pool",
+      "drawingRevision": "I",
+      "remake": false,
+      "orderDate": "2025-11-24T00:00:00.000Z",
+      "orderTriggeredAt": "2025-11-24T17:21:01.299Z",
+      "releasedAt": "2026-12-16",
+      "deliveryDate": "2027-03-10T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2025-12-04T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-11T00:00:00.000Z",
+      "jobSummaryText": "8 Frames, 2 Miscellaneous",
+      "materialSummaryText": "European Oak, Poplar (Tulipwood), Flush",
+      "estimatorName": "George",
+      "schedulerName": "Anth",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Anthony Cowper",
+      "schedulingStatusName": "Production ticket check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Production",
+      "phaseId": 774,
+      "phaseNumber": "1",
+      "sortDate": "2026-12-16",
+      "stageEnteredAt": "2026-12-16",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 286683,
+            "action": "Release - purchasing",
+            "target": null,
+            "assignedTo": "Ellie Nevison",
+            "createdAt": "2026-12-16T11:31:22Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          },
+          {
+            "id": 286684,
+            "action": "Release - CNC",
+            "target": null,
+            "assignedTo": "Duane Beagle",
+            "createdAt": "2026-12-16T11:31:22Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          },
+          {
+            "id": 286685,
+            "action": "Release - customer handover",
+            "target": null,
+            "assignedTo": "Graeme Vickers",
+            "createdAt": "2026-12-16T11:31:22Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          },
+          {
+            "id": 286686,
+            "action": "Send delivery arrangements",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-16T11:35:19Z",
+            "completeBy": "2026-12-23",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": "Due",
+      "paymentMarker": null,
+      "cnc": {
+        "status": "todo",
+        "statusLabel": "To do",
+        "waitingOn": null,
+        "waitingOnLabel": null,
+        "note": "",
+        "keeps": null,
+        "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
+        "frames": null,
+        "doors": null,
+        "curves": null,
+        "templates": null,
+        "ironmongery": "",
+        "actionId": null,
+        "waitingBy": null,
+        "waitingSince": null,
+        "doneAt": null,
+        "doneBy": null,
+        "updatedAt": null,
+        "updatedBy": null,
+        "samples": null,
+        "samplesLabel": null,
+        "samplesNote": "",
+        "samplesAt": null,
+        "samplesBy": null,
+        "early": false,
+        "cutters": null
+      },
+      "finishSample": {
+        "state": "none",
+        "text": "Stain sample not recorded",
+        "released": true
       }
     },
     {
