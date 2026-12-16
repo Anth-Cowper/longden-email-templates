@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:35:25.060Z",
+  "generatedAt": "2026-12-16T10:50:25.059Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17467,9 +17467,9 @@
       "schedulerName": "madi",
       "estimatorFullName": "Madi Glen",
       "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Initial RFI Sent",
+      "schedulingStatusName": "Design Query Client",
       "schedulingPosition": "T",
-      "percentComplete": 4.3,
+      "percentComplete": 10.9,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
