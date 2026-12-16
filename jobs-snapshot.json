@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:45:24.978Z",
+  "generatedAt": "2026-12-16T08:10:25.255Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16120,8 +16120,8 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Alfie Price",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Final Approval",
-      "schedulingPosition": "T",
+      "schedulingStatusName": "Signed off into Production",
+      "schedulingPosition": "U",
       "percentComplete": 91.3,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
@@ -16143,8 +16143,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 286679,
+            "action": "Pre-release meeting required",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-12-16T08:07:22Z",
+            "completeBy": "2026-12-17",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          }
+        ],
+        "level": "green"
       },
       "phaseTimes": {
         "projectId": 1523,
@@ -16171,10 +16183,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Final Approval",
-          "since": "2026-12-14",
-          "days": 2,
-          "calDays": 2
+          "name": "Signed off into Production",
+          "since": "2026-12-16",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -16317,9 +16329,17 @@
             "status": "Final Approval",
             "position": "T",
             "from": "2026-12-14",
-            "to": null,
+            "to": "2026-12-16",
             "days": 2,
             "calDays": 2
+          },
+          {
+            "status": "Signed off into Production",
+            "position": "U",
+            "from": "2026-12-16",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
