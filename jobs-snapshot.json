@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:40:20.610Z",
+  "generatedAt": "2026-12-16T02:45:24.978Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2667,9 +2667,9 @@
       "estimatedSignOff": null,
       "jobSummaryText": "302 Doors, 264 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -16114,7 +16114,7 @@
       "quoteDateSent": null,
       "depositPaidAt": "2026-08-06T00:00:00.000Z",
       "estimatedSignOff": "2026-12-18T00:00:00.000Z",
-      "jobSummaryText": "17 Leaves, 38 Frames, 281 Miscellaneous",
+      "jobSummaryText": "17 Leaves, 38 Frames, 282 Miscellaneous",
       "materialSummaryText": "Poplar (Tulipwood), Sapele, Flush",
       "estimatorName": "Alfie Price",
       "schedulerName": "Toe-knee",
@@ -21209,7 +21209,7 @@
       "remake": false,
       "orderDate": "2024-10-24T00:00:00.000Z",
       "orderTriggeredAt": "2024-10-24T15:23:21.124Z",
-      "releasedAt": "2026-12-15",
+      "releasedAt": "2026-12-14T15:50:22.247Z",
       "deliveryDate": "2027-02-15T00:00:00.000Z",
       "deliveryDateConfirmed": false,
       "deliveryDateConfirmedBy": null,
@@ -21238,8 +21238,8 @@
       "stage": "Production",
       "phaseId": 81213,
       "phaseNumber": "3",
-      "sortDate": "2026-12-15",
-      "stageEnteredAt": "2026-12-15",
+      "sortDate": "2026-12-14T15:50:22.247Z",
+      "stageEnteredAt": "2026-12-14T15:50:22.247Z",
       "salesOwner": {
         "id": 44,
         "name": "Saqib Sindhu",
@@ -21266,8 +21266,8 @@
         "level": "green"
       },
       "stageDays": {
-        "working": 1,
-        "calendar": 1
+        "working": 2,
+        "calendar": 2
       },
       "invoiceMarker": null,
       "paymentMarker": null,
