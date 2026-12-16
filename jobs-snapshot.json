@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:10:25.276Z",
+  "generatedAt": "2026-12-16T13:15:25.267Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16996,9 +16996,9 @@
       "schedulerName": "madi",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Redrawing following Comments [1]",
-      "schedulingPosition": "U",
-      "percentComplete": 52.2,
+      "schedulingStatusName": "Ironmongery Queries Client",
+      "schedulingPosition": "T",
+      "percentComplete": 67.4,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -17047,7 +17047,7 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Redrawing following Comments [1]",
+          "name": "Ironmongery Queries Client",
           "since": "2026-12-16",
           "days": 0,
           "calDays": 0
@@ -17168,6 +17168,14 @@
           {
             "status": "Redrawing following Comments [1]",
             "position": "U",
+            "from": "2026-12-16",
+            "to": "2026-12-16",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Ironmongery Queries Client",
+            "position": "T",
             "from": "2026-12-16",
             "to": null,
             "days": 0,
