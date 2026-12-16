@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:05:25.313Z",
+  "generatedAt": "2026-12-16T10:10:25.260Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -841,107 +841,6 @@
       "stageDays": {
         "working": 78,
         "calendar": 111
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 1993,
-      "jobNumber": "117791",
-      "projectName": "2 Templewood Avenue",
-      "dateReceived": "2026-07-22T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "Vitpol Building Services Ltd",
-      "value": 31932.69,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-11T11:40:56Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "21 Doors, 16 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "Beef",
-      "schedulerName": null,
-      "estimatorFullName": "Beth Oliver-Williams",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-10T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "Vitpol Building Services Ltd"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-07-22T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-11T11:40:56Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169127,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-15",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 271150,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-11T11:41:00Z",
-            "completeBy": "2027-01-06",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-8950",
-            "action": "CRM Telephone Call - Vitpol Building Services Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-10-12T10:36:03.088Z",
-            "completeBy": "2027-01-06",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 3,
-        "calendar": 5
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -7693,6 +7592,96 @@
       "stageDays": {
         "working": 91,
         "calendar": 128
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1993,
+      "jobNumber": "117791",
+      "projectName": "2 Templewood Avenue",
+      "dateReceived": "2026-07-22T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Vitpol Building Services Ltd",
+      "value": 31932.69,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-11T11:40:56Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "21 Doors, 16 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "Beef",
+      "schedulerName": null,
+      "estimatorFullName": "Beth Oliver-Williams",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-09T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-10T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "Vitpol Building Services Ltd"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-07-22T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-11T11:40:56Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 271150,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-11T11:41:00Z",
+            "completeBy": "2027-01-06",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-8950",
+            "action": "CRM Telephone Call - Vitpol Building Services Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-10-12T10:36:03.088Z",
+            "completeBy": "2027-01-06",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 3,
+        "calendar": 5
       },
       "invoiceMarker": null,
       "paymentMarker": null
