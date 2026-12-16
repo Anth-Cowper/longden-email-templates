@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:20:25.296Z",
+  "generatedAt": "2026-12-16T12:55:25.068Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18004,20 +18004,8 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [
-          {
-            "id": 265974,
-            "action": "RFI sent - waiting for site information",
-            "target": null,
-            "assignedTo": "madi",
-            "createdAt": "2026-12-10T16:02:23Z",
-            "completeBy": "2026-12-17",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          }
-        ],
-        "level": "green"
+        "openNotes": [],
+        "level": null
       },
       "phaseTimes": null,
       "jobTimes": {
