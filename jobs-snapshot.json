@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:00:25.306Z",
+  "generatedAt": "2026-12-16T10:05:25.313Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -97,186 +97,6 @@
       "stageDays": {
         "working": 1,
         "calendar": 1
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 191483,
-      "jobNumber": "117910",
-      "projectName": "The Malverleys",
-      "dateReceived": "2026-12-04T00:00:00.000Z",
-      "createdAt": "2026-12-04 10:36:57",
-      "companyName": "CC London Construction Ltd",
-      "value": 70265.87,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-08T16:26:10Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "27 Doors, 25 Frames",
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-10T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "CC London Construction Ltd"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-04T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-08T16:26:10Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 260777,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Alfie Price",
-            "createdAt": "2026-12-08T16:26:44Z",
-            "completeBy": "2026-12-15",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-506104",
-            "action": "CRM event - CC London Construction Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-04T10:38:26.785Z",
-            "completeBy": "2027-02-24",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 6,
-        "calendar": 8
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 146646,
-      "jobNumber": "117900",
-      "projectName": "Bell House",
-      "dateReceived": "2026-11-17T00:00:00.000Z",
-      "createdAt": "2026-11-17 10:50:22",
-      "companyName": "PIB Contractors Ltd",
-      "value": 66608.42,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-08T10:55:41Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "34 Doors, 32 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-03T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "PIB Contractors Ltd"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-17T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-08T10:55:41Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 258188,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-08T10:56:09Z",
-            "completeBy": "2026-12-15",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": "crm-315573",
-            "action": "CRM event - PIB Contractors Ltd",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T10:51:41.073Z",
-            "completeBy": "2027-01-12",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "red"
-      },
-      "stageDays": {
-        "working": 6,
-        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -2365,6 +2185,96 @@
       "paymentMarker": null
     },
     {
+      "projectId": 191483,
+      "jobNumber": "117910",
+      "projectName": "The Malverleys",
+      "dateReceived": "2026-12-04T00:00:00.000Z",
+      "createdAt": "2026-12-04 10:36:57",
+      "companyName": "CC London Construction Ltd",
+      "value": 70265.87,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-08T16:26:10Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "27 Doors, 25 Frames",
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-04T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-10T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "CC London Construction Ltd"
+      ],
+      "quoteRevision": 0,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-04T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-08T16:26:10Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 260777,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Alfie Price",
+            "createdAt": "2026-12-08T16:26:44Z",
+            "completeBy": "2027-03-09",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-506104",
+            "action": "CRM event - CC London Construction Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-04T10:38:26.785Z",
+            "completeBy": "2027-03-09",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 6,
+        "calendar": 8
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 191494,
       "jobNumber": "117911",
       "projectName": "BAT Globe House",
@@ -3081,6 +2991,96 @@
       "stageDays": {
         "working": 14,
         "calendar": 20
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 146646,
+      "jobNumber": "117900",
+      "projectName": "Bell House",
+      "dateReceived": "2026-11-17T00:00:00.000Z",
+      "createdAt": "2026-11-17 10:50:22",
+      "companyName": "PIB Contractors Ltd",
+      "value": 66608.42,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": "2026-12-08T10:55:41Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": "34 Doors, 32 Frames",
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": null,
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-03T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-03T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "PIB Contractors Ltd"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-17T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-08T10:55:41Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 258188,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-08T10:56:09Z",
+            "completeBy": "2027-01-12",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-315573",
+            "action": "CRM event - PIB Contractors Ltd",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T10:51:41.073Z",
+            "completeBy": "2027-01-12",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 6,
+        "calendar": 8
       },
       "invoiceMarker": null,
       "paymentMarker": null
