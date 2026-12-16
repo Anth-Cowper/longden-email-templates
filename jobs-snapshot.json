@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:00:25.288Z",
+  "generatedAt": "2026-12-16T13:10:25.276Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17883,7 +17883,7 @@
       "quoteQueue": null,
       "quoteDateSent": null,
       "depositPaidAt": null,
-      "estimatedSignOff": null,
+      "estimatedSignOff": "2027-01-11T00:00:00.000Z",
       "jobSummaryText": "2 Leaves, 1 Miscellaneous",
       "materialSummaryText": "European Oak, Sapele",
       "estimatorName": "George",
