@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:56:56.926Z",
+  "generatedAt": "2026-12-16T15:07:01.299Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14487,17 +14487,6 @@
             "completeBy": "2026-12-02",
             "kind": "task",
             "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 289278,
-            "action": "Frame adjustments",
-            "target": null,
-            "assignedTo": "Beef",
-            "createdAt": "2026-12-16T13:24:56Z",
-            "completeBy": "2026-12-17",
-            "kind": "todo",
-            "level": "green",
             "lineTag": null
           }
         ],
