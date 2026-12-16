@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:50:25.059Z",
+  "generatedAt": "2026-12-16T11:30:25.261Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16501,8 +16501,8 @@
       "schedulerName": "madi",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Design Query Client",
-      "schedulingPosition": "T",
+      "schedulingStatusName": "Redrawing following Comments [1]",
+      "schedulingPosition": "U",
       "percentComplete": 52.2,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
@@ -16552,10 +16552,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Design Query Client",
-          "since": "2026-12-10",
-          "days": 4,
-          "calDays": 6
+          "name": "Redrawing following Comments [1]",
+          "since": "2026-12-16",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -16666,9 +16666,17 @@
             "status": "Design Query Client",
             "position": "T",
             "from": "2026-12-10",
-            "to": null,
+            "to": "2026-12-16",
             "days": 4,
             "calDays": 6
+          },
+          {
+            "status": "Redrawing following Comments [1]",
+            "position": "U",
+            "from": "2026-12-16",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
@@ -17891,7 +17899,7 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-15T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-16T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-18T00:00:00.000Z",
       "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
       "quotedCompanies": [
         "KS Construction Group Ltd"
@@ -17901,7 +17909,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-16T00:00:00.000Z",
+      "sortDate": "2026-12-18T00:00:00.000Z",
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-15T00:00:00.000Z",
@@ -17981,7 +17989,7 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-15T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-15T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-22T00:00:00.000Z",
       "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
       "quotedCompanies": [
         "LDB Construction UK Ltd"
@@ -17991,7 +17999,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-15T00:00:00.000Z",
+      "sortDate": "2026-12-22T00:00:00.000Z",
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-15T00:00:00.000Z",
