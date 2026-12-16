@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:22:39.282Z",
+  "generatedAt": "2026-12-16T13:27:43.307Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14396,6 +14396,17 @@
             "kind": "task",
             "level": "red",
             "lineTag": null
+          },
+          {
+            "id": 289278,
+            "action": "Frame adjustments",
+            "target": null,
+            "assignedTo": "Beef",
+            "createdAt": "2026-12-16T13:24:56Z",
+            "completeBy": "2026-12-17",
+            "kind": "todo",
+            "level": "green",
+            "lineTag": null
           }
         ],
         "level": "red"
@@ -15552,8 +15563,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 289277,
+            "action": "project cancelled - cancellation fees to be determined ",
+            "target": null,
+            "assignedTo": "Anth",
+            "createdAt": "2026-12-16T13:24:35Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
       },
       "phaseTimes": {
         "projectId": 1473,
@@ -20546,7 +20569,7 @@
       "remake": false,
       "orderDate": "2025-11-24T00:00:00.000Z",
       "orderTriggeredAt": "2025-11-24T17:21:01.299Z",
-      "releasedAt": "2026-12-16",
+      "releasedAt": "2026-12-10T12:56:46.727Z",
       "deliveryDate": "2027-03-10T00:00:00.000Z",
       "deliveryDateConfirmed": false,
       "deliveryDateConfirmedBy": null,
@@ -20575,8 +20598,8 @@
       "stage": "Production",
       "phaseId": 774,
       "phaseNumber": "1",
-      "sortDate": "2026-12-16",
-      "stageEnteredAt": "2026-12-16",
+      "sortDate": "2026-12-10T12:56:46.727Z",
+      "stageEnteredAt": "2026-12-10T12:56:46.727Z",
       "salesOwner": {
         "id": 44,
         "name": "Saqib Sindhu",
@@ -20647,8 +20670,8 @@
         "level": "red"
       },
       "stageDays": {
-        "working": 0,
-        "calendar": 0
+        "working": 4,
+        "calendar": 6
       },
       "invoiceMarker": "Due",
       "paymentMarker": null,
