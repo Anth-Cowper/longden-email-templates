@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:00:19.601Z",
+  "generatedAt": "2026-12-17T14:00:19.583Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -19539,7 +19539,7 @@
       "schedulerName": "Beef",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": "Production ticket check complete",
+      "schedulingStatusName": "Production Ticket Check",
       "schedulingPosition": "U",
       "percentComplete": 100,
       "quoteDateReceived": null,
@@ -19561,7 +19561,7 @@
       "salesOwnerCode": "SS",
       "flagged": {
         "statusFlag": null,
-        "statusSince": null,
+        "statusSince": "2026-12-17T13:59:00Z",
         "openNotes": [
           {
             "id": 206457,
