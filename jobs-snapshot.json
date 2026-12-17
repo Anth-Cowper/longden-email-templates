@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:05:19.590Z",
+  "generatedAt": "2026-12-17T15:20:19.602Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14327,6 +14327,121 @@
       "stageDays": {
         "working": 65,
         "calendar": 91
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1276,
+      "jobNumber": "117072",
+      "projectName": "38 Chelsea Square",
+      "dateReceived": "2024-06-25T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "Verve Concepts",
+      "value": 0,
+      "phaseStatus": "Scheduling WIP",
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": "2025-11-24T00:00:00.000Z",
+      "orderTriggeredAt": "2025-11-24T17:21:01.299Z",
+      "releasedAt": null,
+      "deliveryDate": "2027-05-13T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2025-12-04T00:00:00.000Z",
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": "George",
+      "schedulerName": "Anth",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Anthony Cowper",
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Scheduling",
+      "phaseId": 121457,
+      "phaseNumber": "2",
+      "sortDate": "2025-12-04T00:00:00.000Z",
+      "stageEnteredAt": "2026-12-17",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 294459,
+            "action": "RFI required",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-17T15:20:14Z",
+            "completeBy": "2026-12-17",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "phaseTimes": {
+        "projectId": 1276,
+        "job": "117072",
+        "project": "38 Chelsea Square",
+        "phase": "2",
+        "value": 0,
+        "start": "2026-12-17",
+        "startedBy": "added",
+        "cancelled": false,
+        "scheduling": {
+          "released": null,
+          "running": true,
+          "totalDays": 0,
+          "onHoldClientDays": 0,
+          "onHoldLongdenDays": 0,
+          "activeDays": 0,
+          "totalCalDays": 0,
+          "onHoldClientCalDays": 0,
+          "onHoldLongdenCalDays": 0,
+          "activeCalDays": 0,
+          "waitingOnUsDays": 0,
+          "waitingOnClientDays": 0,
+          "holdsKnown": true
+        },
+        "currentStatus": null,
+        "stays": [],
+        "withUs": {
+          "until": null,
+          "how": "running",
+          "days": 0,
+          "calDays": 0
+        }
+      },
+      "jobTimes": {
+        "depositPaid": "2025-12-04",
+        "until": null,
+        "days": 262,
+        "calDays": 378
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
