@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:25:19.585Z",
+  "generatedAt": "2026-12-17T12:55:19.576Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14081,258 +14081,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1448,
-      "jobNumber": "117245",
-      "projectName": "71 Gloucester Place",
-      "dateReceived": "2024-12-12T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "GD Construction Ltd",
-      "value": 10296.3,
-      "phaseStatus": "On Amend",
-      "drawingRevision": "D",
-      "remake": false,
-      "orderDate": "2026-07-06T00:00:00.000Z",
-      "orderTriggeredAt": "2026-07-06T16:26:55.777Z",
-      "releasedAt": "2026-11-26T14:19:48.860Z",
-      "deliveryDate": "2027-01-18T00:00:00.000Z",
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": "2026-07-07T00:00:00.000Z",
-      "estimatedSignOff": "2026-11-16T00:00:00.000Z",
-      "jobSummaryText": "10 Leaves, 9 Frames, 1 Miscellaneous",
-      "materialSummaryText": "Poplar (Tulipwood)",
-      "estimatorName": "George",
-      "schedulerName": "Beef",
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": "Production ticket check complete",
-      "schedulingPosition": "U",
-      "percentComplete": 100,
-      "quoteDateReceived": null,
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [],
-      "quoteRevision": null,
-      "stage": "Scheduling",
-      "phaseId": 1005,
-      "phaseNumber": "2",
-      "sortDate": "2026-07-07T00:00:00.000Z",
-      "stageEnteredAt": "2026-09-07",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 206457,
-            "action": "Send delivery arrangements",
-            "target": null,
-            "assignedTo": "Daniella Jackson",
-            "createdAt": "2026-11-26T14:21:34Z",
-            "completeBy": "2026-12-03",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
-      },
-      "phaseTimes": {
-        "projectId": 1448,
-        "job": "117245",
-        "project": "71 Gloucester Place",
-        "phase": "2",
-        "value": 10296.3,
-        "start": "2026-09-07",
-        "startedBy": "added",
-        "cancelled": false,
-        "scheduling": {
-          "released": "2026-11-26",
-          "running": false,
-          "totalDays": 58,
-          "onHoldClientDays": 0,
-          "onHoldLongdenDays": 0,
-          "activeDays": 58,
-          "totalCalDays": 80,
-          "onHoldClientCalDays": 0,
-          "onHoldLongdenCalDays": 0,
-          "activeCalDays": 80,
-          "waitingOnUsDays": 16,
-          "waitingOnClientDays": 42,
-          "holdsKnown": true
-        },
-        "currentStatus": null,
-        "stays": [
-          {
-            "status": "Rev A Drawing in Process",
-            "position": "U",
-            "from": "2026-09-07",
-            "to": "2026-09-10",
-            "days": 3,
-            "calDays": 3
-          },
-          {
-            "status": "Rev A Drawing sent",
-            "position": "T",
-            "from": "2026-09-10",
-            "to": "2026-09-29",
-            "days": 13,
-            "calDays": 19
-          },
-          {
-            "status": "Redrawing following Comments [1]",
-            "position": "U",
-            "from": "2026-09-29",
-            "to": "2026-09-29",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Revised drawings sent [1]",
-            "position": "T",
-            "from": "2026-09-29",
-            "to": "2026-10-28",
-            "days": 21,
-            "calDays": 29
-          },
-          {
-            "status": "Redrawing to Templates [2]",
-            "position": "U",
-            "from": "2026-10-28",
-            "to": "2026-10-28",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Revised drawings sent [2]",
-            "position": "T",
-            "from": "2026-10-28",
-            "to": "2026-11-04",
-            "days": 5,
-            "calDays": 7
-          },
-          {
-            "status": "Redrawing With Mouldings [3]",
-            "position": "U",
-            "from": "2026-11-04",
-            "to": "2026-11-06",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Revised drawings sent [3]",
-            "position": "T",
-            "from": "2026-11-06",
-            "to": "2026-11-09",
-            "days": 1,
-            "calDays": 3
-          },
-          {
-            "status": "Final Approval",
-            "position": "T",
-            "from": "2026-11-09",
-            "to": "2026-11-11",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Signed off into Production",
-            "position": "U",
-            "from": "2026-11-11",
-            "to": "2026-11-17",
-            "days": 4,
-            "calDays": 6
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-11-17",
-            "to": "2026-11-17",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Pre-release handover meeting",
-            "position": "U",
-            "from": "2026-11-17",
-            "to": "2026-11-18",
-            "days": 1,
-            "calDays": 1
-          },
-          {
-            "status": "Manufacturing Paperwork Produced",
-            "position": "U",
-            "from": "2026-11-18",
-            "to": "2026-11-18",
-            "days": 0,
-            "calDays": 0
-          },
-          {
-            "status": "Production Ticket Check",
-            "position": "U",
-            "from": "2026-11-18",
-            "to": "2026-11-20",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Production ticket check complete",
-            "position": "U",
-            "from": "2026-11-20",
-            "to": "2026-11-23",
-            "days": 1,
-            "calDays": 3
-          },
-          {
-            "status": "Production Ticket Check",
-            "position": "U",
-            "from": "2026-11-23",
-            "to": "2026-11-25",
-            "days": 2,
-            "calDays": 2
-          },
-          {
-            "status": "Production ticket check complete",
-            "position": "U",
-            "from": "2026-11-25",
-            "to": "2026-11-26",
-            "days": 1,
-            "calDays": 1
-          }
-        ],
-        "withUs": {
-          "until": null,
-          "how": "running",
-          "days": 73,
-          "calDays": 101
-        }
-      },
-      "jobTimes": {
-        "depositPaid": "2026-07-07",
-        "until": null,
-        "days": 116,
-        "calDays": 163
-      },
-      "stageDays": {
-        "working": 73,
-        "calendar": 101
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 341,
       "jobNumber": "116128",
       "projectName": "Longden Doors Test doors",
@@ -19718,6 +19466,112 @@
       "stageDays": {
         "working": 16,
         "calendar": 22
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null,
+      "cnc": {
+        "status": "todo",
+        "statusLabel": "To do",
+        "waitingOn": null,
+        "waitingOnLabel": null,
+        "note": "",
+        "keeps": null,
+        "keepsLabel": null,
+        "cuttersStatus": null,
+        "cuttersStatusLabel": null,
+        "frames": null,
+        "doors": null,
+        "curves": null,
+        "templates": null,
+        "ironmongery": "",
+        "actionId": null,
+        "waitingBy": null,
+        "waitingSince": null,
+        "doneAt": null,
+        "doneBy": null,
+        "updatedAt": null,
+        "updatedBy": null,
+        "samples": null,
+        "samplesLabel": null,
+        "samplesNote": "",
+        "samplesAt": null,
+        "samplesBy": null,
+        "early": false,
+        "cutters": null
+      }
+    },
+    {
+      "projectId": 1448,
+      "jobNumber": "117245",
+      "projectName": "71 Gloucester Place",
+      "dateReceived": "2024-12-12T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "GD Construction Ltd",
+      "value": 10296.3,
+      "phaseStatus": "Planning Pool",
+      "drawingRevision": "D",
+      "remake": false,
+      "orderDate": "2026-07-06T00:00:00.000Z",
+      "orderTriggeredAt": "2026-07-06T16:26:55.777Z",
+      "releasedAt": "2026-11-26T14:19:48.860Z",
+      "deliveryDate": "2027-01-18T00:00:00.000Z",
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": "2026-07-07T00:00:00.000Z",
+      "estimatedSignOff": "2026-11-16T00:00:00.000Z",
+      "jobSummaryText": "10 Leaves, 9 Frames, 1 Miscellaneous",
+      "materialSummaryText": "Poplar (Tulipwood)",
+      "estimatorName": "George",
+      "schedulerName": "Beef",
+      "estimatorFullName": "George Bramley",
+      "schedulerFullName": "Beth Oliver-Williams",
+      "schedulingStatusName": "Production ticket check complete",
+      "schedulingPosition": "U",
+      "percentComplete": 100,
+      "quoteDateReceived": null,
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [],
+      "quoteRevision": null,
+      "stage": "Production",
+      "phaseId": 1005,
+      "phaseNumber": "2",
+      "sortDate": "2026-11-26T14:19:48.860Z",
+      "stageEnteredAt": "2026-11-26T14:19:48.860Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 206457,
+            "action": "Send delivery arrangements",
+            "target": null,
+            "assignedTo": "Daniella Jackson",
+            "createdAt": "2026-11-26T14:21:34Z",
+            "completeBy": "2026-12-03",
+            "kind": "task",
+            "level": "red",
+            "lineTag": null
+          }
+        ],
+        "level": "red"
+      },
+      "stageDays": {
+        "working": 15,
+        "calendar": 21
       },
       "invoiceMarker": null,
       "paymentMarker": null,
