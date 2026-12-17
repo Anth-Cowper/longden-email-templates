@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:55:19.564Z",
+  "generatedAt": "2026-12-17T08:00:19.743Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2704,97 +2704,6 @@
       "stageDays": {
         "working": 15,
         "calendar": 21
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 161605,
-      "jobNumber": "117904",
-      "projectName": "9 Bentinck Street W1U 2EL",
-      "dateReceived": "2026-11-24T00:00:00.000Z",
-      "createdAt": "2026-11-24 15:32:44",
-      "companyName": "GD Construction Ltd · Whistlers Limited",
-      "value": 9400.6,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": "2026-12-03T07:40:47.806Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "5 Doors, 5 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "madi",
-      "schedulerName": null,
-      "estimatorFullName": "Madi Glen",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-24T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-02T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "GD Construction Ltd",
-        "Whistlers Limited"
-      ],
-      "quoteRevision": 0,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-11-24T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-03T07:40:47.806Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 221965,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T08:34:30Z",
-            "completeBy": "2027-04-21",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-469687",
-            "action": "CRM Telephone Call - Whistlers Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T08:43:17.915Z",
-            "completeBy": "2027-04-21",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 10,
-        "calendar": 14
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -18499,7 +18408,7 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-15T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-18T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-21T00:00:00.000Z",
       "quoteCustomerReturn": "2026-12-22T00:00:00.000Z",
       "quotedCompanies": [
         "KS Construction Group Ltd"
@@ -18509,7 +18418,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2026-12-18T00:00:00.000Z",
+      "sortDate": "2026-12-21T00:00:00.000Z",
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-15T00:00:00.000Z",
@@ -19085,6 +18994,96 @@
       "stageDays": {
         "working": 23,
         "calendar": 31
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 161605,
+      "jobNumber": "117904",
+      "projectName": "9 Bentinck Street W1U 2EL",
+      "dateReceived": "2026-11-24T00:00:00.000Z",
+      "createdAt": "2026-11-24 15:32:44",
+      "companyName": "Whistlers Limited",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-17T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-21T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-23T00:00:00.000Z",
+      "quotedCompanies": [
+        "Whistlers Limited"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-21T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-17T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 221965,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T08:34:30Z",
+            "completeBy": "2027-04-21",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-469687",
+            "action": "CRM Telephone Call - Whistlers Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T08:43:17.915Z",
+            "completeBy": "2027-04-21",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -21603,33 +21602,11 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": 294450,
-            "action": "Pallet 1 ready for delivery (Phs2) - 100 items, sent by Peter Morton, SAF",
+            "id": 294453,
+            "action": "Confirm delivery cost for Delivery Nr. 1 (Phs2) once invoiced.",
             "target": null,
             "assignedTo": null,
-            "createdAt": "2026-12-17T07:24:20Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          },
-          {
-            "id": 294451,
-            "action": "Pallet 2 ready for delivery (Phs2) - 14 items, sent by Peter Morton, SAF",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-17T07:51:31Z",
-            "completeBy": null,
-            "kind": "task",
-            "level": "amber",
-            "lineTag": null
-          },
-          {
-            "id": 294452,
-            "action": "Pallet 3 ready for delivery (Phs2) - 2 items, sent by Peter Morton, SAF",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-12-17T07:53:15Z",
+            "createdAt": "2026-12-17T07:57:37Z",
             "completeBy": null,
             "kind": "task",
             "level": "amber",
@@ -23898,6 +23875,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117904",
+      "projectName": "9 Bentinck Street W1U 2EL",
+      "companyName": null
+    },
+    {
       "jobNumber": "117884",
       "projectName": "Oriel College",
       "companyName": null
@@ -23905,11 +23887,6 @@
     {
       "jobNumber": "117632",
       "projectName": "4A Abercorn Place",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117904",
-      "projectName": "9 Bentinck Street W1U 2EL",
       "companyName": null
     },
     {
