@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:20:19.602Z",
+  "generatedAt": "2026-12-17T15:40:19.839Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16716,7 +16716,7 @@
       "companyName": "Construction Services Ltd (Mansfield) ",
       "value": 31354.97,
       "phaseStatus": "Scheduling WIP",
-      "drawingRevision": "A",
+      "drawingRevision": "B",
       "remake": false,
       "orderDate": "2026-09-18T00:00:00.000Z",
       "orderTriggeredAt": "2026-09-18T12:13:51.758Z",
@@ -20963,7 +20963,7 @@
         "working": 56,
         "calendar": 78
       },
-      "invoiceMarker": null,
+      "invoiceMarker": "Overdue",
       "paymentMarker": null,
       "cnc": {
         "status": "todo",
@@ -22503,7 +22503,7 @@
         "working": 15,
         "calendar": 21
       },
-      "invoiceMarker": null,
+      "invoiceMarker": "Due",
       "paymentMarker": null,
       "cnc": {
         "status": "done",
