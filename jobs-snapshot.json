@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:55:19.593Z",
+  "generatedAt": "2026-12-17T16:00:19.589Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -1557,7 +1557,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 2,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-16T13:37:20.000Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18209,6 +18209,96 @@
       "paymentMarker": null
     },
     {
+      "projectId": 161605,
+      "jobNumber": "117904",
+      "projectName": "9 Bentinck Street W1U 2EL",
+      "dateReceived": "2026-11-24T00:00:00.000Z",
+      "createdAt": "2026-11-24 15:32:44",
+      "companyName": "GD Construction Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 2,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-17T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-21T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-23T00:00:00.000Z",
+      "quotedCompanies": [
+        "GD Construction Ltd"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-21T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-17T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 221965,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T08:34:30Z",
+            "completeBy": "2027-04-21",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-469687",
+            "action": "CRM Telephone Call - Whistlers Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T08:43:17.915Z",
+            "completeBy": "2027-04-21",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 234481,
       "jobNumber": "117922",
       "projectName": "60 Curzon Street",
@@ -18739,96 +18829,6 @@
       "stageDays": {
         "working": 23,
         "calendar": 31
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 161605,
-      "jobNumber": "117904",
-      "projectName": "9 Bentinck Street W1U 2EL",
-      "dateReceived": "2026-11-24T00:00:00.000Z",
-      "createdAt": "2026-11-24 15:32:44",
-      "companyName": "GD Construction Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-17T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-21T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-23T00:00:00.000Z",
-      "quotedCompanies": [
-        "GD Construction Ltd"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-21T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-17T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 221965,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T08:34:30Z",
-            "completeBy": "2027-04-21",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-469687",
-            "action": "CRM Telephone Call - Whistlers Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T08:43:17.915Z",
-            "completeBy": "2027-04-21",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -19927,7 +19927,7 @@
         "working": 12,
         "calendar": 16
       },
-      "invoiceMarker": null,
+      "invoiceMarker": "Invoiced",
       "paymentMarker": null,
       "cnc": {
         "status": "done",
@@ -23606,6 +23606,11 @@
       "companyName": "Griggs Homes"
     },
     {
+      "jobNumber": "117922",
+      "projectName": "60 Curzon Street",
+      "companyName": null
+    },
+    {
       "jobNumber": "117905",
       "projectName": "2 Fitzhardinge Street",
       "companyName": null
@@ -23618,11 +23623,6 @@
     {
       "jobNumber": "117898",
       "projectName": "Stockhill Lane Fire Station",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117922",
-      "projectName": "60 Curzon Street",
       "companyName": null
     },
     {
@@ -23666,28 +23666,18 @@
       "companyName": null
     },
     {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
-      "companyName": null
-    },
-    {
       "jobNumber": "117921",
       "projectName": "Albany",
       "companyName": null
     },
     {
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
+      "companyName": null
+    },
+    {
       "jobNumber": "117920",
       "projectName": "15 Elm Avenue",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117917",
-      "projectName": "Tillypronie House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -23698,6 +23688,11 @@
     {
       "jobNumber": "117883",
       "projectName": "Stoneleigh Abbey",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -23726,11 +23721,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117904",
-      "projectName": "9 Bentinck Street W1U 2EL",
-      "companyName": null
-    },
-    {
       "jobNumber": "117884",
       "projectName": "Oriel College",
       "companyName": null
@@ -23746,6 +23736,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117917",
+      "projectName": "Tillypronie House",
+      "companyName": null
+    },
+    {
       "jobNumber": "117599",
       "projectName": "60-68 Ledbury Road",
       "companyName": null
@@ -23753,6 +23748,11 @@
     {
       "jobNumber": "117907",
       "projectName": "The Grange Hospital",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117904",
+      "projectName": "9 Bentinck Street W1U 2EL",
       "companyName": null
     },
     {
@@ -23826,11 +23826,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117896",
-      "projectName": "Egerton Court",
-      "companyName": null
-    },
-    {
       "jobNumber": "117371",
       "projectName": "Keelmans Hospital",
       "companyName": null
@@ -23838,6 +23833,11 @@
     {
       "jobNumber": "117869",
       "projectName": "Courtauld Institute of Art",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117896",
+      "projectName": "Egerton Court",
       "companyName": null
     },
     {
@@ -23861,13 +23861,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117887",
-      "projectName": "19 Lansdowne Road",
+      "jobNumber": "117874",
+      "projectName": "Flat 38, Old Court Road",
       "companyName": null
     },
     {
-      "jobNumber": "117874",
-      "projectName": "Flat 38, Old Court Road",
+      "jobNumber": "117887",
+      "projectName": "19 Lansdowne Road",
       "companyName": null
     },
     {
@@ -24041,11 +24041,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117899",
-      "projectName": "Middleton Old Grammar School",
-      "companyName": null
-    },
-    {
       "jobNumber": "117895",
       "projectName": "1 Wyndham Yard",
       "companyName": null
@@ -24053,6 +24048,11 @@
     {
       "jobNumber": "117890",
       "projectName": "Kings Hall Leisure Centre",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117899",
+      "projectName": "Middleton Old Grammar School",
       "companyName": null
     },
     {
@@ -25206,11 +25206,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
-    },
-    {
       "jobNumber": "117754",
       "projectName": "Trans Re, The Gherkin",
       "companyName": null
@@ -25249,6 +25244,11 @@
       "jobNumber": "117785",
       "projectName": "51 Greencroft Gardens",
       "companyName": "GMM Builders Ltd"
+    },
+    {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
     },
     {
       "jobNumber": "117783",
@@ -25336,11 +25336,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
-      "companyName": null
-    },
-    {
       "jobNumber": "117417",
       "projectName": "Curved Doorset",
       "companyName": null
@@ -25389,6 +25384,11 @@
       "jobNumber": "117832",
       "projectName": "Tonys Front Door",
       "companyName": "Longden Doors UK Ltd"
+    },
+    {
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
+      "companyName": null
     },
     {
       "jobNumber": "112461",
