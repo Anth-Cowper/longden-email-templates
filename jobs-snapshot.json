@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:50:19.577Z",
+  "generatedAt": "2026-12-17T10:35:19.577Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14339,7 +14339,7 @@
       "dateReceived": "2024-12-12T00:00:00.000Z",
       "createdAt": "2026-08-28 12:16:09",
       "companyName": "GD Construction Ltd",
-      "value": 28235.62,
+      "value": 28235.98,
       "phaseStatus": "On Amend",
       "drawingRevision": "F",
       "remake": false,
@@ -14406,7 +14406,7 @@
         "job": "117245",
         "project": "71 Gloucester Place",
         "phase": "1",
-        "value": 28235.62,
+        "value": 28235.98,
         "start": "2026-07-13",
         "startedBy": "added",
         "cancelled": false,
