@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:00:19.583Z",
+  "generatedAt": "2026-12-17T14:05:19.590Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -14144,6 +14144,17 @@
             "completeBy": "2026-11-23",
             "kind": "task",
             "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 294458,
+            "action": "RFI sent - waiting for site information",
+            "target": null,
+            "assignedTo": "Alfie Price",
+            "createdAt": "2026-12-17T14:02:16Z",
+            "completeBy": "2026-12-24",
+            "kind": "todo",
+            "level": "green",
             "lineTag": null
           }
         ],
