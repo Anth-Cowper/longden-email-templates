@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:45:19.713Z",
+  "generatedAt": "2026-12-17T07:25:19.578Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -21601,8 +21601,20 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [],
-        "level": null
+        "openNotes": [
+          {
+            "id": 294450,
+            "action": "Pallet 1 ready for delivery (Phs2) - 100 items, sent by Peter Morton, SAF",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-17T07:24:20Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          }
+        ],
+        "level": "amber"
       },
       "stageDays": {
         "working": 37,
