@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:25:19.578Z",
+  "generatedAt": "2026-12-17T07:55:19.564Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -21608,6 +21608,28 @@
             "target": null,
             "assignedTo": null,
             "createdAt": "2026-12-17T07:24:20Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          },
+          {
+            "id": 294451,
+            "action": "Pallet 2 ready for delivery (Phs2) - 14 items, sent by Peter Morton, SAF",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-17T07:51:31Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
+            "lineTag": null
+          },
+          {
+            "id": 294452,
+            "action": "Pallet 3 ready for delivery (Phs2) - 2 items, sent by Peter Morton, SAF",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-17T07:53:15Z",
             "completeBy": null,
             "kind": "task",
             "level": "amber",
