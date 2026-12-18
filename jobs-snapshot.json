@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:16:06.822Z",
+  "generatedAt": "2026-12-18T14:51:06.755Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18574,6 +18574,75 @@
       "paymentMarker": null
     },
     {
+      "projectId": 245191,
+      "jobNumber": "117924",
+      "projectName": "Cabot Circus",
+      "dateReceived": "2026-12-18T00:00:00.000Z",
+      "createdAt": "2026-12-18 14:49:54",
+      "companyName": "Lamberti Construction (Lamberti Shopfitting Ltd)",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-18T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-21T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-25T00:00:00.000Z",
+      "quotedCompanies": [
+        "Lamberti Construction (Lamberti Shopfitting Ltd)"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-12-21T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-18T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 1957,
       "jobNumber": "117755",
       "projectName": "1 Cheyne Gardens",
@@ -23524,6 +23593,11 @@
     {
       "jobNumber": "117920",
       "projectName": "15 Elm Avenue",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117924",
+      "projectName": "Cabot Circus",
       "companyName": null
     },
     {
