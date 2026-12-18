@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:00:19.968Z",
+  "generatedAt": "2026-12-18T02:41:02.512Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -13923,6 +13923,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": "2026-12-03",
           "running": false,
           "totalDays": 63,
@@ -14170,6 +14172,8 @@
         "startedBy": "deposit",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": "2026-08-13",
           "running": false,
           "totalDays": 0,
@@ -14273,6 +14277,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 66,
@@ -14410,6 +14416,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 1,
@@ -14525,6 +14533,15 @@
         "startedBy": "deposit",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": {
+            "state": "running",
+            "since": "2026-12-15",
+            "days": 3,
+            "calDays": 3,
+            "target": 5,
+            "over": false
+          },
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 95,
@@ -14794,6 +14811,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 258,
@@ -14911,6 +14930,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 270,
@@ -15100,6 +15121,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 106,
@@ -15217,6 +15240,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 16,
@@ -15334,6 +15359,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 256,
@@ -15451,6 +15478,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 56,
@@ -15580,6 +15609,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 358,
@@ -15801,6 +15832,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 98,
@@ -15916,6 +15949,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 48,
@@ -16019,6 +16054,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 81,
@@ -16136,6 +16173,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 118,
@@ -16298,6 +16337,8 @@
         "startedBy": "deposit",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 134,
@@ -16460,6 +16501,8 @@
         "startedBy": "deposit",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 126,
@@ -16657,6 +16700,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 29,
@@ -16774,6 +16819,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 62,
@@ -17027,6 +17074,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 57,
@@ -17237,6 +17286,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 41,
@@ -17370,6 +17421,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 31,
@@ -17519,6 +17572,8 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
+          "releaseClock": null,
+          "customerChanges": null,
           "released": null,
           "running": true,
           "totalDays": 32,
