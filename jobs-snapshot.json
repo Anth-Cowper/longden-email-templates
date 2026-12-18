@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:36:06.739Z",
+  "generatedAt": "2026-12-18T11:41:06.747Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16157,7 +16157,7 @@
       "quoteQueue": null,
       "quoteDateSent": null,
       "depositPaidAt": "2026-06-12T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-18T00:00:00.000Z",
+      "estimatedSignOff": "2027-01-08T00:00:00.000Z",
       "jobSummaryText": "4 Leaves, 13 Frames, 6 Miscellaneous",
       "materialSummaryText": "Accoya, Sapele, Flush",
       "estimatorName": null,
@@ -16321,7 +16321,7 @@
       "quoteQueue": null,
       "quoteDateSent": null,
       "depositPaidAt": "2026-06-24T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-18T00:00:00.000Z",
+      "estimatedSignOff": "2026-12-23T00:00:00.000Z",
       "jobSummaryText": "14 Leaves, 3 Frames, 3 Miscellaneous",
       "materialSummaryText": "Sapele",
       "estimatorName": "Alfie Price",
@@ -16527,9 +16527,9 @@
       "schedulerName": "madi",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Madi Glen",
-      "schedulingStatusName": "Revised drawings sent [1]",
+      "schedulingStatusName": "Final Approval",
       "schedulingPosition": "T",
-      "percentComplete": 67.4,
+      "percentComplete": 89.1,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -16580,10 +16580,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Revised drawings sent [1]",
-          "since": "2026-12-17",
-          "days": 1,
-          "calDays": 1
+          "name": "Final Approval",
+          "since": "2026-12-18",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -16726,9 +16726,25 @@
             "status": "Revised drawings sent [1]",
             "position": "T",
             "from": "2026-12-17",
-            "to": null,
+            "to": "2026-12-18",
             "days": 1,
             "calDays": 1
+          },
+          {
+            "status": "Revised drawings sent [2]",
+            "position": "T",
+            "from": "2026-12-18",
+            "to": "2026-12-18",
+            "days": 0,
+            "calDays": 0
+          },
+          {
+            "status": "Final Approval",
+            "position": "T",
+            "from": "2026-12-18",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
@@ -16987,7 +17003,7 @@
       "quoteQueue": null,
       "quoteDateSent": null,
       "depositPaidAt": "2026-10-19T00:00:00.000Z",
-      "estimatedSignOff": "2027-01-08T00:00:00.000Z",
+      "estimatedSignOff": "2027-01-22T00:00:00.000Z",
       "jobSummaryText": "6 Leaves, 9 Frames, 1 Miscellaneous",
       "materialSummaryText": "Poplar (Tulipwood), Sapele, Flush",
       "estimatorName": null,
@@ -17122,7 +17138,7 @@
       "quoteQueue": null,
       "quoteDateSent": null,
       "depositPaidAt": "2026-10-30T00:00:00.000Z",
-      "estimatedSignOff": "2026-12-18T00:00:00.000Z",
+      "estimatedSignOff": "2027-01-15T00:00:00.000Z",
       "jobSummaryText": "4 Leaves, 4 Miscellaneous",
       "materialSummaryText": "European Oak",
       "estimatorName": "George",
