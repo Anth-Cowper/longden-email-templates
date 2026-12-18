@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:21:06.873Z",
+  "generatedAt": "2026-12-18T08:26:06.739Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18180,7 +18180,7 @@
       "dateReceived": "2026-11-06T00:00:00.000Z",
       "createdAt": "2026-11-06 11:17:27",
       "companyName": "KS Construction Group Ltd",
-      "value": null,
+      "value": 71078.11,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -18198,7 +18198,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "36 Doors, 25 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
