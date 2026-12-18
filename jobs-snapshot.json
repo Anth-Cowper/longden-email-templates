@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:46:06.745Z",
+  "generatedAt": "2026-12-18T12:11:06.893Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16571,7 +16571,14 @@
         "startedBy": "added",
         "cancelled": false,
         "scheduling": {
-          "releaseClock": null,
+          "releaseClock": {
+            "state": "running",
+            "since": "2026-12-18",
+            "days": 0,
+            "calDays": 0,
+            "target": 5,
+            "over": false
+          },
           "customerChanges": null,
           "released": null,
           "running": true,
