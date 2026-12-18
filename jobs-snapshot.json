@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:41:06.747Z",
+  "generatedAt": "2026-12-18T11:46:06.745Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16328,9 +16328,9 @@
       "schedulerName": "Toe-knee",
       "estimatorFullName": "Alfie Price",
       "schedulerFullName": "Tony Oliver",
-      "schedulingStatusName": "Revised drawings sent [5]",
+      "schedulingStatusName": "Awaiting Drawing Comments",
       "schedulingPosition": "T",
-      "percentComplete": 73.9,
+      "percentComplete": 78.3,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
@@ -16381,10 +16381,10 @@
           "holdsKnown": true
         },
         "currentStatus": {
-          "name": "Revised drawings sent [5]",
-          "since": "2026-12-14",
-          "days": 4,
-          "calDays": 4
+          "name": "Awaiting Drawing Comments",
+          "since": "2026-12-18",
+          "days": 0,
+          "calDays": 0
         },
         "stays": [
           {
@@ -16471,9 +16471,17 @@
             "status": "Revised drawings sent [5]",
             "position": "T",
             "from": "2026-12-14",
-            "to": null,
+            "to": "2026-12-18",
             "days": 4,
             "calDays": 4
+          },
+          {
+            "status": "Awaiting Drawing Comments",
+            "position": "T",
+            "from": "2026-12-18",
+            "to": null,
+            "days": 0,
+            "calDays": 0
           }
         ],
         "withUs": {
@@ -17289,7 +17297,7 @@
       "quoteQueue": null,
       "quoteDateSent": null,
       "depositPaidAt": "2026-10-30T00:00:00.000Z",
-      "estimatedSignOff": "2027-01-08T00:00:00.000Z",
+      "estimatedSignOff": "2027-01-29T00:00:00.000Z",
       "jobSummaryText": "11 Leaves, 2 Overpanels, 11 Frames, 1 Miscellaneous",
       "materialSummaryText": "Poplar (Tulipwood), Sapele, Flush",
       "estimatorName": "Alfie Price",
