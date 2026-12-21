@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:06:41.744Z",
+  "generatedAt": "2026-12-21T14:16:41.862Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -19857,6 +19857,17 @@
             "completeBy": "2026-12-08",
             "kind": "task",
             "level": "red",
+            "lineTag": null
+          },
+          {
+            "id": 309980,
+            "action": "Pallet 1 ready for delivery (Phs7) - 5 items, sent by Glenda Bousfield",
+            "target": null,
+            "assignedTo": null,
+            "createdAt": "2026-12-21T14:14:22Z",
+            "completeBy": null,
+            "kind": "task",
+            "level": "amber",
             "lineTag": null
           }
         ],
