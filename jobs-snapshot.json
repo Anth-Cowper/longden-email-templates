@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:36:41.694Z",
+  "generatedAt": "2026-12-21T13:46:41.693Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17853,9 +17853,9 @@
       "schedulerName": "Beef",
       "estimatorFullName": "George Bramley",
       "schedulerFullName": "Beth Oliver-Williams",
-      "schedulingStatusName": "Waiting for Structural Openings",
+      "schedulingStatusName": "Design Query Client",
       "schedulingPosition": "T",
-      "percentComplete": 6.5,
+      "percentComplete": 10.9,
       "quoteDateReceived": null,
       "quoteEstReturnDate": null,
       "quoteCustomerReturn": null,
