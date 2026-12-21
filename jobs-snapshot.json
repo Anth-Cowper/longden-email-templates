@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:46:41.542Z",
+  "generatedAt": "2026-12-21T13:01:41.582Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -2794,6 +2794,96 @@
       "stageDays": {
         "working": 17,
         "calendar": 25
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 161605,
+      "jobNumber": "117904",
+      "projectName": "9 Bentinck Street W1U 2EL",
+      "dateReceived": "2026-11-24T00:00:00.000Z",
+      "createdAt": "2026-11-24 15:32:44",
+      "companyName": "GD Construction Ltd",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 1,
+      "quoteDateSent": "2026-12-21T12:57:45Z",
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-17T00:00:00.000Z",
+      "quoteEstReturnDate": "2026-12-21T00:00:00.000Z",
+      "quoteCustomerReturn": null,
+      "quotedCompanies": [
+        "GD Construction Ltd"
+      ],
+      "quoteRevision": 1,
+      "clientRevision": false,
+      "stage": "Estimating",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2026-11-24T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-21T12:57:45Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 309976,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-21T12:58:42Z",
+            "completeBy": "2027-02-19",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-469687",
+            "action": "CRM Telephone Call - Whistlers Limited",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-12-02T08:43:17.915Z",
+            "completeBy": "2027-04-21",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -17945,96 +18035,6 @@
         "calDays": 13
       },
       "stageDays": null,
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 161605,
-      "jobNumber": "117904",
-      "projectName": "9 Bentinck Street W1U 2EL",
-      "dateReceived": "2026-11-24T00:00:00.000Z",
-      "createdAt": "2026-11-24 15:32:44",
-      "companyName": "GD Construction Ltd",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": 1,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-17T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-12-21T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-23T00:00:00.000Z",
-      "quotedCompanies": [
-        "GD Construction Ltd"
-      ],
-      "quoteRevision": 1,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-12-21T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-17T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 221965,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T08:34:30Z",
-            "completeBy": "2027-04-21",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-469687",
-            "action": "CRM Telephone Call - Whistlers Limited",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-12-02T08:43:17.915Z",
-            "completeBy": "2027-04-21",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 2,
-        "calendar": 4
-      },
       "invoiceMarker": null,
       "paymentMarker": null
     },
