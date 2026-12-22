@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:51:44.826Z",
+  "generatedAt": "2026-12-22T09:56:44.813Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -16511,7 +16511,7 @@
       "dateReceived": "2025-05-07T00:00:00.000Z",
       "createdAt": "2026-08-28 12:16:09",
       "companyName": "Construction Services Ltd (Mansfield) ",
-      "value": 29100.44,
+      "value": 29112.8,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": "C",
       "remake": false,
@@ -16578,7 +16578,7 @@
         "job": "117369",
         "project": "Moseley Road Baths",
         "phase": "1",
-        "value": 29100.44,
+        "value": 29112.8,
         "start": "2026-09-23",
         "startedBy": "added",
         "cancelled": false,
