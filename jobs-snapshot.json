@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:16:44.965Z",
+  "generatedAt": "2026-12-22T11:31:45.045Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18513,7 +18513,7 @@
       "dateReceived": "2026-12-22T00:00:00.000Z",
       "createdAt": "2026-12-22 07:59:24",
       "companyName": "Dobuild Ltd",
-      "value": null,
+      "value": 10514.55,
       "phaseStatus": null,
       "drawingRevision": null,
       "remake": false,
@@ -18531,7 +18531,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": null,
+      "jobSummaryText": "9 Doors, 5 Frames",
       "materialSummaryText": null,
       "estimatorName": null,
       "schedulerName": null,
