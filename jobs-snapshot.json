@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:31:45.045Z",
+  "generatedAt": "2026-12-22T11:36:45.011Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17620,7 +17620,7 @@
       "dateReceived": "2026-06-23T00:00:00.000Z",
       "createdAt": "2026-08-28 12:16:09",
       "companyName": "Knox & Wells",
-      "value": 38460.5,
+      "value": 64978.31,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": null,
       "remake": false,
@@ -17638,7 +17638,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": "12 Leaves, 6 Frames, 11 Miscellaneous",
+      "jobSummaryText": "12 Leaves, 6 Frames, 50 Miscellaneous",
       "materialSummaryText": "Sapele",
       "estimatorName": "George",
       "schedulerName": "Toe-knee",
@@ -18533,9 +18533,9 @@
       "estimatedSignOff": null,
       "jobSummaryText": "9 Doors, 5 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "madi",
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "Madi Glen",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -23585,13 +23585,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117920",
-      "projectName": "15 Elm Avenue",
+      "jobNumber": "117925",
+      "projectName": "76 Talfourd Road",
       "companyName": null
     },
     {
-      "jobNumber": "117925",
-      "projectName": "76 Talfourd Road",
+      "jobNumber": "117920",
+      "projectName": "15 Elm Avenue",
       "companyName": null
     },
     {
