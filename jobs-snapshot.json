@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:06:44.680Z",
+  "generatedAt": "2026-12-22T09:16:44.673Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -10700,96 +10700,6 @@
       "paymentMarker": null
     },
     {
-      "projectId": 1854,
-      "jobNumber": "117652",
-      "projectName": "National Gallery",
-      "dateReceived": "2026-03-10T00:00:00.000Z",
-      "createdAt": "2026-08-28 12:16:09",
-      "companyName": "AIS Interiors",
-      "value": 48864.61,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": "Secured",
-      "quoteQueue": null,
-      "quoteDateSent": "2026-11-24T08:36:46Z",
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": "17 Doors, 12 Frames",
-      "materialSummaryText": null,
-      "estimatorName": "George",
-      "schedulerName": null,
-      "estimatorFullName": "George Bramley",
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-11-17T00:00:00.000Z",
-      "quoteEstReturnDate": "2026-11-12T00:00:00.000Z",
-      "quoteCustomerReturn": null,
-      "quotedCompanies": [
-        "AIS Interiors"
-      ],
-      "quoteRevision": 3,
-      "clientRevision": false,
-      "stage": "Estimating",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2026-03-10T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-11-24T08:36:46Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [
-          {
-            "id": 196126,
-            "action": "Quote follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-24T08:36:59Z",
-            "completeBy": "2027-01-12",
-            "kind": "task",
-            "level": "green",
-            "lineTag": null
-          },
-          {
-            "id": "crm-315571",
-            "action": "CRM Telephone Call - AIS Interiors",
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T10:04:10.914Z",
-            "completeBy": "2027-01-12",
-            "kind": "crm",
-            "level": "green"
-          }
-        ],
-        "level": "green"
-      },
-      "stageDays": {
-        "working": 20,
-        "calendar": 28
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
       "projectId": 1848,
       "jobNumber": "117646",
       "projectName": "55-57 Onslow Square",
@@ -18723,6 +18633,96 @@
         "statusSince": null,
         "openNotes": [],
         "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 1854,
+      "jobNumber": "117652",
+      "projectName": "National Gallery",
+      "dateReceived": "2026-03-10T00:00:00.000Z",
+      "createdAt": "2026-08-28 12:16:09",
+      "companyName": "AIS Interiors",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": "Secured",
+      "quoteQueue": null,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-22T00:00:00.000Z",
+      "quoteEstReturnDate": null,
+      "quoteCustomerReturn": "2026-12-29T00:00:00.000Z",
+      "quotedCompanies": [
+        "AIS Interiors"
+      ],
+      "quoteRevision": 4,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": null,
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-22T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [
+          {
+            "id": 196126,
+            "action": "Quote follow-up",
+            "target": null,
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-24T08:36:59Z",
+            "completeBy": "2027-01-12",
+            "kind": "task",
+            "level": "green",
+            "lineTag": null
+          },
+          {
+            "id": "crm-315571",
+            "action": "CRM Telephone Call - AIS Interiors",
+            "assignedTo": "Saqib Sindhu",
+            "createdAt": "2026-11-17T10:04:10.914Z",
+            "completeBy": "2027-01-12",
+            "kind": "crm",
+            "level": "green"
+          }
+        ],
+        "level": "green"
       },
       "stageDays": {
         "working": 0,
