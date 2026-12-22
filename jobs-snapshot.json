@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:01:44.876Z",
+  "generatedAt": "2026-12-22T11:16:44.965Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -17620,7 +17620,7 @@
       "dateReceived": "2026-06-23T00:00:00.000Z",
       "createdAt": "2026-08-28 12:16:09",
       "companyName": "Knox & Wells",
-      "value": 37769.25,
+      "value": 38460.5,
       "phaseStatus": "Scheduling WIP",
       "drawingRevision": null,
       "remake": false,
@@ -17638,7 +17638,7 @@
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
-      "jobSummaryText": "12 Leaves, 6 Frames, 10 Miscellaneous",
+      "jobSummaryText": "12 Leaves, 6 Frames, 11 Miscellaneous",
       "materialSummaryText": "Sapele",
       "estimatorName": "George",
       "schedulerName": "Toe-knee",
