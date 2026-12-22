@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:26:45.371Z",
+  "generatedAt": "2026-12-22T15:31:45.383Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -18943,8 +18943,8 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-22T00:00:00.000Z",
-      "quoteEstReturnDate": null,
-      "quoteCustomerReturn": "2026-12-29T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-07T00:00:00.000Z",
+      "quoteCustomerReturn": "2027-01-07T00:00:00.000Z",
       "quotedCompanies": [
         "Verve Concepts"
       ],
@@ -18953,7 +18953,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": null,
+      "sortDate": "2027-01-07T00:00:00.000Z",
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-22T00:00:00.000Z",
