@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:01:44.666Z",
+  "generatedAt": "2026-12-22T09:01:44.683Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -22507,20 +22507,8 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [
-          {
-            "id": 206453,
-            "action": "RFI required",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-26T12:31:34Z",
-            "completeBy": "2026-11-26",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          }
-        ],
-        "level": "red"
+        "openNotes": [],
+        "level": null
       },
       "stageDays": {
         "working": 18,
