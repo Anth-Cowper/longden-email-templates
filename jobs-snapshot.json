@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:01:44.771Z",
+  "generatedAt": "2026-12-22T11:01:44.876Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -239,17 +239,6 @@
             "kind": "task",
             "level": "red",
             "lineTag": null
-          },
-          {
-            "id": 120795,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
           }
         ],
         "level": "red"
@@ -402,17 +391,6 @@
         "openNotes": [
           {
             "id": 120786,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 120796,
             "action": "Chase",
             "target": null,
             "assignedTo": null,
@@ -614,17 +592,6 @@
             "lineTag": null
           },
           {
-            "id": 120794,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
             "id": 169173,
             "action": "Follow-up",
             "target": null,
@@ -716,17 +683,6 @@
         "openNotes": [
           {
             "id": 120791,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 120801,
             "action": "Chase",
             "target": null,
             "assignedTo": null,
@@ -929,17 +885,6 @@
             "lineTag": null
           },
           {
-            "id": 120793,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
             "id": 169189,
             "action": "Telephone Call",
             "target": null,
@@ -1126,17 +1071,6 @@
         "openNotes": [
           {
             "id": 120787,
-            "action": "Chase",
-            "target": null,
-            "assignedTo": null,
-            "createdAt": "2026-11-11T02:34:25Z",
-            "completeBy": "2026-11-10",
-            "kind": "task",
-            "level": "red",
-            "lineTag": null
-          },
-          {
-            "id": 120797,
             "action": "Chase",
             "target": null,
             "assignedTo": null,
@@ -18789,17 +18723,6 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": 169085,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-16",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
             "id": 263370,
             "action": "New PO - check the deposit invoice",
             "target": null,
@@ -18878,17 +18801,6 @@
         "statusSince": null,
         "openNotes": [
           {
-            "id": 169091,
-            "action": "Follow-up",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2026-12-14",
-            "kind": "todo",
-            "level": "red",
-            "lineTag": null
-          },
-          {
             "id": 240084,
             "action": "New PO - check the deposit invoice",
             "target": null,
@@ -18965,20 +18877,8 @@
       "flagged": {
         "statusFlag": null,
         "statusSince": null,
-        "openNotes": [
-          {
-            "id": 169114,
-            "action": "Telephone Call",
-            "target": null,
-            "assignedTo": "Saqib Sindhu",
-            "createdAt": "2026-11-17T08:14:51Z",
-            "completeBy": "2027-01-21",
-            "kind": "todo",
-            "level": "green",
-            "lineTag": null
-          }
-        ],
-        "level": "green"
+        "openNotes": [],
+        "level": null
       },
       "stageDays": {
         "working": 6,
