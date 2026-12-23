@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:56:39.392Z",
+  "generatedAt": "2026-12-23T11:01:39.188Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -10744,7 +10744,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 1,
+      "quoteQueue": null,
       "quoteDateSent": "2026-12-22T15:48:06Z",
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18313,7 +18313,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 2,
+      "quoteQueue": 1,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18362,6 +18362,144 @@
       "paymentMarker": null
     },
     {
+      "projectId": 260117,
+      "jobNumber": "117927",
+      "projectName": "The Brook Theatre",
+      "dateReceived": "2026-12-23T00:00:00.000Z",
+      "createdAt": "2026-12-23 10:40:17",
+      "companyName": "Sinden Construction",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 2,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-23T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-05T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-30T00:00:00.000Z",
+      "quotedCompanies": [
+        "Sinden Construction"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2027-01-05T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-23T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
+      "projectId": 260122,
+      "jobNumber": "117928",
+      "projectName": "Amazon UK Services Ltd",
+      "dateReceived": "2026-12-23T00:00:00.000Z",
+      "createdAt": "2026-12-23 10:52:51",
+      "companyName": "KPS Limited",
+      "value": null,
+      "phaseStatus": null,
+      "drawingRevision": null,
+      "remake": false,
+      "orderDate": null,
+      "orderTriggeredAt": null,
+      "releasedAt": null,
+      "deliveryDate": null,
+      "deliveryDateConfirmed": false,
+      "deliveryDateConfirmedBy": null,
+      "deliveryDateConfirmedAt": null,
+      "expectedCompletionDate": null,
+      "disputedOn": null,
+      "salesStage": null,
+      "quoteQueue": 3,
+      "quoteDateSent": null,
+      "depositPaidAt": null,
+      "estimatedSignOff": null,
+      "jobSummaryText": null,
+      "materialSummaryText": null,
+      "estimatorName": null,
+      "schedulerName": null,
+      "estimatorFullName": null,
+      "schedulerFullName": null,
+      "schedulingStatusName": null,
+      "schedulingPosition": null,
+      "percentComplete": null,
+      "quoteDateReceived": "2026-12-23T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-06T00:00:00.000Z",
+      "quoteCustomerReturn": "2026-12-30T00:00:00.000Z",
+      "quotedCompanies": [
+        "KPS Limited"
+      ],
+      "quoteRevision": null,
+      "clientRevision": false,
+      "stage": "Quoting",
+      "phaseId": null,
+      "phaseNumber": null,
+      "sortDate": "2027-01-06T00:00:00.000Z",
+      "noQuotedCompany": false,
+      "copyQuote": false,
+      "stageEnteredAt": "2026-12-23T00:00:00.000Z",
+      "salesOwner": {
+        "id": 44,
+        "name": "Saqib Sindhu",
+        "code": "SS",
+        "from": "region"
+      },
+      "salesOwnerCode": "SS",
+      "flagged": {
+        "statusFlag": null,
+        "statusSince": null,
+        "openNotes": [],
+        "level": null
+      },
+      "stageDays": {
+        "working": 0,
+        "calendar": 0
+      },
+      "invoiceMarker": null,
+      "paymentMarker": null
+    },
+    {
       "projectId": 245191,
       "jobNumber": "117924",
       "projectName": "Cabot Circus",
@@ -18382,7 +18520,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 3,
+      "quoteQueue": 4,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18463,7 +18601,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 4,
+      "quoteQueue": 5,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18477,7 +18615,7 @@
       "schedulingPosition": null,
       "percentComplete": null,
       "quoteDateReceived": "2026-12-15T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-05T00:00:00.000Z",
+      "quoteEstReturnDate": "2027-01-12T00:00:00.000Z",
       "quoteCustomerReturn": "2027-01-04T00:00:00.000Z",
       "quotedCompanies": [
         "LDB Construction UK Ltd"
@@ -18487,7 +18625,7 @@
       "stage": "Quoting",
       "phaseId": null,
       "phaseNumber": null,
-      "sortDate": "2027-01-05T00:00:00.000Z",
+      "sortDate": "2027-01-12T00:00:00.000Z",
       "noQuotedCompany": false,
       "copyQuote": false,
       "stageEnteredAt": "2026-12-15T00:00:00.000Z",
@@ -18553,7 +18691,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 5,
+      "quoteQueue": 6,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18622,7 +18760,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 6,
+      "quoteQueue": 7,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18691,7 +18829,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": "Secured",
-      "quoteQueue": 7,
+      "quoteQueue": 8,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18781,7 +18919,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 8,
+      "quoteQueue": 9,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18860,7 +18998,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 9,
+      "quoteQueue": 10,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18929,7 +19067,7 @@
       "expectedCompletionDate": null,
       "disputedOn": null,
       "salesStage": null,
-      "quoteQueue": 10,
+      "quoteQueue": 11,
       "quoteDateSent": null,
       "depositPaidAt": null,
       "estimatedSignOff": null,
@@ -18973,144 +19111,6 @@
       "stageDays": {
         "working": 27,
         "calendar": 37
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 260117,
-      "jobNumber": "117927",
-      "projectName": "The Brook Theatre",
-      "dateReceived": "2026-12-23T00:00:00.000Z",
-      "createdAt": "2026-12-23 10:40:17",
-      "companyName": "Sinden Construction",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-23T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-05T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-30T00:00:00.000Z",
-      "quotedCompanies": [
-        "Sinden Construction"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2027-01-05T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-23T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
-      },
-      "invoiceMarker": null,
-      "paymentMarker": null
-    },
-    {
-      "projectId": 260122,
-      "jobNumber": "117928",
-      "projectName": "Amazon UK Services Ltd",
-      "dateReceived": "2026-12-23T00:00:00.000Z",
-      "createdAt": "2026-12-23 10:52:51",
-      "companyName": "KPS Limited",
-      "value": null,
-      "phaseStatus": null,
-      "drawingRevision": null,
-      "remake": false,
-      "orderDate": null,
-      "orderTriggeredAt": null,
-      "releasedAt": null,
-      "deliveryDate": null,
-      "deliveryDateConfirmed": false,
-      "deliveryDateConfirmedBy": null,
-      "deliveryDateConfirmedAt": null,
-      "expectedCompletionDate": null,
-      "disputedOn": null,
-      "salesStage": null,
-      "quoteQueue": null,
-      "quoteDateSent": null,
-      "depositPaidAt": null,
-      "estimatedSignOff": null,
-      "jobSummaryText": null,
-      "materialSummaryText": null,
-      "estimatorName": null,
-      "schedulerName": null,
-      "estimatorFullName": null,
-      "schedulerFullName": null,
-      "schedulingStatusName": null,
-      "schedulingPosition": null,
-      "percentComplete": null,
-      "quoteDateReceived": "2026-12-23T00:00:00.000Z",
-      "quoteEstReturnDate": "2027-01-06T00:00:00.000Z",
-      "quoteCustomerReturn": "2026-12-30T00:00:00.000Z",
-      "quotedCompanies": [
-        "KPS Limited"
-      ],
-      "quoteRevision": null,
-      "clientRevision": false,
-      "stage": "Quoting",
-      "phaseId": null,
-      "phaseNumber": null,
-      "sortDate": "2027-01-06T00:00:00.000Z",
-      "noQuotedCompany": false,
-      "copyQuote": false,
-      "stageEnteredAt": "2026-12-23T00:00:00.000Z",
-      "salesOwner": {
-        "id": 44,
-        "name": "Saqib Sindhu",
-        "code": "SS",
-        "from": "region"
-      },
-      "salesOwnerCode": "SS",
-      "flagged": {
-        "statusFlag": null,
-        "statusSince": null,
-        "openNotes": [],
-        "level": null
-      },
-      "stageDays": {
-        "working": 0,
-        "calendar": 0
       },
       "invoiceMarker": null,
       "paymentMarker": null
@@ -23818,23 +23818,8 @@
       "companyName": null
     },
     {
-      "jobNumber": "117924",
-      "projectName": "Cabot Circus",
-      "companyName": null
-    },
-    {
       "jobNumber": "117927",
       "projectName": "The Brook Theatre",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117897",
-      "projectName": "Allt-Na-Giubhsaich",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117928",
-      "projectName": "Amazon UK Services Ltd",
       "companyName": null
     },
     {
@@ -23883,18 +23868,8 @@
       "companyName": null
     },
     {
-      "jobNumber": "117922",
-      "projectName": "60 Curzon Street",
-      "companyName": null
-    },
-    {
       "jobNumber": "117826",
       "projectName": "London House",
-      "companyName": null
-    },
-    {
-      "jobNumber": "117865",
-      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -23928,6 +23903,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117928",
+      "projectName": "Amazon UK Services Ltd",
+      "companyName": null
+    },
+    {
       "jobNumber": "117687",
       "projectName": "Abingdon Abbey Buildings",
       "companyName": null
@@ -23945,6 +23925,11 @@
     {
       "jobNumber": "117877",
       "projectName": "George and Dragon Hall",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117926",
+      "projectName": "14 Lansdowne Crescent",
       "companyName": null
     },
     {
@@ -23978,6 +23963,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117924",
+      "projectName": "Cabot Circus",
+      "companyName": null
+    },
+    {
       "jobNumber": "117908",
       "projectName": "Parkhead Station House",
       "companyName": null
@@ -23985,6 +23975,11 @@
     {
       "jobNumber": "117889",
       "projectName": "Walton Park",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117922",
+      "projectName": "60 Curzon Street",
       "companyName": null
     },
     {
@@ -23998,8 +23993,13 @@
       "companyName": null
     },
     {
-      "jobNumber": "117926",
-      "projectName": "14 Lansdowne Crescent",
+      "jobNumber": "117897",
+      "projectName": "Allt-Na-Giubhsaich",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117865",
+      "projectName": "The Kensington Hotel",
       "companyName": null
     },
     {
@@ -24218,11 +24218,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117899",
-      "projectName": "Middleton Old Grammar School",
-      "companyName": null
-    },
-    {
       "jobNumber": "117819",
       "projectName": "1 Holbein Mews",
       "companyName": null
@@ -24291,6 +24286,11 @@
       "jobNumber": "116270",
       "projectName": "Avonbank Building - Phase 2",
       "companyName": "Bespoke Construction Services Limited"
+    },
+    {
+      "jobNumber": "117899",
+      "projectName": "Middleton Old Grammar School",
+      "companyName": null
     },
     {
       "jobNumber": "116290",
@@ -25413,11 +25413,6 @@
       "companyName": "GMM Builders Ltd"
     },
     {
-      "jobNumber": "117811",
-      "projectName": "Haigh Hall",
-      "companyName": null
-    },
-    {
       "jobNumber": "117783",
       "projectName": "10-11 Grosvenor Place",
       "companyName": null
@@ -25468,6 +25463,11 @@
       "companyName": null
     },
     {
+      "jobNumber": "117811",
+      "projectName": "Haigh Hall",
+      "companyName": null
+    },
+    {
       "jobNumber": "117815",
       "projectName": "Amazon Bray Studio",
       "companyName": null
@@ -25505,6 +25505,11 @@
     {
       "jobNumber": "117417",
       "projectName": "Curved Doorset",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117862",
+      "projectName": "Birmingham Botanical Gardens",
       "companyName": null
     },
     {
@@ -25551,11 +25556,6 @@
       "jobNumber": "117832",
       "projectName": "Tonys Front Door",
       "companyName": "Longden Doors UK Ltd"
-    },
-    {
-      "jobNumber": "117862",
-      "projectName": "Birmingham Botanical Gardens",
-      "companyName": null
     },
     {
       "jobNumber": "112461",
@@ -26253,11 +26253,6 @@
       "companyName": null
     },
     {
-      "jobNumber": "117652",
-      "projectName": "National Gallery",
-      "companyName": null
-    },
-    {
       "jobNumber": "117786",
       "projectName": "Ewhurst, Marylands",
       "companyName": null
@@ -26275,6 +26270,11 @@
     {
       "jobNumber": "117549",
       "projectName": "12 Albion Drive",
+      "companyName": null
+    },
+    {
+      "jobNumber": "117652",
+      "projectName": "National Gallery",
       "companyName": null
     },
     {
