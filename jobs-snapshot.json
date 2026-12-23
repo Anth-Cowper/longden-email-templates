@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:41:33.132Z",
+  "generatedAt": "2026-12-23T02:46:39.210Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -10750,9 +10750,9 @@
       "estimatedSignOff": null,
       "jobSummaryText": "17 Doors, 12 Frames",
       "materialSummaryText": null,
-      "estimatorName": null,
+      "estimatorName": "George",
       "schedulerName": null,
-      "estimatorFullName": null,
+      "estimatorFullName": "George Bramley",
       "schedulerFullName": null,
       "schedulingStatusName": null,
       "schedulingPosition": null,
@@ -16272,7 +16272,7 @@
       "quoteDateSent": null,
       "depositPaidAt": "2026-06-12T00:00:00.000Z",
       "estimatedSignOff": "2027-01-08T00:00:00.000Z",
-      "jobSummaryText": "4 Leaves, 13 Frames, 6 Miscellaneous",
+      "jobSummaryText": "4 Leaves, 1 Overpanel, 13 Frames, 61 Miscellaneous",
       "materialSummaryText": "Accoya, Sapele, Flush",
       "estimatorName": null,
       "schedulerName": "Toe-knee",
