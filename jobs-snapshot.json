@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:06:39.386Z",
+  "generatedAt": "2026-12-23T11:11:39.401Z",
   "stageOrder": [
     "Quoting",
     "Estimating",
@@ -167,9 +167,9 @@
             "target": null,
             "assignedTo": "Saqib Sindhu",
             "createdAt": "2026-12-07T16:25:32Z",
-            "completeBy": "2026-12-23",
+            "completeBy": "2027-01-06",
             "kind": "task",
-            "level": "red",
+            "level": "green",
             "lineTag": null
           },
           {
